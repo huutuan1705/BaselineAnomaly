@@ -6,3 +6,5 @@
 /images/
 /workspaces/models/
 /workspaces/tensorboard/
+/workspaces/two_stage/models/
+/workspaces/two_stage/tensorboard/
