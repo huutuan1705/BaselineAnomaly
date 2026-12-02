@@ -5,6 +5,11 @@
 /models/
 /images/
 /workspaces/models/
+/workspaces/images/
+/workspaces/csvs/
 /workspaces/tensorboard/
 /workspaces/two_stage/models/
 /workspaces/two_stage/tensorboard/
+/workspaces/two_stage/images/
+/workspaces/two_stage/features/
+/workspaces/two_stage/csvs/

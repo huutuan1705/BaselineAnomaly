@@ -11,9 +11,9 @@ gpu_id=0
 # CUDA_VISIBLE_DEVICES=$gpu_id python3 train.py --training_data visa --testing_data dtd
 
 CUDA_VISIBLE_DEVICES=$gpu_id python3 train.py \
-    --description "This is a experiment for using generated tokens from prompted image encoder, through CNN" \
+    --description "This is a experiment of CNN --> MLP" \
     --learning_rate 0.0001 \
-    --save_fig False \
+    --save_fig True \
     --batch_size 1 \
     --epoch 10 \
     --test_batch_size 1 \

@@ -1,0 +1,32 @@
+26-12-01 17:04:56.999 - INFO: Description: 2-stage: prompt-centroid loss with prior MLP a
+26-12-01 17:04:57.000 - INFO: batch_size = 1
+26-12-01 17:04:57.000 - INFO: centroid_loss_weight = 1.0
+26-12-01 17:04:57.000 - INFO: centroid_temperature = 0.07
+26-12-01 17:04:57.000 - INFO: ckt_path = 
+26-12-01 17:04:57.000 - INFO: description = 2-stage: prompt-centroid loss with prior MLP a
+26-12-01 17:04:57.000 - INFO: detach_centroid = False
+26-12-01 17:04:57.000 - INFO: early_pool = True
+26-12-01 17:04:57.000 - INFO: epoch = 10
+26-12-01 17:04:57.000 - INFO: exp_indx = 0
+26-12-01 17:04:57.000 - INFO: image_size = 518
+26-12-01 17:04:57.000 - INFO: k_clusters = 20
+26-12-01 17:04:57.000 - INFO: learning_rate = 0.0001
+26-12-01 17:04:57.000 - INFO: model = ViT-L-14-336
+26-12-01 17:04:57.000 - INFO: print_freq = 1
+26-12-01 17:04:57.000 - INFO: prior_ckpt = ./workspaces/two_stage/models/prior-visa-ViT-L-14-336.pth
+26-12-01 17:04:57.000 - INFO: prompt_temperature = 0.07
+26-12-01 17:04:57.000 - INFO: prompting_branch = VL
+26-12-01 17:04:57.000 - INFO: prompting_depth = 4
+26-12-01 17:04:57.000 - INFO: prompting_length = 2
+26-12-01 17:04:57.000 - INFO: prompting_type = SD
+26-12-01 17:04:57.000 - INFO: save_fig = True
+26-12-01 17:04:57.000 - INFO: save_path = ./workspaces/two_stage
+26-12-01 17:04:57.000 - INFO: seg_text_mode = prompted
+26-12-01 17:04:57.000 - INFO: selected_layers = None
+26-12-01 17:04:57.000 - INFO: test_batch_size = 1
+26-12-01 17:04:57.000 - INFO: testing_data = mvtec
+26-12-01 17:04:57.000 - INFO: training_data = ['visa']
+26-12-01 17:04:57.001 - INFO: use_hsf = True
+26-12-01 17:04:57.001 - INFO: valid_freq = 1
+26-12-01 17:04:57.001 - INFO: Model name: 0s-pretrained-['visa']-ViT-L-14-336-prompted-True-using-prompted-image
+26-12-01 17:05:01.808 - INFO: Data Root: training, /home/tuannh/Documents/datasets/anomaly_datasets/VisA; testing, /home/tuannh/Documents/datasets/anomaly_datasets/MVTec

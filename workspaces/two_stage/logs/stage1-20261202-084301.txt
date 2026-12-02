@@ -1,0 +1,72 @@
+26-12-02 08:43:01.519 - INFO: batch_size = 256
+26-12-02 08:43:01.520 - INFO: description = 
+26-12-02 08:43:01.520 - INFO: dropout = 0.1
+26-12-02 08:43:01.520 - INFO: epoch = 100
+26-12-02 08:43:01.520 - INFO: feat_batch_size = 16
+26-12-02 08:43:01.520 - INFO: hidden_dim = 512
+26-12-02 08:43:01.520 - INFO: image_size = 518
+26-12-02 08:43:01.520 - INFO: learning_rate = 0.001
+26-12-02 08:43:01.520 - INFO: model = ViT-L-14-336
+26-12-02 08:43:01.520 - INFO: no_cache = False
+26-12-02 08:43:01.520 - INFO: num_workers = 4
+26-12-02 08:43:01.520 - INFO: patch_abnormal_ratio = 0.25
+26-12-02 08:43:01.520 - INFO: patch_batch_size = 1024
+26-12-02 08:43:01.520 - INFO: patch_epoch = 20
+26-12-02 08:43:01.520 - INFO: patch_level = True
+26-12-02 08:43:01.520 - INFO: patches_per_image = 32
+26-12-02 08:43:01.520 - INFO: print_freq = 5
+26-12-02 08:43:01.520 - INFO: prior_ckpt = /tmp/claude_prior_test.pth
+26-12-02 08:43:01.520 - INFO: residual = True
+26-12-02 08:43:01.520 - INFO: save_path = ./workspaces/two_stage
+26-12-02 08:43:01.520 - INFO: supcon_temperature = 0.1
+26-12-02 08:43:01.520 - INFO: supcon_weight = 1.0
+26-12-02 08:43:01.520 - INFO: testing_data = mvtec
+26-12-02 08:43:01.520 - INFO: training_data = ['visa']
+26-12-02 08:43:01.521 - INFO: weight_decay = 0.01
+26-12-02 08:44:56.538 - INFO: [image] Train: 962 normal, 1200 abnormal | Test (mvtec): 467 normal, 1258 abnormal
+26-12-02 08:44:56.786 - INFO: [image] epoch [5/100] bce:0.3800 supcon:5.3933 | train acc:0.7905 auroc:0.8690 centroid-auroc:0.8592 | test acc:0.6754 auroc:0.6447 centroid-auroc:0.6464
+26-12-02 08:44:56.874 - INFO: [image] epoch [10/100] bce:0.2717 supcon:5.2952 | train acc:0.8612 auroc:0.9485 centroid-auroc:0.9469 | test acc:0.6736 auroc:0.6417 centroid-auroc:0.6351
+26-12-02 08:44:56.994 - INFO: [image] epoch [15/100] bce:0.2250 supcon:5.2216 | train acc:0.8797 auroc:0.9607 centroid-auroc:0.9600 | test acc:0.6899 auroc:0.6479 centroid-auroc:0.6313
+26-12-02 08:44:57.110 - INFO: [image] epoch [20/100] bce:0.1876 supcon:5.1679 | train acc:0.8853 auroc:0.9760 centroid-auroc:0.9743 | test acc:0.6881 auroc:0.6445 centroid-auroc:0.6248
+26-12-02 08:44:57.213 - INFO: [image] epoch [25/100] bce:0.1765 supcon:5.1260 | train acc:0.9292 auroc:0.9871 centroid-auroc:0.9870 | test acc:0.6719 auroc:0.6511 centroid-auroc:0.6318
+26-12-02 08:44:57.342 - INFO: [image] epoch [30/100] bce:0.1079 supcon:5.0622 | train acc:0.9533 auroc:0.9924 centroid-auroc:0.9920 | test acc:0.6748 auroc:0.6528 centroid-auroc:0.6255
+26-12-02 08:44:57.476 - INFO: [image] epoch [35/100] bce:0.1077 supcon:5.0356 | train acc:0.9639 auroc:0.9962 centroid-auroc:0.9957 | test acc:0.6690 auroc:0.6592 centroid-auroc:0.6326
+26-12-02 08:44:57.603 - INFO: [image] epoch [40/100] bce:0.0977 supcon:5.0327 | train acc:0.9297 auroc:0.9879 centroid-auroc:0.9839 | test acc:0.6655 auroc:0.6598 centroid-auroc:0.6349
+26-12-02 08:44:57.742 - INFO: [image] epoch [45/100] bce:0.0716 supcon:4.9825 | train acc:0.9746 auroc:0.9981 centroid-auroc:0.9981 | test acc:0.6591 auroc:0.6566 centroid-auroc:0.6302
+26-12-02 08:44:57.860 - INFO: [image] epoch [50/100] bce:0.0598 supcon:4.9575 | train acc:0.9838 auroc:0.9988 centroid-auroc:0.9987 | test acc:0.6475 auroc:0.6576 centroid-auroc:0.6334
+26-12-02 08:44:57.960 - INFO: [image] epoch [55/100] bce:0.0609 supcon:4.9553 | train acc:0.9792 auroc:0.9991 centroid-auroc:0.9987 | test acc:0.6522 auroc:0.6559 centroid-auroc:0.6305
+26-12-02 08:44:58.070 - INFO: [image] epoch [60/100] bce:0.0368 supcon:4.9186 | train acc:0.9898 auroc:0.9996 centroid-auroc:0.9996 | test acc:0.6493 auroc:0.6552 centroid-auroc:0.6293
+26-12-02 08:44:58.206 - INFO: [image] epoch [65/100] bce:0.0322 supcon:4.9042 | train acc:0.9847 auroc:0.9996 centroid-auroc:0.9995 | test acc:0.6493 auroc:0.6535 centroid-auroc:0.6282
+26-12-02 08:44:58.322 - INFO: [image] epoch [70/100] bce:0.0316 supcon:4.8988 | train acc:0.9935 auroc:0.9999 centroid-auroc:0.9999 | test acc:0.6475 auroc:0.6549 centroid-auroc:0.6319
+26-12-02 08:44:58.448 - INFO: [image] epoch [75/100] bce:0.0250 supcon:4.8829 | train acc:0.9940 auroc:0.9999 centroid-auroc:0.9999 | test acc:0.6412 auroc:0.6536 centroid-auroc:0.6314
+26-12-02 08:44:58.549 - INFO: [image] epoch [80/100] bce:0.0266 supcon:4.8841 | train acc:0.9944 auroc:0.9999 centroid-auroc:0.9999 | test acc:0.6423 auroc:0.6544 centroid-auroc:0.6319
+26-12-02 08:44:58.657 - INFO: [image] epoch [85/100] bce:0.0221 supcon:4.8740 | train acc:0.9958 auroc:0.9999 centroid-auroc:0.9999 | test acc:0.6383 auroc:0.6539 centroid-auroc:0.6326
+26-12-02 08:44:58.760 - INFO: [image] epoch [90/100] bce:0.0203 supcon:4.8696 | train acc:0.9963 auroc:1.0000 centroid-auroc:1.0000 | test acc:0.6394 auroc:0.6540 centroid-auroc:0.6320
+26-12-02 08:44:58.849 - INFO: [image] epoch [95/100] bce:0.0189 supcon:4.8647 | train acc:0.9963 auroc:1.0000 centroid-auroc:1.0000 | test acc:0.6371 auroc:0.6538 centroid-auroc:0.6321
+26-12-02 08:44:58.980 - INFO: [image] epoch [100/100] bce:0.0185 supcon:4.8690 | train acc:0.9963 auroc:1.0000 centroid-auroc:1.0000 | test acc:0.6371 auroc:0.6538 centroid-auroc:0.6322
+26-12-02 08:44:59.013 - INFO: [image] cos(normal centroid, abnormal centroid) = 0.4634
+26-12-02 08:44:59.078 - INFO: [patch-layer6] Train: 34592 normal, 7213 abnormal | Test (mvtec): 27600 normal, 16387 abnormal
+26-12-02 08:44:59.803 - INFO: [patch-layer6] epoch [5/20] bce:0.0442 supcon:6.5654 | train acc:0.9949 auroc:0.9999 centroid-auroc:0.9999 | test acc:0.7650 auroc:0.8171 centroid-auroc:0.8105
+26-12-02 08:45:00.484 - INFO: [patch-layer6] epoch [10/20] bce:0.0008 supcon:6.4848 | train acc:1.0000 auroc:1.0000 centroid-auroc:1.0000 | test acc:0.7618 auroc:0.8189 centroid-auroc:0.8056
+26-12-02 08:45:01.125 - INFO: [patch-layer6] epoch [15/20] bce:0.0001 supcon:6.4763 | train acc:1.0000 auroc:1.0000 centroid-auroc:1.0000 | test acc:0.7596 auroc:0.8166 centroid-auroc:0.8018
+26-12-02 08:45:01.731 - INFO: [patch-layer6] epoch [20/20] bce:0.0001 supcon:6.4753 | train acc:1.0000 auroc:1.0000 centroid-auroc:1.0000 | test acc:0.7599 auroc:0.8173 centroid-auroc:0.8025
+26-12-02 08:45:01.914 - INFO: [patch-layer6] cos(normal centroid, abnormal centroid) = 0.1988
+26-12-02 08:45:01.938 - INFO: [patch-layer12] Train: 34592 normal, 7213 abnormal | Test (mvtec): 27600 normal, 16387 abnormal
+26-12-02 08:45:02.538 - INFO: [patch-layer12] epoch [5/20] bce:0.0253 supcon:6.5282 | train acc:0.9987 auroc:1.0000 centroid-auroc:1.0000 | test acc:0.8373 auroc:0.9076 centroid-auroc:0.8962
+26-12-02 08:45:03.116 - INFO: [patch-layer12] epoch [10/20] bce:0.0004 supcon:6.4769 | train acc:1.0000 auroc:1.0000 centroid-auroc:1.0000 | test acc:0.8347 auroc:0.9069 centroid-auroc:0.8974
+26-12-02 08:45:03.753 - INFO: [patch-layer12] epoch [15/20] bce:0.0001 supcon:6.4724 | train acc:1.0000 auroc:1.0000 centroid-auroc:1.0000 | test acc:0.8347 auroc:0.9068 centroid-auroc:0.8965
+26-12-02 08:45:04.317 - INFO: [patch-layer12] epoch [20/20] bce:0.0001 supcon:6.4717 | train acc:1.0000 auroc:1.0000 centroid-auroc:1.0000 | test acc:0.8343 auroc:0.9060 centroid-auroc:0.8963
+26-12-02 08:45:04.398 - INFO: [patch-layer12] cos(normal centroid, abnormal centroid) = 0.1727
+26-12-02 08:45:04.461 - INFO: [patch-layer18] Train: 34592 normal, 7213 abnormal | Test (mvtec): 27600 normal, 16387 abnormal
+26-12-02 08:45:05.089 - INFO: [patch-layer18] epoch [5/20] bce:0.0969 supcon:6.5855 | train acc:0.9823 auroc:0.9991 centroid-auroc:0.9987 | test acc:0.8341 auroc:0.8828 centroid-auroc:0.8910
+26-12-02 08:45:05.663 - INFO: [patch-layer18] epoch [10/20] bce:0.0246 supcon:6.5130 | train acc:0.9980 auroc:0.9998 centroid-auroc:0.9997 | test acc:0.8294 auroc:0.8736 centroid-auroc:0.8924
+26-12-02 08:45:06.227 - INFO: [patch-layer18] epoch [15/20] bce:0.0124 supcon:6.4932 | train acc:0.9991 auroc:1.0000 centroid-auroc:0.9999 | test acc:0.8290 auroc:0.8626 centroid-auroc:0.8863
+26-12-02 08:45:06.818 - INFO: [patch-layer18] epoch [20/20] bce:0.0089 supcon:6.4877 | train acc:0.9993 auroc:1.0000 centroid-auroc:0.9999 | test acc:0.8284 auroc:0.8620 centroid-auroc:0.8873
+26-12-02 08:45:06.891 - INFO: [patch-layer18] cos(normal centroid, abnormal centroid) = 0.3135
+26-12-02 08:45:06.947 - INFO: [patch-layer24] Train: 34592 normal, 7213 abnormal | Test (mvtec): 27600 normal, 16387 abnormal
+26-12-02 08:45:07.587 - INFO: [patch-layer24] epoch [5/20] bce:0.2142 supcon:6.6782 | train acc:0.9722 auroc:0.9940 centroid-auroc:0.9911 | test acc:0.8363 auroc:0.8968 centroid-auroc:0.9140
+26-12-02 08:45:08.153 - INFO: [patch-layer24] epoch [10/20] bce:0.0896 supcon:6.5875 | train acc:0.9852 auroc:0.9988 centroid-auroc:0.9978 | test acc:0.8279 auroc:0.8520 centroid-auroc:0.8915
+26-12-02 08:45:08.682 - INFO: [patch-layer24] epoch [15/20] bce:0.0513 supcon:6.5516 | train acc:0.9923 auroc:0.9996 centroid-auroc:0.9989 | test acc:0.8309 auroc:0.8488 centroid-auroc:0.8855
+26-12-02 08:45:09.230 - INFO: [patch-layer24] epoch [20/20] bce:0.0418 supcon:6.5421 | train acc:0.9946 auroc:0.9996 centroid-auroc:0.9990 | test acc:0.8278 auroc:0.8482 centroid-auroc:0.8873
+26-12-02 08:45:09.317 - INFO: [patch-layer24] cos(normal centroid, abnormal centroid) = 0.4756
+26-12-02 08:45:09.328 - INFO: Saved MLP a + centroids to /tmp/claude_prior_test.pth

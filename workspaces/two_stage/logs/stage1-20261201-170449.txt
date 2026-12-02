@@ -1,0 +1,28 @@
+26-12-01 17:04:49.300 - INFO: batch_size = 256
+26-12-01 17:04:49.300 - INFO: description = 
+26-12-01 17:04:49.300 - INFO: dropout = 0.1
+26-12-01 17:04:49.300 - INFO: epoch = 25
+26-12-01 17:04:49.300 - INFO: feat_batch_size = 16
+26-12-01 17:04:49.300 - INFO: hidden_dim = 512
+26-12-01 17:04:49.301 - INFO: image_size = 518
+26-12-01 17:04:49.301 - INFO: learning_rate = 0.001
+26-12-01 17:04:49.301 - INFO: model = ViT-L-14-336
+26-12-01 17:04:49.301 - INFO: no_cache = False
+26-12-01 17:04:49.301 - INFO: num_workers = 4
+26-12-01 17:04:49.301 - INFO: print_freq = 5
+26-12-01 17:04:49.301 - INFO: prior_ckpt = ./workspaces/two_stage/models/prior-visa-ViT-L-14-336.pth
+26-12-01 17:04:49.301 - INFO: residual = True
+26-12-01 17:04:49.301 - INFO: save_path = ./workspaces/two_stage
+26-12-01 17:04:49.301 - INFO: supcon_temperature = 0.1
+26-12-01 17:04:49.301 - INFO: supcon_weight = 1.0
+26-12-01 17:04:49.301 - INFO: testing_data = mvtec
+26-12-01 17:04:49.301 - INFO: training_data = ['visa']
+26-12-01 17:04:49.301 - INFO: weight_decay = 0.01
+26-12-01 17:04:54.055 - INFO: Train: 962 normal, 1200 abnormal | Test (mvtec): 467 normal, 1258 abnormal
+26-12-01 17:04:54.305 - INFO: epoch [5/25] bce:0.4042 supcon:5.3935 | train acc:0.8363 auroc:0.9212 centroid-auroc:0.9198 | test acc:0.6672 auroc:0.6329 centroid-auroc:0.6378
+26-12-01 17:04:54.435 - INFO: epoch [10/25] bce:0.2931 supcon:5.3142 | train acc:0.8700 auroc:0.9509 centroid-auroc:0.9500 | test acc:0.6672 auroc:0.6314 centroid-auroc:0.6234
+26-12-01 17:04:54.535 - INFO: epoch [15/25] bce:0.2362 supcon:5.2271 | train acc:0.9001 auroc:0.9711 centroid-auroc:0.9695 | test acc:0.6858 auroc:0.6334 centroid-auroc:0.6164
+26-12-01 17:04:54.611 - INFO: epoch [20/25] bce:0.1863 supcon:5.1912 | train acc:0.9186 auroc:0.9787 centroid-auroc:0.9765 | test acc:0.6864 auroc:0.6350 centroid-auroc:0.6162
+26-12-01 17:04:54.722 - INFO: epoch [25/25] bce:0.1673 supcon:5.1644 | train acc:0.9269 auroc:0.9803 centroid-auroc:0.9786 | test acc:0.6864 auroc:0.6349 centroid-auroc:0.6154
+26-12-01 17:04:54.766 - INFO: cos(normal centroid, abnormal centroid) = 0.8048
+26-12-01 17:04:54.768 - INFO: Saved MLP a + centroids to ./workspaces/two_stage/models/prior-visa-ViT-L-14-336.pth

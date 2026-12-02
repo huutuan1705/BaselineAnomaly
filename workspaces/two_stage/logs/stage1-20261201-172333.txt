@@ -1,0 +1,43 @@
+26-12-01 17:23:33.183 - INFO: batch_size = 256
+26-12-01 17:23:33.183 - INFO: description = 
+26-12-01 17:23:33.183 - INFO: dropout = 0.1
+26-12-01 17:23:33.183 - INFO: epoch = 100
+26-12-01 17:23:33.183 - INFO: feat_batch_size = 16
+26-12-01 17:23:33.183 - INFO: hidden_dim = 512
+26-12-01 17:23:33.183 - INFO: image_size = 518
+26-12-01 17:23:33.183 - INFO: learning_rate = 0.001
+26-12-01 17:23:33.183 - INFO: model = ViT-L-14-336
+26-12-01 17:23:33.183 - INFO: no_cache = False
+26-12-01 17:23:33.183 - INFO: num_workers = 4
+26-12-01 17:23:33.183 - INFO: print_freq = 5
+26-12-01 17:23:33.183 - INFO: prior_ckpt = ./workspaces/two_stage/models/prior-visa-ViT-L-14-336.pth
+26-12-01 17:23:33.183 - INFO: residual = True
+26-12-01 17:23:33.183 - INFO: save_path = ./workspaces/two_stage
+26-12-01 17:23:33.183 - INFO: supcon_temperature = 0.1
+26-12-01 17:23:33.183 - INFO: supcon_weight = 1.0
+26-12-01 17:23:33.183 - INFO: testing_data = mvtec
+26-12-01 17:23:33.183 - INFO: training_data = ['visa']
+26-12-01 17:23:33.183 - INFO: weight_decay = 0.01
+26-12-01 17:23:37.808 - INFO: Train: 962 normal, 1200 abnormal | Test (mvtec): 467 normal, 1258 abnormal
+26-12-01 17:23:38.048 - INFO: epoch [5/100] bce:0.4086 supcon:5.3929 | train acc:0.8326 auroc:0.9203 centroid-auroc:0.9204 | test acc:0.6626 auroc:0.6324 centroid-auroc:0.6370
+26-12-01 17:23:38.148 - INFO: epoch [10/100] bce:0.2962 supcon:5.3166 | train acc:0.8747 auroc:0.9571 centroid-auroc:0.9548 | test acc:0.6684 auroc:0.6304 centroid-auroc:0.6210
+26-12-01 17:23:38.232 - INFO: epoch [15/100] bce:0.1998 supcon:5.2082 | train acc:0.9103 auroc:0.9734 centroid-auroc:0.9719 | test acc:0.6846 auroc:0.6351 centroid-auroc:0.6134
+26-12-01 17:23:38.305 - INFO: epoch [20/100] bce:0.1640 supcon:5.1495 | train acc:0.9297 auroc:0.9829 centroid-auroc:0.9824 | test acc:0.6841 auroc:0.6386 centroid-auroc:0.6060
+26-12-01 17:23:38.412 - INFO: epoch [25/100] bce:0.1745 supcon:5.1450 | train acc:0.9362 auroc:0.9903 centroid-auroc:0.9898 | test acc:0.6748 auroc:0.6443 centroid-auroc:0.6087
+26-12-01 17:23:38.518 - INFO: epoch [30/100] bce:0.1327 supcon:5.0926 | train acc:0.9482 auroc:0.9916 centroid-auroc:0.9911 | test acc:0.6649 auroc:0.6417 centroid-auroc:0.5989
+26-12-01 17:23:38.623 - INFO: epoch [35/100] bce:0.1271 supcon:5.0735 | train acc:0.9325 auroc:0.9865 centroid-auroc:0.9847 | test acc:0.6783 auroc:0.6481 centroid-auroc:0.6036
+26-12-01 17:23:38.742 - INFO: epoch [40/100] bce:0.0933 supcon:5.0370 | train acc:0.9584 auroc:0.9957 centroid-auroc:0.9948 | test acc:0.6620 auroc:0.6442 centroid-auroc:0.5905
+26-12-01 17:23:38.842 - INFO: epoch [45/100] bce:0.0937 supcon:5.0329 | train acc:0.9736 auroc:0.9971 centroid-auroc:0.9971 | test acc:0.6516 auroc:0.6445 centroid-auroc:0.5920
+26-12-01 17:23:38.919 - INFO: epoch [50/100] bce:0.0700 supcon:4.9782 | train acc:0.9810 auroc:0.9986 centroid-auroc:0.9985 | test acc:0.6551 auroc:0.6418 centroid-auroc:0.5829
+26-12-01 17:23:39.042 - INFO: epoch [55/100] bce:0.0463 supcon:4.9355 | train acc:0.9833 auroc:0.9992 centroid-auroc:0.9991 | test acc:0.6487 auroc:0.6426 centroid-auroc:0.5844
+26-12-01 17:23:39.153 - INFO: epoch [60/100] bce:0.0444 supcon:4.9329 | train acc:0.9801 auroc:0.9992 centroid-auroc:0.9990 | test acc:0.6441 auroc:0.6477 centroid-auroc:0.5975
+26-12-01 17:23:39.270 - INFO: epoch [65/100] bce:0.0498 supcon:4.9492 | train acc:0.9746 auroc:0.9984 centroid-auroc:0.9978 | test acc:0.6330 auroc:0.6471 centroid-auroc:0.5977
+26-12-01 17:23:39.387 - INFO: epoch [70/100] bce:0.0326 supcon:4.9124 | train acc:0.9917 auroc:0.9997 centroid-auroc:0.9997 | test acc:0.6377 auroc:0.6468 centroid-auroc:0.5955
+26-12-01 17:23:39.500 - INFO: epoch [75/100] bce:0.0299 supcon:4.8994 | train acc:0.9944 auroc:0.9999 centroid-auroc:0.9999 | test acc:0.6261 auroc:0.6476 centroid-auroc:0.6004
+26-12-01 17:23:39.617 - INFO: epoch [80/100] bce:0.0237 supcon:4.8814 | train acc:0.9949 auroc:0.9999 centroid-auroc:0.9999 | test acc:0.6243 auroc:0.6483 centroid-auroc:0.6032
+26-12-01 17:23:39.721 - INFO: epoch [85/100] bce:0.0215 supcon:4.8787 | train acc:0.9968 auroc:0.9999 centroid-auroc:0.9999 | test acc:0.6243 auroc:0.6482 centroid-auroc:0.6025
+26-12-01 17:23:39.849 - INFO: epoch [90/100] bce:0.0233 supcon:4.8801 | train acc:0.9968 auroc:0.9999 centroid-auroc:0.9999 | test acc:0.6220 auroc:0.6483 centroid-auroc:0.6023
+26-12-01 17:23:39.960 - INFO: epoch [95/100] bce:0.0199 supcon:4.8762 | train acc:0.9963 auroc:0.9999 centroid-auroc:0.9999 | test acc:0.6220 auroc:0.6485 centroid-auroc:0.6036
+26-12-01 17:23:40.064 - INFO: epoch [100/100] bce:0.0213 supcon:4.8805 | train acc:0.9968 auroc:0.9999 centroid-auroc:0.9999 | test acc:0.6214 auroc:0.6484 centroid-auroc:0.6032
+26-12-01 17:23:40.084 - INFO: cos(normal centroid, abnormal centroid) = 0.4703
+26-12-01 17:23:40.087 - INFO: Saved MLP a + centroids to ./workspaces/two_stage/models/prior-visa-ViT-L-14-336.pth
