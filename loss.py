@@ -105,3 +105,88 @@ class BinaryDiceLoss(nn.Module):
         # 计算一个批次中平均每张图的损失
         loss = 1 - N_dice_eff.sum() / N
         return loss
+
+
+# ----------------------------------------------------------------------------------------------
+# Loss cho huấn luyện 2 stage
+# ----------------------------------------------------------------------------------------------
+class SupConLoss(nn.Module):
+    """Supervised Contrastive Loss (Khosla et al., NeurIPS 2020), bản single-view.
+
+    Với mỗi anchor, positive là mọi sample cùng nhãn trong batch, negative là các
+    sample khác nhãn.
+    """
+
+    def __init__(self, temperature=0.1):
+        super().__init__()
+        self.temperature = temperature
+
+    def forward(self, features, labels):
+        z = F.normalize(features, dim=-1)
+        sim = z @ z.t() / self.temperature
+
+        self_mask = torch.eye(len(z), dtype=torch.bool, device=z.device)
+        sim = sim.masked_fill(self_mask, float('-inf'))
+        log_prob = sim - torch.logsumexp(sim, dim=1, keepdim=True)
+
+        pos_mask = (labels[:, None] == labels[None, :]) & ~self_mask
+        n_pos = pos_mask.sum(dim=1)
+        loss = -log_prob.masked_fill(~pos_mask, 0.0).sum(dim=1) / n_pos.clamp(min=1)
+
+        valid = n_pos > 0
+        if not valid.any():
+            return features.sum() * 0.0
+        return loss[valid].mean()
+
+
+def prompt_centroid_loss(prompt_generator, image_features, centroids, labels,
+                         temperature=0.07, detach_centroid=False):
+    """Loss kéo / đẩy prompt theo centroid, tính trên từng MLP b_i.
+
+    prompt_generator: PromptGenerator hiện có (generators[i] chính là MLP b_i).
+    image_features:   (B, D) feature frozen CLS, đúng input đang dùng để sinh p_i.
+    centroids:        (2, D), hàng 0 = normal centroid, hàng 1 = abnormal centroid.
+    labels:           (B,) 0 = normal, 1 = abnormal.
+
+    Với mỗi i: p_i = b_i(image), ~p_i = b_i(centroid). Loss là cross-entropy trên
+    [cos(p_i, ~p_i normal), cos(p_i, ~p_i abnormal)] / temperature, tức là kéo về
+    centroid cùng nhãn và đẩy ra centroid khác nhãn trong cùng một số hạng.
+
+    Trả về (loss, acc), acc = tỉ lệ prompt nằm gần centroid đúng nhãn hơn.
+    """
+    labels = labels.long()
+    losses, accs = [], []
+    for generator in prompt_generator.generators:
+        prompt = F.normalize(generator(image_features), dim=-1)      # (B, L * C)
+        centroid_prompt = generator(centroids)                       # (2, L * C)
+        if detach_centroid:
+            centroid_prompt = centroid_prompt.detach()
+        centroid_prompt = F.normalize(centroid_prompt, dim=-1)
+
+        logits = prompt @ centroid_prompt.t() / temperature          # (B, 2)
+        losses.append(F.cross_entropy(logits, labels))
+        accs.append((logits.argmax(dim=1) == labels).float().mean())
+
+    return torch.stack(losses).mean(), torch.stack(accs).mean().detach()
+
+
+def patch_centroid_loss(logits, patch_labels):
+    """Kéo patch về centroid cùng nhãn, đẩy ra centroid khác nhãn (cross-entropy cân bằng 2 lớp).
+
+    Trả về (loss, acc); acc là balanced accuracy của việc gán patch vào centroid gần hơn.
+    """
+    labels = patch_labels.flatten()
+    losses, accs = [], []
+    for layer_logits in logits:
+        layer_logits = layer_logits.flatten(0, 1)
+        ce = F.cross_entropy(layer_logits, labels.clamp(min=0), reduction='none')
+        correct = (layer_logits.argmax(dim=1) == labels).float()
+        per_class_loss, per_class_acc = [], []
+        for c in (0, 1):
+            m = labels == c
+            if m.any():
+                per_class_loss.append(ce[m].mean())
+                per_class_acc.append(correct[m].mean())
+        losses.append(torch.stack(per_class_loss).mean())
+        accs.append(torch.stack(per_class_acc).mean())
+    return torch.stack(losses).mean(), torch.stack(accs).mean().detach()

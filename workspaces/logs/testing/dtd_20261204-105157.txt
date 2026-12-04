@@ -1,0 +1,34 @@
+26-12-04 10:51:57.066 - INFO: batch_size = 1
+26-12-04 10:51:57.066 - INFO: ckt_path = workspaces/models/1s-pretrained-['visa']-ViT-L-14-336-prompted-True-using-prompted-image_best.pth
+26-12-04 10:51:57.066 - INFO: class_name = candle
+26-12-04 10:51:57.066 - INFO: early_pool = True
+26-12-04 10:51:57.066 - INFO: image_path = asset/img.png
+26-12-04 10:51:57.066 - INFO: image_size = 518
+26-12-04 10:51:57.066 - INFO: k_clusters = 20
+26-12-04 10:51:57.066 - INFO: model = ViT-L-14-336
+26-12-04 10:51:57.066 - INFO: prompt_temperature = 0.07
+26-12-04 10:51:57.066 - INFO: prompting_branch = VL
+26-12-04 10:51:57.066 - INFO: prompting_depth = 4
+26-12-04 10:51:57.066 - INFO: prompting_length = 2
+26-12-04 10:51:57.066 - INFO: prompting_type = SD
+26-12-04 10:51:57.066 - INFO: save_fig = False
+26-12-04 10:51:57.066 - INFO: save_name = test.png
+26-12-04 10:51:57.066 - INFO: save_path = ./workspaces
+26-12-04 10:51:57.066 - INFO: seg_text_mode = prompted
+26-12-04 10:51:57.066 - INFO: selected_layers = None
+26-12-04 10:51:57.066 - INFO: testing_data = dtd
+26-12-04 10:51:57.066 - INFO: testing_model = dataset
+26-12-04 10:51:57.066 - INFO: use_hsf = True
+26-12-04 10:55:42.765 - INFO:     Blotchy_099 		I-Auroc:90.56 	I-F1:93.49 	I-AP:97.19 	P-Auroc:98.57 	P-F1:59.77 	P-AP:62.20 	P-AUPRO:18.98
+26-12-04 10:55:42.766 - INFO:     Fibrous_183 		I-Auroc:78.81 	I-F1:88.89 	I-AP:95.15 	P-Auroc:89.97 	P-F1:48.42 	P-AP:43.74 	P-AUPRO:10.22
+26-12-04 10:55:42.766 - INFO:     Marbled_078 		I-Auroc:69.09 	I-F1:88.89 	I-AP:91.90 	P-Auroc:99.21 	P-F1:70.63 	P-AP:75.40 	P-AUPRO:23.53
+26-12-04 10:55:42.766 - INFO:      Matted_069 		I-Auroc:73.61 	I-F1:89.27 	I-AP:92.59 	P-Auroc:95.41 	P-F1:52.23 	P-AP:50.84 	P-AUPRO:18.64
+26-12-04 10:55:42.766 - INFO:        Mesh_114 		I-Auroc:71.77 	I-F1:82.05 	I-AP:88.82 	P-Auroc:90.12 	P-F1:59.64 	P-AP:51.75 	P-AUPRO:17.44
+26-12-04 10:55:42.766 - INFO:  Perforated_037 		I-Auroc:89.88 	I-F1:91.57 	I-AP:97.59 	P-Auroc:97.05 	P-F1:63.71 	P-AP:65.79 	P-AUPRO:13.44
+26-12-04 10:55:42.766 - INFO:  Stratified_154 		I-Auroc:94.88 	I-F1:93.90 	I-AP:98.74 	P-Auroc:97.07 	P-F1:63.94 	P-AP:63.58 	P-AUPRO:5.82
+26-12-04 10:55:42.766 - INFO:       Woven_001 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.77 	P-F1:67.85 	P-AP:75.99 	P-AUPRO:52.21
+26-12-04 10:55:42.766 - INFO:       Woven_068 		I-Auroc:95.56 	I-F1:92.31 	I-AP:97.46 	P-Auroc:98.68 	P-F1:65.03 	P-AP:64.51 	P-AUPRO:18.61
+26-12-04 10:55:42.766 - INFO:       Woven_104 		I-Auroc:89.75 	I-F1:91.67 	I-AP:97.58 	P-Auroc:91.35 	P-F1:50.29 	P-AP:43.34 	P-AUPRO:9.63
+26-12-04 10:55:42.766 - INFO:       Woven_125 		I-Auroc:87.85 	I-F1:90.06 	I-AP:97.09 	P-Auroc:99.66 	P-F1:71.83 	P-AP:77.41 	P-AUPRO:60.57
+26-12-04 10:55:42.766 - INFO:       Woven_127 		I-Auroc:77.23 	I-F1:76.19 	I-AP:85.31 	P-Auroc:93.02 	P-F1:54.61 	P-AP:49.18 	P-AUPRO:7.25
+26-12-04 10:55:42.766 - INFO:         Average 		I-Auroc:84.91 	I-F1:89.86 	I-AP:94.95 	P-Auroc:95.82 	P-F1:60.66 	P-AP:60.31 	P-AUPRO:21.36

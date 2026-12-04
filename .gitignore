@@ -8,6 +8,7 @@
 /workspaces/images/
 /workspaces/csvs/
 /workspaces/tensorboard/
+/workspaces/features/
 /workspaces/two_stage/models/
 /workspaces/two_stage/tensorboard/
 /workspaces/two_stage/images/

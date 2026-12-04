@@ -1,0 +1,25 @@
+26-12-04 10:25:28.080 - INFO: batch_size = 1
+26-12-04 10:25:28.080 - INFO: ckt_path = workspaces/models/1s-pretrained-['visa']-ViT-L-14-336-prompted-True-using-prompted-image_best.pth
+26-12-04 10:25:28.080 - INFO: class_name = candle
+26-12-04 10:25:28.080 - INFO: early_pool = True
+26-12-04 10:25:28.080 - INFO: image_path = asset/img.png
+26-12-04 10:25:28.080 - INFO: image_size = 518
+26-12-04 10:25:28.080 - INFO: k_clusters = 20
+26-12-04 10:25:28.080 - INFO: model = ViT-L-14-336
+26-12-04 10:25:28.080 - INFO: prompt_temperature = 0.07
+26-12-04 10:25:28.080 - INFO: prompting_branch = VL
+26-12-04 10:25:28.080 - INFO: prompting_depth = 4
+26-12-04 10:25:28.080 - INFO: prompting_length = 2
+26-12-04 10:25:28.080 - INFO: prompting_type = SD
+26-12-04 10:25:28.080 - INFO: save_fig = False
+26-12-04 10:25:28.080 - INFO: save_name = test.png
+26-12-04 10:25:28.080 - INFO: save_path = ./workspaces
+26-12-04 10:25:28.080 - INFO: seg_text_mode = prompted
+26-12-04 10:25:28.081 - INFO: selected_layers = None
+26-12-04 10:25:28.081 - INFO: testing_data = btad
+26-12-04 10:25:28.081 - INFO: testing_model = dataset
+26-12-04 10:25:28.081 - INFO: use_hsf = True
+26-12-04 10:27:59.842 - INFO:              01 		I-Auroc:90.96 	I-F1:92.93 	I-AP:95.56 	P-Auroc:95.85 	P-F1:57.64 	P-AP:57.01 	P-AUPRO:16.24
+26-12-04 10:27:59.842 - INFO:              02 		I-Auroc:83.67 	I-F1:93.65 	I-AP:97.38 	P-Auroc:95.33 	P-F1:61.86 	P-AP:62.78 	P-AUPRO:42.68
+26-12-04 10:27:59.842 - INFO:              03 		I-Auroc:89.12 	I-F1:66.67 	I-AP:63.32 	P-Auroc:98.11 	P-F1:43.10 	P-AP:33.36 	P-AUPRO:68.41
+26-12-04 10:27:59.842 - INFO:         Average 		I-Auroc:87.92 	I-F1:84.41 	I-AP:85.42 	P-Auroc:96.43 	P-F1:54.20 	P-AP:51.05 	P-AUPRO:42.44

@@ -3,8 +3,9 @@ from collections import defaultdict
 import numpy as np
 import torch
 
-from .prior import (StatePromptGenerator, make_state_text_encoder, prompt_centroid_loss,
-                    patch_labels_from_mask, patch_prototype_logits, patch_centroid_loss, patch_prototype_map)
+from loss import prompt_centroid_loss, patch_centroid_loss
+from .prior import (StatePromptGenerator, make_state_text_encoder,
+                    patch_labels_from_mask, patch_prototype_logits, patch_prototype_map)
 from .trainer import AdaCLIP_Trainer
 
 
@@ -19,7 +20,7 @@ class TwoStageTrainer(AdaCLIP_Trainer):
 
     Mọi thứ được gắn vào Baseline bằng cách thay module / forward hook, không sửa code cũ.
     Checkpoint lưu thêm các centroid (khoá `prior_*`); phải load bằng TwoStageTrainer
-    (train_stage2.py --eval_only) thì state prompt và bản đồ prototype mới được áp dụng.
+    (train.py --stage 2 --eval_only True) thì state prompt và bản đồ prototype mới được áp dụng.
     """
 
     def __init__(self, *args, prior_ckpt,
@@ -60,7 +61,7 @@ class TwoStageTrainer(AdaCLIP_Trainer):
         self.use_patch = patch_loss_weight > 0 or proto_map_weight > 0
         if self.use_patch:
             if 'patch_centroids' not in prior:
-                raise ValueError(f'{prior_ckpt} không có centroid mức patch, hãy chạy lại train_stage1.py.')
+                raise ValueError(f'{prior_ckpt} không có centroid mức patch, hãy chạy lại train.py --stage 1.')
             if list(prior['patch_layers']) != list(self.feat_list):
                 raise ValueError(f"Centroid patch của các tầng {prior['patch_layers']}, "
                                  f"mô hình dùng các tầng {self.feat_list}.")

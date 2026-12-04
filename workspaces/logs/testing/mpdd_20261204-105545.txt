@@ -1,0 +1,28 @@
+26-12-04 10:55:45.075 - INFO: batch_size = 1
+26-12-04 10:55:45.075 - INFO: ckt_path = workspaces/models/1s-pretrained-['visa']-ViT-L-14-336-prompted-True-using-prompted-image_best.pth
+26-12-04 10:55:45.076 - INFO: class_name = candle
+26-12-04 10:55:45.076 - INFO: early_pool = True
+26-12-04 10:55:45.076 - INFO: image_path = asset/img.png
+26-12-04 10:55:45.076 - INFO: image_size = 518
+26-12-04 10:55:45.076 - INFO: k_clusters = 20
+26-12-04 10:55:45.076 - INFO: model = ViT-L-14-336
+26-12-04 10:55:45.076 - INFO: prompt_temperature = 0.07
+26-12-04 10:55:45.076 - INFO: prompting_branch = VL
+26-12-04 10:55:45.076 - INFO: prompting_depth = 4
+26-12-04 10:55:45.076 - INFO: prompting_length = 2
+26-12-04 10:55:45.076 - INFO: prompting_type = SD
+26-12-04 10:55:45.076 - INFO: save_fig = False
+26-12-04 10:55:45.076 - INFO: save_name = test.png
+26-12-04 10:55:45.076 - INFO: save_path = ./workspaces
+26-12-04 10:55:45.076 - INFO: seg_text_mode = prompted
+26-12-04 10:55:45.076 - INFO: selected_layers = None
+26-12-04 10:55:45.076 - INFO: testing_data = mpdd
+26-12-04 10:55:45.076 - INFO: testing_model = dataset
+26-12-04 10:55:45.076 - INFO: use_hsf = True
+26-12-04 10:57:29.036 - INFO:   bracket_black 		I-Auroc:61.84 	I-F1:76.92 	I-AP:72.69 	P-Auroc:98.12 	P-F1:16.49 	P-AP:8.31 	P-AUPRO:65.27
+26-12-04 10:57:29.036 - INFO:   bracket_brown 		I-Auroc:53.24 	I-F1:80.31 	I-AP:69.93 	P-Auroc:95.39 	P-F1:18.49 	P-AP:11.67 	P-AUPRO:18.77
+26-12-04 10:57:29.036 - INFO:   bracket_white 		I-Auroc:66.67 	I-F1:72.29 	I-AP:68.55 	P-Auroc:98.41 	P-F1:4.44 	P-AP:1.65 	P-AUPRO:11.47
+26-12-04 10:57:29.036 - INFO:       connector 		I-Auroc:67.14 	I-F1:58.06 	I-AP:55.18 	P-Auroc:98.10 	P-F1:34.35 	P-AP:28.49 	P-AUPRO:41.50
+26-12-04 10:57:29.036 - INFO:     metal_plate 		I-Auroc:89.17 	I-F1:88.61 	I-AP:96.34 	P-Auroc:94.76 	P-F1:66.51 	P-AP:62.73 	P-AUPRO:13.01
+26-12-04 10:57:29.036 - INFO:           tubes 		I-Auroc:90.15 	I-F1:87.90 	I-AP:95.79 	P-Auroc:99.02 	P-F1:68.86 	P-AP:72.96 	P-AUPRO:58.72
+26-12-04 10:57:29.036 - INFO:         Average 		I-Auroc:71.37 	I-F1:77.35 	I-AP:76.41 	P-Auroc:97.30 	P-F1:34.86 	P-AP:30.97 	P-AUPRO:34.79

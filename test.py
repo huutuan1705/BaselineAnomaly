@@ -7,6 +7,7 @@ from tqdm import tqdm
 import argparse
 import json
 import os
+from datetime import datetime
 import torch
 from scipy.ndimage import gaussian_filter
 import cv2
@@ -31,8 +32,11 @@ def train(args):
 
     save_fig = args.save_fig
 
-    # Logger
-    logger = Logger('log.txt')
+    # Logger: mỗi lần test một file riêng trong <save_path>/logs/testing/
+    log_dir = os.path.join(args.save_path, 'logs', 'testing')
+    os.makedirs(log_dir, exist_ok=True)
+    log_name = args.testing_data if args.testing_model == 'dataset' else f'image-{args.class_name}'
+    logger = Logger(os.path.join(log_dir, f'{log_name}_{datetime.now().strftime("%Y%m%d-%H%M%S")}.txt'))
 
     # Print basic information
     for key, value in sorted(vars(args).items()):
