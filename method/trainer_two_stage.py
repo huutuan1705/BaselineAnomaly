@@ -2,8 +2,9 @@ from collections import defaultdict
 
 import numpy as np
 import torch
+import torch.nn.functional as F
 
-from loss import prompt_centroid_loss, patch_centroid_loss
+from loss import prompt_centroid_loss, patch_centroid_loss, feature_consistency_loss
 from .prior import (StatePromptGenerator, make_state_text_encoder,
                     patch_labels_from_mask, patch_prototype_logits, patch_prototype_map)
 from .trainer import AdaCLIP_Trainer
@@ -27,8 +28,32 @@ class TwoStageTrainer(AdaCLIP_Trainer):
                  centroid_loss_weight=1.0, centroid_temperature=0.07, detach_centroid=False,
                  state_prompt=True, state_prompt_scale=1.0,
                  patch_loss_weight=1.0, patch_temperature=0.07, proto_map_weight=0.5,
-                 patch_abnormal_ratio=0.25, **kwargs):
+                 patch_abnormal_ratio=0.25,
+                 text_reg_weight=0.0, image_reg_weight=0.0, rep_loss_weight=0.0,
+                 aug_image_losses=True, patch_fuse=True, **kwargs):
         super().__init__(*args, **kwargs)
+
+        # patch_fuse=False: điểm ảnh chỉ từ CLS. Hai module vẫn được tạo trong Baseline (giữ nguyên RNG lúc
+        # khởi tạo và thứ tự shuffle) rồi mới gỡ; tham số cũ còn trong optimizer nhưng không có gradient.
+        self.patch_fuse = patch_fuse
+        if not patch_fuse:
+            self.clip_model.patch_fuse = False
+            self.clip_model.patch_token_layer = None
+            self.clip_model.fuse = None
+
+        # False: mẫu đã augment chỉ đóng góp vào loss mức pixel (seg + patch centroid); các loss mức ảnh
+        # (cls, centroid, B1) chỉ tính trên mẫu sạch. Nhánh ảnh không học bất biến với lật / màu, và
+        # không bị lệch phân phối so với centroid của stage 1 (tính trên feature sạch).
+        self.aug_image_losses = aug_image_losses
+
+        # B1: loss nhất quán giữa đặc trưng có prompt và đặc trưng CLIP gốc (0 = tắt)
+        self.text_reg_weight = text_reg_weight
+        self.image_reg_weight = image_reg_weight
+
+        # L_ce^r (MMRL): CE giữa f_r (output visual prompt ở block cuối) và text feature có prompt (0 = tắt)
+        self.rep_loss_weight = rep_loss_weight
+        if rep_loss_weight > 0 and not self.clip_model.enable_visual_prompt:
+            raise ValueError("rep_loss_weight > 0 cần visual prompt: prompting_branch phải chứa 'V'.")
 
         if not self.clip_model.enable_text_prompt:
             raise ValueError("Centroid loss cần text prompt: prompting_branch phải chứa 'L'.")
@@ -112,7 +137,18 @@ class TwoStageTrainer(AdaCLIP_Trainer):
     def save(self, path):
         super().save(path)
         self.save_dict.update({k: v for k, v in self.state_dict().items() if k.startswith('prior_')})
+        if not self.patch_fuse:
+            self.save_dict['meta_patch_fuse'] = False
         torch.save(self.save_dict, path)
+
+    def load(self, path):
+        state = torch.load(path, map_location=self.device)
+        trained = state.pop('meta_patch_fuse', True)
+        if trained != self.patch_fuse:
+            # load_state_dict(strict=False) sẽ im lặng bỏ qua phần lệch, nên dừng ở đây
+            raise ValueError(f'{path} được train với --patch_fuse {trained}, nhưng đang chạy với '
+                             f'--patch_fuse {self.patch_fuse}.')
+        self.load_state_dict(state, strict=False)
 
     # ------------------------------------------------------------------ train
     def train_one_batch(self, items):
@@ -134,8 +170,15 @@ class TwoStageTrainer(AdaCLIP_Trainer):
         is_anomaly[is_anomaly <= 0.5] = 0
         loss = 0
 
+        # Mẫu dùng cho các loss mức ảnh
+        keep = torch.ones_like(is_anomaly, dtype=torch.bool)
+        if not self.aug_image_losses and 'augmented' in items:
+            keep = ~torch.as_tensor(items['augmented'], dtype=torch.bool, device=self.device)
+        has_clean = bool(keep.any())
+
         # classification loss
-        classification_loss = self.loss_focal(anomaly_score, is_anomaly.unsqueeze(1))
+        classification_loss = (self.loss_focal(anomaly_score[keep], is_anomaly[keep].unsqueeze(1))
+                               if has_clean else anomaly_score.sum() * 0.0)
         loss += classification_loss
 
         # seg loss
@@ -148,12 +191,12 @@ class TwoStageTrainer(AdaCLIP_Trainer):
         with torch.amp.autocast('cuda', enabled=False):
             # centroid loss mức ảnh: kéo p_i về ~p_i cùng nhãn, đẩy ra ~p_i khác nhãn
             frozen_cls = self._captured.pop('frozen_cls').detach().float()
-            if self.centroid_loss_weight > 0:
+            if self.centroid_loss_weight > 0 and has_clean:
                 centroid_loss, centroid_acc = prompt_centroid_loss(
                     self.clip_model.text_prompter.prompt_generator,
-                    frozen_cls,
+                    frozen_cls[keep],
                     self.prior_centroids,
-                    is_anomaly,
+                    is_anomaly[keep],
                     temperature=self.centroid_temperature,
                     detach_centroid=self.detach_centroid,
                 )
@@ -168,6 +211,30 @@ class TwoStageTrainer(AdaCLIP_Trainer):
                 patch_loss, patch_acc = patch_centroid_loss(self._patch_logits(seg_raw), patch_labels)
                 loss += self.patch_loss_weight * patch_loss
                 stats.update(patch_loss=patch_loss, patch_acc=patch_acc)
+
+            # B1: kéo text feature (prompted) về text feature CLIP gốc, và image feature (visual prompt)
+            # về CLS của CLIP gốc. Text feature chỉ dùng cho điểm mức ảnh (nhánh seg dùng text frozen),
+            # nên B1 chủ yếu tác động lên tính tổng quát mức ảnh.
+            reg = self.clip_model.__dict__.pop('reg_cache', None)
+            if reg is not None and self.text_reg_weight > 0 and has_clean:
+                text_reg = feature_consistency_loss(reg['text'][keep], reg['frozen_text'][keep], dim=1)
+                loss += self.text_reg_weight * text_reg
+                stats.update(text_reg=text_reg)
+            if reg is not None and self.image_reg_weight > 0 and has_clean:
+                image_reg = feature_consistency_loss(reg['image'][keep], reg['frozen_image'][keep], dim=-1)
+                loss += self.image_reg_weight * image_reg
+                stats.update(image_reg=image_reg)
+
+            # L_ce^r (MMRL): f_r phân loại normal / abnormal bằng text feature có prompt. w không detach:
+            # gradient đi vào cả visual prompt lẫn text prompt generator. Chỉ dùng lúc train.
+            if reg is not None and self.rep_loss_weight > 0 and has_clean:
+                f_r = F.normalize(reg['rep'][keep].float(), dim=-1, eps=1e-6)       # (B, D)
+                logits = 100.0 * torch.einsum('bd,bdk->bk', f_r, reg['text'][keep].float())  # (B, 2)
+                rep_prob = torch.softmax(logits, dim=1)
+                rep_loss = self.loss_focal(rep_prob, is_anomaly[keep].unsqueeze(1))
+                loss += self.rep_loss_weight * rep_loss
+                rep_acc = ((rep_prob[:, 1] > 0.5).float() == is_anomaly[keep].float()).float().mean()
+                stats.update(rep_loss=rep_loss, rep_acc=rep_acc)
 
         self.optimizer.zero_grad()
         loss.backward()

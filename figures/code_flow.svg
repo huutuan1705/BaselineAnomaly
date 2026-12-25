@@ -1,0 +1,311 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1900" viewBox="0 0 1800 1900"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#3a4656"/></marker></defs>
+<rect x="0" y="0" width="1800" height="1900" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text x="30" y="34" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="24" text-anchor="start" font-weight="bold" fill="#1c2430" dominant-baseline="central">Luồng code BaselineAnomaly</text>
+<text x="30" y="62" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#5b6675" dominant-baseline="central">Số liệu theo train.sh hiện tại (exp 20: train VisA, test MVTec). B = batch size.</text>
+<rect x="960" y="36" width="24" height="16" rx="3" fill="#ffffff" stroke="#7d8a9a" stroke-width="1.4"/>
+<text x="992" y="45" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1c2430" dominant-baseline="central">bước code</text>
+<rect x="1088.759375" y="36" width="24" height="16" rx="3" fill="#dcf1df" stroke="#3f8f52" stroke-width="1.4"/>
+<text x="1120.759375" y="45" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1c2430" dominant-baseline="central">có tham số học</text>
+<rect x="1242.9171875000002" y="36" width="24" height="16" rx="3" fill="#dfeaf8" stroke="#4a7fb8" stroke-width="1.4"/>
+<text x="1274.9171875000002" y="45" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1c2430" dominant-baseline="central">CLIP đóng băng</text>
+<rect x="1402.6453125000003" y="36" width="24" height="16" rx="3" fill="#f6ecd2" stroke="#a98632" stroke-width="1.4"/>
+<text x="1434.6453125000003" y="45" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1c2430" dominant-baseline="central">file trên đĩa</text>
+<rect x="1532.9609375000002" y="36" width="24" height="16" rx="3" fill="#1c2430" stroke="#1c2430" stroke-width="1.4"/>
+<text x="1564.9609375000002" y="45" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1c2430" dominant-baseline="central">đầu ra</text>
+<rect x="30" y="86" width="1740" height="186" rx="10" fill="#fafbfc" stroke="#c9d0d9" stroke-width="1.2"/>
+<text x="50" y="111" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="17" text-anchor="start" font-weight="bold" fill="#1c2430" dominant-baseline="central">1 · Toàn cảnh</text>
+<text x="174.3109375" y="112" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#5b6675" dominant-baseline="central">train.sh gọi train.py một lần, sau đó gọi test.py cho 6 dataset còn lại; test.sh chỉ chạy lại phần test</text>
+<rect x="50.0" y="134" width="183" height="80" rx="6" fill="#ffffff" stroke="#7d8a9a" stroke-width="1.4"/>
+<text x="141.5" y="165.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">train.sh</text>
+<text x="141.5" y="183.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">cờ của thí nghiệm</text>
+<rect x="266.7" y="134" width="183" height="80" rx="6" fill="#ffffff" stroke="#7d8a9a" stroke-width="1.4"/>
+<text x="358.2" y="156.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">train.py</text>
+<text x="358.2" y="174.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">đọc cờ, mở file log</text>
+<text x="358.2" y="192.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">--stage all</text>
+<path d="M 233.0 174.0 L 266.7 174.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="483.4" y="134" width="183" height="80" rx="6" fill="#dcf1df" stroke="#3f8f52" stroke-width="1.4"/>
+<text x="574.9" y="156.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">train_prior()</text>
+<text x="574.9" y="174.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">Stage 1</text>
+<text x="574.9" y="192.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">MLP a → centroid</text>
+<path d="M 449.7 174.0 L 483.4 174.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 700.0999999999999 134 H 870.0999999999999 L 883.0999999999999 147 V 214 H 700.0999999999999 Z" fill="#f6ecd2" stroke="#a98632" stroke-width="1.4"/><path d="M 870.0999999999999 134 V 147 H 883.0999999999999" fill="none" stroke="#a98632" stroke-width="1.4"/>
+<text x="791.5999999999999" y="156.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">prior-visa-….pth</text>
+<text x="791.5999999999999" y="174.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">centroid mức ảnh</text>
+<text x="791.5999999999999" y="192.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">và mức patch</text>
+<path d="M 666.3999999999999 174.0 L 700.0999999999999 174.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="916.8" y="134" width="183" height="80" rx="6" fill="#dcf1df" stroke="#3f8f52" stroke-width="1.4"/>
+<text x="1008.3" y="156.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">train()</text>
+<text x="1008.3" y="174.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">Stage 2</text>
+<text x="1008.3" y="192.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">10 epoch, giữ bản tốt nhất</text>
+<path d="M 883.0999999999999 174.0 L 916.8 174.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 1133.5 134 H 1303.5 L 1316.5 147 V 214 H 1133.5 Z" fill="#f6ecd2" stroke="#a98632" stroke-width="1.4"/><path d="M 1303.5 134 V 147 H 1316.5" fill="none" stroke="#a98632" stroke-width="1.4"/>
+<text x="1225.0" y="156.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">20s-…_best.pth</text>
+<text x="1225.0" y="174.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">tham số đã học</text>
+<text x="1225.0" y="192.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">+ centroid</text>
+<path d="M 1099.8 174.0 L 1133.5 174.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="1350.1999999999998" y="134" width="183" height="80" rx="6" fill="#ffffff" stroke="#7d8a9a" stroke-width="1.4"/>
+<text x="1441.6999999999998" y="156.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">test.py</text>
+<text x="1441.6999999999998" y="174.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">btad · dagm · dtd</text>
+<text x="1441.6999999999998" y="192.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">mpdd · ksdd2 · rsdd2</text>
+<path d="M 1316.4999999999998 174.0 L 1350.1999999999998 174.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 1566.8999999999999 134 H 1736.8999999999999 L 1749.8999999999999 147 V 214 H 1566.8999999999999 Z" fill="#f6ecd2" stroke="#a98632" stroke-width="1.4"/><path d="M 1736.8999999999999 134 V 147 H 1749.8999999999999" fill="none" stroke="#a98632" stroke-width="1.4"/>
+<text x="1658.3999999999999" y="156.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">csvs/ · logs/</text>
+<text x="1658.3999999999999" y="174.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">7 chỉ số cho mỗi lớp</text>
+<text x="1658.3999999999999" y="192.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">và trung bình</text>
+<path d="M 1533.1999999999998 174.0 L 1566.8999999999999 174.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 791.5999999999999 214 L 791.5999999999999 242 L 1441.6999999999998 242 L 1441.6999999999998 214" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="1116.6499999999999" y="256" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#5b6675" dominant-baseline="central">test.py cũng cần --prior_ckpt để dựng model</text>
+<rect x="30" y="292" width="1740" height="286" rx="10" fill="#fafbfc" stroke="#c9d0d9" stroke-width="1.2"/>
+<text x="50" y="317" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="17" text-anchor="start" font-weight="bold" fill="#1c2430" dominant-baseline="central">2 · Stage 1: train_prior()</text>
+<text x="257.7578125" y="318" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#5b6675" dominant-baseline="central">train.py, method/prior.py</text>
+<rect x="50" y="346" width="200" height="178" rx="6" fill="#ffffff" stroke="#7d8a9a" stroke-width="1.4"/>
+<text x="150.0" y="417.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">get_data('visa')</text>
+<text x="150.0" y="435.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">2162 ảnh, không augment</text>
+<text x="150.0" y="453.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">chỉ đọc meta['test']</text>
+<rect x="292" y="346" width="300" height="80" rx="6" fill="#dfeaf8" stroke="#4a7fb8" stroke-width="1.4"/>
+<text x="442.0" y="368.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">extract_features()</text>
+<text x="442.0" y="386.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">CLS của CLIP gốc</text>
+<text x="442.0" y="404.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">(N, 768)</text>
+<rect x="292" y="444" width="300" height="80" rx="6" fill="#dfeaf8" stroke="#4a7fb8" stroke-width="1.4"/>
+<text x="442.0" y="466.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">extract_patch_features()</text>
+<text x="442.0" y="484.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">token tầng 6, 12, 18, 24, tối đa 32 patch/ảnh</text>
+<text x="442.0" y="502.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">(N′, 4, 1024)</text>
+<path d="M 634 346 H 805 L 818 359 V 524 H 634 Z" fill="#f6ecd2" stroke="#a98632" stroke-width="1.4"/><path d="M 805 346 V 359 H 818" fill="none" stroke="#a98632" stroke-width="1.4"/>
+<text x="726.0" y="417.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">features/*.pt</text>
+<text x="726.0" y="435.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">cache, lần sau</text>
+<text x="726.0" y="453.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">đọc lại từ đĩa</text>
+<rect x="860" y="346" width="300" height="80" rx="6" fill="#dcf1df" stroke="#3f8f52" stroke-width="1.4"/>
+<text x="1010.0" y="368.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">fit_prior('image')</text>
+<text x="1010.0" y="386.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">1 PriorMLP, 5 epoch</text>
+<text x="1010.0" y="404.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">Focal + SupCon</text>
+<rect x="860" y="444" width="300" height="80" rx="6" fill="#dcf1df" stroke="#3f8f52" stroke-width="1.4"/>
+<text x="1010.0" y="466.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">fit_prior('patch-layer…')</text>
+<text x="1010.0" y="484.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">4 PriorMLP, mỗi tầng một cái, 5 epoch</text>
+<text x="1010.0" y="502.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">Focal + SupCon</text>
+<rect x="1202" y="346" width="224" height="178" rx="6" fill="#ffffff" stroke="#7d8a9a" stroke-width="1.4"/>
+<text x="1314.0" y="408.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">compute_centroids()</text>
+<text x="1314.0" y="426.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">gọi trong fit_prior():</text>
+<text x="1314.0" y="444.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">trung bình embedding</text>
+<text x="1314.0" y="462.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">của từng nhãn</text>
+<path d="M 1468 346 H 1737 L 1750 359 V 524 H 1468 Z" fill="#f6ecd2" stroke="#a98632" stroke-width="1.4"/><path d="M 1737 346 V 359 H 1750" fill="none" stroke="#a98632" stroke-width="1.4"/>
+<text x="1609.0" y="408.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">prior-visa-….pth</text>
+<text x="1609.0" y="426.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">centroid_normal (768)</text>
+<text x="1609.0" y="444.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">centroid_abnormal (768)</text>
+<text x="1609.0" y="462.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">patch_centroids (4, 2, 1024)</text>
+<path d="M 250 386.0 L 292 386.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 592 386.0 L 634 386.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 818 386.0 L 860 386.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 1160 386.0 L 1202 386.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 250 484.0 L 292 484.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 592 484.0 L 634 484.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 818 484.0 L 860 484.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 1160 484.0 L 1202 484.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 1426 435.0 L 1468 435.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="50" y="554" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#5b6675" dominant-baseline="central">MVTec cũng được trích đặc trưng ở bước này, nhưng chỉ để in AUROC ra log, không dùng để chọn epoch.</text>
+<rect x="30" y="598" width="1740" height="232" rx="10" fill="#fafbfc" stroke="#c9d0d9" stroke-width="1.2"/>
+<text x="50" y="623" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="17" text-anchor="start" font-weight="bold" fill="#1c2430" dominant-baseline="central">3 · Stage 2: train()</text>
+<text x="209.5796875" y="624" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#5b6675" dominant-baseline="central">train.py, method/trainer_two_stage.py, method/trainer.py</text>
+<rect x="50" y="670" width="290" height="98" rx="6" fill="#dcf1df" stroke="#3f8f52" stroke-width="1.4"/>
+<text x="195.0" y="692.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">TwoStageTrainer(…)</text>
+<text x="195.0" y="710.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">dựng Baseline trên CLIP đóng băng</text>
+<text x="195.0" y="728.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">nạp centroid từ prior-visa-….pth</text>
+<text x="195.0" y="746.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">gắn StatePromptGenerator và 3 hook</text>
+<rect x="376" y="670" width="240" height="98" rx="6" fill="#ffffff" stroke="#7d8a9a" stroke-width="1.4"/>
+<text x="496.0" y="701.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">get_data() × 2</text>
+<text x="496.0" y="719.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">train: VisA + PairAugment</text>
+<text x="496.0" y="737.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">test: MVTec, không augment</text>
+<rect x="652" y="644" width="1100" height="170" rx="8" fill="none" stroke="#7d8a9a" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="668" y="657" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="start" font-weight="bold" fill="#5b6675" dominant-baseline="central">for epoch in range(10)</text>
+<rect x="676" y="674" width="270" height="90" rx="6" fill="#dcf1df" stroke="#3f8f52" stroke-width="1.4"/>
+<text x="811.0" y="701.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">train_epoch()</text>
+<text x="811.0" y="719.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">mỗi batch: train_one_batch()</text>
+<text x="811.0" y="737.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">forward (mục 4) → loss (mục 5)</text>
+<rect x="986" y="674" width="230" height="90" rx="6" fill="#ffffff" stroke="#7d8a9a" stroke-width="1.4"/>
+<text x="1101.0" y="701.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">evaluation()</text>
+<text x="1101.0" y="719.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">chạy hết MVTec</text>
+<text x="1101.0" y="737.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">(mục 6)</text>
+<rect x="1256" y="674" width="210" height="90" rx="6" fill="#ffffff" stroke="#7d8a9a" stroke-width="1.4"/>
+<text x="1361.0" y="701.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">f1_px &gt; best_f1 ?</text>
+<text x="1361.0" y="719.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">P-F1 trung bình</text>
+<text x="1361.0" y="737.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">trên các lớp MVTec</text>
+<path d="M 1540 674 H 1717 L 1730 687 V 764 H 1540 Z" fill="#f6ecd2" stroke="#a98632" stroke-width="1.4"/><path d="M 1717 674 V 687 H 1730" fill="none" stroke="#a98632" stroke-width="1.4"/>
+<text x="1635.0" y="701.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">20s-…_best.pth</text>
+<text x="1635.0" y="719.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">model.save()</text>
+<text x="1635.0" y="737.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">+ write2csv()</text>
+<path d="M 340 719.0 L 376 719.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 616 719.0 L 676 719.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 946 719.0 L 986 719.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 1216 719.0 L 1256 719.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 1466 719.0 L 1540 719.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="1503" y="707.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#5b6675" dominant-baseline="central">có</text>
+<path d="M 1361 764 L 1361 796 L 811 796 L 811 764" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="1086" y="785" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#5b6675" dominant-baseline="central">epoch tiếp theo</text>
+<rect x="30" y="850" width="1740" height="546" rx="10" fill="#fafbfc" stroke="#c9d0d9" stroke-width="1.2"/>
+<text x="50" y="875" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="17" text-anchor="start" font-weight="bold" fill="#1c2430" dominant-baseline="central">4 · Một lần forward: Baseline.forward() → extract_feat()</text>
+<text x="509.0234375" y="876" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#5b6675" dominant-baseline="central">method/adaclip.py, method/fushion.py</text>
+<rect x="50" y="1072" width="118" height="92" rx="6" fill="#ffffff" stroke="#7d8a9a" stroke-width="1.4"/>
+<text x="109.0" y="1109.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">image</text>
+<text x="109.0" y="1127.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">(B, 3, 518, 518)</text>
+<rect x="210" y="944" width="260" height="84" rx="6" fill="#dfeaf8" stroke="#4a7fb8" stroke-width="1.4"/>
+<text x="340.0" y="968.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">visual(image)</text>
+<text x="340.0" y="986.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">ViT gốc, không prompt</text>
+<text x="340.0" y="1004.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">no_grad</text>
+<rect x="660" y="944" width="390" height="84" rx="6" fill="#dcf1df" stroke="#3f8f52" stroke-width="1.4"/>
+<text x="855.0" y="968.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">text_encoder()</text>
+<text x="855.0" y="986.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">prompt cho câu normal: pᵢ − ½Δᵢ, câu abnormal: pᵢ + ½Δᵢ</text>
+<text x="855.0" y="1004.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">chèn vào block 8–12 của text CLIP</text>
+<rect x="680" y="890" width="110" height="30" rx="6" fill="#ffffff" stroke="#7d8a9a" stroke-width="1.4"/>
+<text x="735.0" y="905.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">cls_name</text>
+<path d="M 840 890 H 1017 L 1030 903 V 920 H 840 Z" fill="#f6ecd2" stroke="#a98632" stroke-width="1.4"/><path d="M 1017 890 V 903 H 1030" fill="none" stroke="#a98632" stroke-width="1.4"/>
+<text x="935.0" y="905.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">prior_centroids</text>
+<path d="M 735 920 L 735 944" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 935 920 L 935 944" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 109 1072 L 109 986 L 210 986" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 470 986 L 660 986" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="565.0" y="972" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1c2430" dominant-baseline="central">frozen_cls</text>
+<text x="565.0" y="1001" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#5b6675" dominant-baseline="central">(B, 768)</text>
+<rect x="202" y="1046" width="276" height="238" rx="6" fill="#ffffff" stroke="#7d8a9a" stroke-width="1.4"/>
+<text x="340.0" y="1060" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">encode_image()</text>
+<rect x="210" y="1074" width="260" height="90" rx="6" fill="#dcf1df" stroke="#3f8f52" stroke-width="1.4"/>
+<text x="340.0" y="1101.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">nhánh có prompt</text>
+<text x="340.0" y="1119.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">visual prompt ở block 20–24</text>
+<text x="340.0" y="1137.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">học được</text>
+<rect x="210" y="1184" width="260" height="90" rx="6" fill="#dfeaf8" stroke="#4a7fb8" stroke-width="1.4"/>
+<text x="340.0" y="1211.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">nhánh không prompt</text>
+<text x="340.0" y="1229.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">bản sao block 20–24</text>
+<text x="340.0" y="1247.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">no_grad, chặn gradient</text>
+<path d="M 168 1118 L 202 1118" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 478 1118 L 660 1118" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="567.0" y="1086" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1c2430" dominant-baseline="central">image_features</text>
+<text x="567.0" y="1103" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#5b6675" dominant-baseline="central">(B, 768)</text>
+<text x="567.0" y="1133" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1c2430" dominant-baseline="central">patch_tokens</text>
+<text x="567.0" y="1150" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#5b6675" dominant-baseline="central">4 × (B, 1370, 1024)</text>
+<path d="M 478 1229 L 660 1229" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="567.0" y="1215" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1c2430" dominant-baseline="central">seg_tokens</text>
+<text x="567.0" y="1244" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#5b6675" dominant-baseline="central">4 × (B, 1370, 1024)</text>
+<rect x="660" y="1074" width="390" height="90" rx="6" fill="#dcf1df" stroke="#3f8f52" stroke-width="1.4"/>
+<text x="855.0" y="1101.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">proj_visual_tokens()</text>
+<text x="855.0" y="1119.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">cls_token_layer → proj_cls (B, 768)</text>
+<text x="855.0" y="1137.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">patch_token_layer → proj_patch 4 × (B, 1369, 768)</text>
+<rect x="1190" y="1074" width="340" height="90" rx="6" fill="#dcf1df" stroke="#3f8f52" stroke-width="1.4"/>
+<text x="1360.0" y="1101.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">visual_text_similarity()</text>
+<text x="1360.0" y="1119.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">image_mapping(proj_cls + fuse(proj_patch))</text>
+<text x="1360.0" y="1137.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">100 · cos với text_features → softmax</text>
+<rect x="1572" y="1074" width="178" height="90" rx="6" fill="#1c2430" stroke="#1c2430" stroke-width="1.4"/>
+<text x="1661.0" y="1110.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#ffffff" dominant-baseline="central">anomaly_score</text>
+<text x="1661.0" y="1128.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#d5dbe3" dominant-baseline="central">(B, 2)</text>
+<path d="M 1050 1119 L 1190 1119" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 1530 1119 L 1572 1119" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 1050 986 L 1360.0 986 L 1360.0 1074" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="1068" y="972" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1c2430" dominant-baseline="central">text_features (B, 768, 2)</text>
+<rect x="660" y="1184" width="390" height="90" rx="6" fill="#dcf1df" stroke="#3f8f52" stroke-width="1.4"/>
+<text x="855.0" y="1211.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">seg_patch_token_layer</text>
+<text x="855.0" y="1229.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">SegPatchProjector: linear + MLP + conv 3×3</text>
+<text x="855.0" y="1247.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">mỗi tầng một bộ riêng</text>
+<rect x="1190" y="1184" width="340" height="90" rx="6" fill="#ffffff" stroke="#7d8a9a" stroke-width="1.4"/>
+<text x="1360.0" y="1211.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">patch_text_maps()</text>
+<text x="1360.0" y="1229.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">100 · cos với seg_text</text>
+<text x="1360.0" y="1247.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">nội suy lên 518 × 518 → softmax</text>
+<rect x="1572" y="1184" width="178" height="90" rx="6" fill="#1c2430" stroke="#1c2430" stroke-width="1.4"/>
+<text x="1661.0" y="1220.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#ffffff" dominant-baseline="central">seg_maps</text>
+<text x="1661.0" y="1238.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#d5dbe3" dominant-baseline="central">4 × (B, 2, 518, 518)</text>
+<path d="M 1050 1229 L 1190 1229" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 1530 1229 L 1572 1229" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="1120.0" y="1215" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1c2430" dominant-baseline="central">seg_patch</text>
+<text x="1120.0" y="1244" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#5b6675" dominant-baseline="central">4 × (B, 1369, 768)</text>
+<rect x="285" y="1310" width="110" height="30" rx="6" fill="#ffffff" stroke="#7d8a9a" stroke-width="1.4"/>
+<text x="340.0" y="1325.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">cls_name</text>
+<rect x="660" y="1296" width="390" height="58" rx="6" fill="#dfeaf8" stroke="#4a7fb8" stroke-width="1.4"/>
+<text x="855.0" y="1316.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">frozen_text_encoder()</text>
+<text x="855.0" y="1334.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">text CLIP gốc, cache theo tên lớp</text>
+<path d="M 395 1325 L 660 1325" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 1050 1325 L 1360.0 1325 L 1360.0 1274" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="1068" y="1311" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1c2430" dominant-baseline="central">seg_text (B, 768, 2)</text>
+<text x="50" y="1378" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#5b6675" dominant-baseline="central">pᵢ = bᵢ(frozen_cls),  Δᵢ = bᵢ(centroid abnormal) − bᵢ(centroid normal), với bᵢ là MLP sinh prompt cho từng block. Forward còn trả về aux_maps, nhưng loss không dùng.</text>
+<rect x="30" y="1416" width="860" height="456" rx="10" fill="#fafbfc" stroke="#c9d0d9" stroke-width="1.2"/>
+<text x="50" y="1441" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="17" text-anchor="start" font-weight="bold" fill="#1c2430" dominant-baseline="central">5 · Khi train: train_one_batch()</text>
+<text x="312.5265625" y="1442" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#5b6675" dominant-baseline="central">aggregation=False; method/trainer_two_stage.py, loss.py</text>
+<text x="50" y="1478" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#5b6675" dominant-baseline="central">Tên trong log</text>
+<text x="200" y="1478" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#5b6675" dominant-baseline="central">Cách tính</text>
+<text x="870" y="1478" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#5b6675" dominant-baseline="central">Trọng số</text>
+<path d="M 50 1493 H 870" stroke="#dde2e8" stroke-width="1"/>
+<text x="50" y="1510" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="start" font-weight="bold" fill="#1c2430" dominant-baseline="central">cls_loss</text>
+<text x="200" y="1510" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1c2430" dominant-baseline="central">Focal(anomaly_score, nhãn ảnh)</text>
+<text x="870" y="1510" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#1c2430" dominant-baseline="central">1</text>
+<path d="M 50 1527 H 870" stroke="#dde2e8" stroke-width="1"/>
+<text x="50" y="1544" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="start" font-weight="bold" fill="#1c2430" dominant-baseline="central">seg_loss</text>
+<text x="200" y="1544" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1c2430" dominant-baseline="central">tổng 4 tầng: Focal + Dice abnormal + Dice normal, trên seg_maps</text>
+<text x="870" y="1544" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#1c2430" dominant-baseline="central">1</text>
+<path d="M 50 1561 H 870" stroke="#dde2e8" stroke-width="1"/>
+<text x="50" y="1578" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="start" font-weight="bold" fill="#1c2430" dominant-baseline="central">centroid_loss</text>
+<text x="200" y="1578" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1c2430" dominant-baseline="central">kéo bᵢ(frozen_cls) về bᵢ(centroid cùng nhãn), đẩy khỏi nhãn kia</text>
+<text x="870" y="1578" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#1c2430" dominant-baseline="central">1</text>
+<path d="M 50 1595 H 870" stroke="#dde2e8" stroke-width="1"/>
+<text x="50" y="1612" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="start" font-weight="bold" fill="#1c2430" dominant-baseline="central">patch_loss</text>
+<text x="200" y="1612" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1c2430" dominant-baseline="central">kéo từng patch của nhánh seg về centroid patch cùng nhãn</text>
+<text x="870" y="1612" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#1c2430" dominant-baseline="central">1</text>
+<path d="M 50 1629 H 870" stroke="#dde2e8" stroke-width="1"/>
+<text x="50" y="1646" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="start" font-weight="bold" fill="#1c2430" dominant-baseline="central">text_reg</text>
+<text x="200" y="1646" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1c2430" dominant-baseline="central">1 − cos(text_features, seg_text)</text>
+<text x="870" y="1646" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#1c2430" dominant-baseline="central">1</text>
+<path d="M 50 1663 H 870" stroke="#dde2e8" stroke-width="1"/>
+<text x="50" y="1680" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="start" font-weight="bold" fill="#1c2430" dominant-baseline="central">rep_loss</text>
+<text x="200" y="1680" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1c2430" dominant-baseline="central">Focal(đầu ra của visual prompt ở block 24 so với text_features)</text>
+<text x="870" y="1680" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#1c2430" dominant-baseline="central">0.43</text>
+<path d="M 50 1697 H 870" stroke="#dde2e8" stroke-width="1"/>
+<text x="50" y="1714" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="start" font-weight="bold" fill="#5b6675" dominant-baseline="central">image_reg</text>
+<text x="200" y="1714" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#5b6675" dominant-baseline="central">1 − cos(image_features, frozen_cls)</text>
+<text x="870" y="1714" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#5b6675" dominant-baseline="central">0 (tắt)</text>
+<rect x="50" y="1772" width="200" height="64" rx="6" fill="#ffffff" stroke="#7d8a9a" stroke-width="1.4"/>
+<text x="150.0" y="1795.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">loss</text>
+<text x="150.0" y="1813.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">tổng có trọng số</text>
+<rect x="292" y="1772" width="200" height="64" rx="6" fill="#ffffff" stroke="#7d8a9a" stroke-width="1.4"/>
+<text x="392.0" y="1795.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">zero_grad()</text>
+<text x="392.0" y="1813.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">backward()</text>
+<path d="M 250 1804 L 292 1804" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="534" y="1772" width="336" height="64" rx="6" fill="#dcf1df" stroke="#3f8f52" stroke-width="1.4"/>
+<text x="702.0" y="1795.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">optimizer.step()</text>
+<text x="702.0" y="1813.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">AdamW, lr 1e-4, chỉ các tham số học</text>
+<path d="M 492 1804 L 534 1804" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="910" y="1416" width="860" height="456" rx="10" fill="#fafbfc" stroke="#c9d0d9" stroke-width="1.2"/>
+<text x="930" y="1441" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="17" text-anchor="start" font-weight="bold" fill="#1c2430" dominant-baseline="central">6 · Khi test: evaluation()</text>
+<text x="1138.6875" y="1442" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#5b6675" dominant-baseline="central">aggregation=True; method/trainer.py, tools/metrics.py</text>
+<text x="930" y="1494" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#5b6675" dominant-baseline="central">Mức pixel</text>
+<text x="930" y="1632" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#5b6675" dominant-baseline="central">Mức ảnh</text>
+<rect x="930" y="1514" width="187" height="98" rx="6" fill="#ffffff" stroke="#7d8a9a" stroke-width="1.4"/>
+<text x="1023.5" y="1545.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">seg_maps</text>
+<text x="1023.5" y="1563.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">gộp trung bình 4 tầng</text>
+<text x="1023.5" y="1581.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">→ (B, 518, 518)</text>
+<rect x="1141" y="1514" width="187" height="98" rx="6" fill="#ffffff" stroke="#7d8a9a" stroke-width="1.4"/>
+<text x="1234.5" y="1536.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">_blend_prototype_map()</text>
+<text x="1234.5" y="1554.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">hook: 0.5 · map text</text>
+<text x="1234.5" y="1572.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">+ 0.5 · map theo</text>
+<text x="1234.5" y="1590.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">centroid patch</text>
+<rect x="1352" y="1514" width="187" height="98" rx="6" fill="#ffffff" stroke="#7d8a9a" stroke-width="1.4"/>
+<text x="1445.5" y="1554.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">gaussian_filter()</text>
+<text x="1445.5" y="1572.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">sigma = 4</text>
+<rect x="1563" y="1514" width="187" height="236" rx="6" fill="#ffffff" stroke="#7d8a9a" stroke-width="1.4"/>
+<text x="1656.5" y="1596.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">calculate_metric()</text>
+<text x="1656.5" y="1614.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">tính riêng từng lớp</text>
+<text x="1656.5" y="1632.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central"></text>
+<text x="1656.5" y="1650.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">calculate_average_metric()</text>
+<text x="1656.5" y="1668.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">lấy trung bình các lớp</text>
+<rect x="930" y="1652" width="187" height="98" rx="6" fill="#ffffff" stroke="#7d8a9a" stroke-width="1.4"/>
+<text x="1023.5" y="1683.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">anomaly_score</text>
+<text x="1023.5" y="1701.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">lấy cột abnormal [:, 1]</text>
+<text x="1023.5" y="1719.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">→ (B)</text>
+<rect x="1141" y="1652" width="398" height="98" rx="6" fill="#ffffff" stroke="#7d8a9a" stroke-width="1.4"/>
+<text x="1340.0" y="1683.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#1c2430" dominant-baseline="central">fuse_score()</text>
+<text x="1340.0" y="1701.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">0.5 · anomaly_score</text>
+<text x="1340.0" y="1719.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3a4656" dominant-baseline="central">+ 0.5 · trung bình 2% pixel cao nhất của map</text>
+<path d="M 1117 1563.0 L 1141 1563.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 1328 1563.0 L 1352 1563.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 1539 1563.0 L 1563 1563.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 1117 1701.0 L 1141 1701.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 1539 1701.0 L 1563 1701.0" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M 1445.5 1612 L 1445.5 1652" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="930" y="1788" width="820" height="56" rx="6" fill="#1c2430" stroke="#1c2430" stroke-width="1.4"/>
+<text x="1340.0" y="1807.0" font-family="'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" text-anchor="middle" font-weight="bold" fill="#ffffff" dominant-baseline="central">metric_dict</text>
+<text x="1340.0" y="1825.0" font-family="'Liberation Sans', Arial, 'DejaVu Sans', sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#d5dbe3" dominant-baseline="central">P-AUROC, P-F1, P-AP, P-AUPRO (từ map)  ·  I-AUROC, I-F1, I-AP (từ điểm ảnh)</text>
+<path d="M 1656.5 1750 L 1656.5 1788" fill="none" stroke="#3a4656" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ah)"/>
+</svg>

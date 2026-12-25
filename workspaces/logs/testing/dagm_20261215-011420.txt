@@ -1,0 +1,50 @@
+26-12-15 01:14:20.552 - INFO: batch_size = 1
+26-12-15 01:14:20.552 - INFO: centroid_loss_weight = 1.0
+26-12-15 01:14:20.552 - INFO: centroid_temperature = 0.07
+26-12-15 01:14:20.552 - INFO: ckt_path = workspaces/models/20s-pretrained-['visa']-ViT-L-14-336-prompted-True-using-prompted-image_best.pth
+26-12-15 01:14:20.552 - INFO: class_name = candle
+26-12-15 01:14:20.552 - INFO: clean_class_names = True
+26-12-15 01:14:20.552 - INFO: description = Full model epoch 10
+26-12-15 01:14:20.552 - INFO: detach_centroid = False
+26-12-15 01:14:20.552 - INFO: dump_scores = False
+26-12-15 01:14:20.552 - INFO: early_pool = True
+26-12-15 01:14:20.552 - INFO: fusion_alpha = 0.5
+26-12-15 01:14:20.552 - INFO: fusion_stat = topk
+26-12-15 01:14:20.552 - INFO: image_path = asset/img.png
+26-12-15 01:14:20.552 - INFO: image_size = 518
+26-12-15 01:14:20.552 - INFO: k_clusters = 20
+26-12-15 01:14:20.552 - INFO: model = ViT-L-14-336
+26-12-15 01:14:20.552 - INFO: patch_abnormal_ratio = 0.25
+26-12-15 01:14:20.552 - INFO: patch_fuse = False
+26-12-15 01:14:20.552 - INFO: patch_loss_weight = 1.0
+26-12-15 01:14:20.552 - INFO: patch_temperature = 0.07
+26-12-15 01:14:20.552 - INFO: prior_ckpt = workspaces/models/prior-visa-ViT-L-14-336.pth
+26-12-15 01:14:20.552 - INFO: prompt_temperature = 0.07
+26-12-15 01:14:20.552 - INFO: prompting_branch = VL
+26-12-15 01:14:20.552 - INFO: prompting_depth = 4
+26-12-15 01:14:20.552 - INFO: prompting_length = 2
+26-12-15 01:14:20.552 - INFO: prompting_type = SD
+26-12-15 01:14:20.552 - INFO: proto_map_weight = 0.5
+26-12-15 01:14:20.552 - INFO: save_fig = False
+26-12-15 01:14:20.552 - INFO: save_name = test.png
+26-12-15 01:14:20.552 - INFO: save_path = ./workspaces
+26-12-15 01:14:20.553 - INFO: score_fusion = mean
+26-12-15 01:14:20.553 - INFO: seg_text_mode = prompted
+26-12-15 01:14:20.553 - INFO: selected_layers = None
+26-12-15 01:14:20.553 - INFO: state_prompt = True
+26-12-15 01:14:20.553 - INFO: state_prompt_scale = 1.0
+26-12-15 01:14:20.553 - INFO: testing_data = dagm
+26-12-15 01:14:20.553 - INFO: testing_model = dataset
+26-12-15 01:14:20.553 - INFO: topk_ratio = 0.02
+26-12-15 01:14:20.553 - INFO: use_hsf = True
+26-12-15 01:38:19.903 - INFO:          Class1 		I-Auroc:99.56 	I-F1:90.51 	I-AP:97.39 	P-Auroc:96.33 	P-F1:55.54 	P-AP:54.65 	P-AUPRO:89.18
+26-12-15 01:38:19.915 - INFO:          Class2 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.75 	P-F1:64.91 	P-AP:68.54 	P-AUPRO:98.98
+26-12-15 01:38:19.915 - INFO:          Class3 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:96.71 	P-F1:69.26 	P-AP:72.35 	P-AUPRO:95.18
+26-12-15 01:38:19.915 - INFO:          Class4 		I-Auroc:99.67 	I-F1:95.59 	I-AP:98.61 	P-Auroc:96.10 	P-F1:23.79 	P-AP:15.88 	P-AUPRO:88.08
+26-12-15 01:38:19.915 - INFO:          Class5 		I-Auroc:99.99 	I-F1:99.38 	I-AP:99.97 	P-Auroc:98.67 	P-F1:65.77 	P-AP:67.72 	P-AUPRO:94.93
+26-12-15 01:38:19.915 - INFO:          Class6 		I-Auroc:100.00 	I-F1:99.26 	I-AP:99.98 	P-Auroc:97.48 	P-F1:63.73 	P-AP:65.46 	P-AUPRO:92.32
+26-12-15 01:38:19.915 - INFO:          Class7 		I-Auroc:100.00 	I-F1:99.67 	I-AP:100.00 	P-Auroc:95.12 	P-F1:62.98 	P-AP:64.29 	P-AUPRO:92.45
+26-12-15 01:38:19.915 - INFO:          Class8 		I-Auroc:96.17 	I-F1:89.27 	I-AP:92.68 	P-Auroc:99.33 	P-F1:63.56 	P-AP:65.53 	P-AUPRO:98.24
+26-12-15 01:38:19.915 - INFO:          Class9 		I-Auroc:99.84 	I-F1:95.71 	I-AP:98.94 	P-Auroc:99.96 	P-F1:70.27 	P-AP:77.70 	P-AUPRO:99.81
+26-12-15 01:38:19.915 - INFO:         Class10 		I-Auroc:99.61 	I-F1:92.41 	I-AP:98.04 	P-Auroc:99.10 	P-F1:35.22 	P-AP:30.91 	P-AUPRO:97.22
+26-12-15 01:38:19.915 - INFO:         Average 		I-Auroc:99.48 	I-F1:96.18 	I-AP:98.56 	P-Auroc:97.86 	P-F1:57.50 	P-AP:58.30 	P-AUPRO:94.64

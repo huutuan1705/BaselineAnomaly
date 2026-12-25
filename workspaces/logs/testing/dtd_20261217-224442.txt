@@ -1,0 +1,57 @@
+26-12-17 22:44:42.691 - INFO: batch_size = 1
+26-12-17 22:44:42.691 - INFO: centroid_loss_weight = 1.0
+26-12-17 22:44:42.691 - INFO: centroid_temperature = 0.07
+26-12-17 22:44:42.691 - INFO: ckt_path = workspaces/models/20s-pretrained-['visa']-ViT-L-14-336-prompted-True-using-prompted-image_best.pth
+26-12-17 22:44:42.691 - INFO: class_name = candle
+26-12-17 22:44:42.691 - INFO: clean_class_names = True
+26-12-17 22:44:42.691 - INFO: description = diag proto_w=1
+26-12-17 22:44:42.691 - INFO: detach_centroid = False
+26-12-17 22:44:42.691 - INFO: dump_features = False
+26-12-17 22:44:42.691 - INFO: dump_path = 
+26-12-17 22:44:42.691 - INFO: dump_scores = False
+26-12-17 22:44:42.691 - INFO: early_pool = True
+26-12-17 22:44:42.692 - INFO: fusion_alpha = 0.5
+26-12-17 22:44:42.692 - INFO: fusion_model = 
+26-12-17 22:44:42.692 - INFO: fusion_stat = topk
+26-12-17 22:44:42.692 - INFO: image_path = asset/img.png
+26-12-17 22:44:42.692 - INFO: image_size = 518
+26-12-17 22:44:42.692 - INFO: k_clusters = 20
+26-12-17 22:44:42.692 - INFO: map_sigma = 4.0
+26-12-17 22:44:42.692 - INFO: model = ViT-L-14-336
+26-12-17 22:44:42.692 - INFO: patch_abnormal_ratio = 0.25
+26-12-17 22:44:42.692 - INFO: patch_fuse = True
+26-12-17 22:44:42.692 - INFO: patch_loss_weight = 1.0
+26-12-17 22:44:42.692 - INFO: patch_temperature = 0.07
+26-12-17 22:44:42.692 - INFO: prior_ckpt = workspaces/models/prior-visa-ViT-L-14-336.pth
+26-12-17 22:44:42.692 - INFO: prompt_temperature = 0.07
+26-12-17 22:44:42.692 - INFO: prompting_branch = VL
+26-12-17 22:44:42.692 - INFO: prompting_depth = 4
+26-12-17 22:44:42.692 - INFO: prompting_length = 2
+26-12-17 22:44:42.692 - INFO: prompting_type = SD
+26-12-17 22:44:42.692 - INFO: proto_map_weight = 1.0
+26-12-17 22:44:42.692 - INFO: save_fig = False
+26-12-17 22:44:42.692 - INFO: save_name = test.png
+26-12-17 22:44:42.692 - INFO: save_path = ./workspaces
+26-12-17 22:44:42.692 - INFO: score_fusion = mean
+26-12-17 22:44:42.692 - INFO: seg_text_mode = prompted
+26-12-17 22:44:42.692 - INFO: selected_layers = None
+26-12-17 22:44:42.692 - INFO: state_prompt = True
+26-12-17 22:44:42.692 - INFO: state_prompt_scale = 1.0
+26-12-17 22:44:42.692 - INFO: test_include_classes = None
+26-12-17 22:44:42.692 - INFO: testing_data = dtd
+26-12-17 22:44:42.692 - INFO: testing_model = dataset
+26-12-17 22:44:42.693 - INFO: topk_ratio = 0.02
+26-12-17 22:44:42.693 - INFO: use_hsf = True
+26-12-17 22:48:04.366 - INFO:     Blotchy_099 		I-Auroc:99.19 	I-F1:97.56 	I-AP:99.80 	P-Auroc:99.16 	P-F1:65.01 	P-AP:71.70 	P-AUPRO:96.07
+26-12-17 22:48:04.366 - INFO:     Fibrous_183 		I-Auroc:94.25 	I-F1:93.41 	I-AP:98.60 	P-Auroc:96.84 	P-F1:50.07 	P-AP:51.54 	P-AUPRO:92.72
+26-12-17 22:48:04.366 - INFO:     Marbled_078 		I-Auroc:98.88 	I-F1:97.53 	I-AP:99.72 	P-Auroc:99.46 	P-F1:67.42 	P-AP:73.33 	P-AUPRO:97.62
+26-12-17 22:48:04.366 - INFO:      Matted_069 		I-Auroc:84.05 	I-F1:91.72 	I-AP:94.58 	P-Auroc:96.83 	P-F1:55.43 	P-AP:55.53 	P-AUPRO:82.77
+26-12-17 22:48:04.367 - INFO:        Mesh_114 		I-Auroc:90.35 	I-F1:88.59 	I-AP:96.30 	P-Auroc:97.84 	P-F1:62.78 	P-AP:64.12 	P-AUPRO:83.34
+26-12-17 22:48:04.367 - INFO:  Perforated_037 		I-Auroc:97.50 	I-F1:97.47 	I-AP:99.46 	P-Auroc:98.95 	P-F1:68.80 	P-AP:75.97 	P-AUPRO:94.81
+26-12-17 22:48:04.367 - INFO:  Stratified_154 		I-Auroc:99.69 	I-F1:99.37 	I-AP:99.93 	P-Auroc:99.15 	P-F1:58.59 	P-AP:65.68 	P-AUPRO:94.95
+26-12-17 22:48:04.367 - INFO:       Woven_001 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.84 	P-F1:72.98 	P-AP:80.93 	P-AUPRO:98.82
+26-12-17 22:48:04.367 - INFO:       Woven_068 		I-Auroc:98.49 	I-F1:98.72 	I-AP:99.29 	P-Auroc:99.49 	P-F1:66.94 	P-AP:71.55 	P-AUPRO:93.74
+26-12-17 22:48:04.367 - INFO:       Woven_104 		I-Auroc:97.81 	I-F1:96.82 	I-AP:99.50 	P-Auroc:98.16 	P-F1:63.53 	P-AP:64.92 	P-AUPRO:95.19
+26-12-17 22:48:04.367 - INFO:       Woven_125 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.63 	P-F1:70.21 	P-AP:78.52 	P-AUPRO:98.49
+26-12-17 22:48:04.367 - INFO:       Woven_127 		I-Auroc:96.28 	I-F1:94.12 	I-AP:97.43 	P-Auroc:96.15 	P-F1:61.46 	P-AP:60.64 	P-AUPRO:92.36
+26-12-17 22:48:04.367 - INFO:         Average 		I-Auroc:96.37 	I-F1:96.28 	I-AP:98.72 	P-Auroc:98.46 	P-F1:63.60 	P-AP:67.87 	P-AUPRO:93.41

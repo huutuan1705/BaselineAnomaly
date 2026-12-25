@@ -1,0 +1,14 @@
+26-12-25 11:05:19.727 - INFO: ============================= Evidence prompt ====================================
+26-12-25 11:05:19.727 - INFO: evidence_anchor_weight = 5.0
+26-12-25 11:05:19.727 - INFO: evidence_ckpt = workspaces/models/evidence-prompt-visa-ViT-L-14-336.pth
+26-12-25 11:05:19.727 - INFO: evidence_lr = 0.001
+26-12-25 11:05:19.727 - INFO: evidence_pairs = 24
+26-12-25 11:05:19.727 - INFO: evidence_steps = 160
+26-12-25 11:05:19.727 - INFO: evidence_topk = 0.005
+26-12-25 11:05:19.727 - INFO: evidence_weight = 0.5
+26-12-25 11:05:19.727 - INFO: training_data = ['visa']
+26-12-25 11:06:19.742 - INFO: [evidence-prompt] step [40/160] rank:0.0688 anchor:0.0094 calibration:0.9749 alpha:0.609 beta:-3.797
+26-12-25 11:06:21.321 - INFO: [evidence-prompt] step [80/160] rank:0.3291 anchor:0.0097 calibration:0.4879 alpha:0.542 beta:-2.767
+26-12-25 11:06:22.887 - INFO: [evidence-prompt] step [120/160] rank:0.1924 anchor:0.0069 calibration:0.5702 alpha:0.507 beta:-2.427
+26-12-25 11:06:24.424 - INFO: [evidence-prompt] step [160/160] rank:0.0777 anchor:0.0066 calibration:0.1810 alpha:0.501 beta:-2.337
+26-12-25 11:06:24.425 - INFO: Saved evidence prompt to workspaces/models/evidence-prompt-visa-ViT-L-14-336.pth

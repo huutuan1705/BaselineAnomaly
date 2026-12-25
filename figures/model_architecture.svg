@@ -1,0 +1,494 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1220" viewBox="0 0 1900 1220">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#111"/></marker><marker id="ah_g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#777"/></marker><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.9" fill="#e3e3e3"/></pattern><radialGradient id="hm" cx="0.62" cy="0.38" r="0.45"><stop offset="0" stop-color="#ff2a00"/><stop offset="0.35" stop-color="#ffd000"/><stop offset="0.65" stop-color="#21c4a5"/><stop offset="1" stop-color="#1a237e" stop-opacity="0"/></radialGradient><linearGradient id="obj" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a56a3c"/><stop offset="1" stop-color="#4a2a14"/></linearGradient></defs>
+<rect x="0" y="0" width="1900" height="1220" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="1.4" fill-opacity="1.0"/>
+<rect x="0" y="0" width="1900" height="1220" rx="0" fill="url(#dots)" stroke="none" stroke-width="1.4" fill-opacity="1.0"/>
+<rect x="25" y="75" width="110" height="110" rx="4" fill="#202428" stroke="#111" stroke-width="1.4" fill-opacity="1.0"/>
+<circle cx="80.0" cy="130.0" r="37.400000000000006" fill="url(#obj)"/>
+<path d="M 85.5 108.0 l 8 9 l -5 6 l 9 8" fill="none" stroke="#ff3b30" stroke-width="2.2" stroke-linecap="round"/>
+<text x="80" y="200" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">Input image</text>
+<text x="80" y="215" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555" dominant-baseline="middle">518 × 518</text>
+<rect x="152" y="40" width="30" height="215" rx="5" fill="#a8e38a" stroke="#5e9e3e" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="167" y="147" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1a1a1a" transform="rotate(-90 167 147)" dominant-baseline="middle">Patch embedding (conv 14×14)</text>
+<path d="M 135 130 L 150 130" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="245" y="18" width="815" height="285" rx="12" fill="#eefae6" stroke="#8cc56b" stroke-width="1.6" fill-opacity="1.0"/>
+<text x="259" y="34" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12.5" text-anchor="start" font-weight="bold" fill="#2d5e1a" dominant-baseline="middle">Visual encoder  ·  CLIP ViT-L/14@336, 24 blocks (37×37 patch tokens + CLS)</text>
+<rect x="196" y="110" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 182 117 L 194 117" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="196" y="140" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 182 147 L 194 147" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="196" y="175" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 182 182 L 194 182" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<circle cx="203" cy="157" r="1.3" fill="#333"/>
+<circle cx="203" cy="162" r="1.3" fill="#333"/>
+<circle cx="203" cy="167" r="1.3" fill="#333"/>
+<path d="M 212 142 L 258 142" fill="none" stroke="#111" stroke-width="1.3" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="262" y="110" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 277 117 L 290 117" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="262" y="140" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 277 147 L 290 147" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="262" y="175" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 277 182 L 290 182" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<circle cx="269" cy="157" r="1.3" fill="#333"/>
+<circle cx="269" cy="162" r="1.3" fill="#333"/>
+<circle cx="269" cy="167" r="1.3" fill="#333"/>
+<rect x="344" y="110" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 359 117 L 372 117" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="344" y="140" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 359 147 L 372 147" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="344" y="175" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 359 182 L 372 182" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<circle cx="351" cy="157" r="1.3" fill="#333"/>
+<circle cx="351" cy="162" r="1.3" fill="#333"/>
+<circle cx="351" cy="167" r="1.3" fill="#333"/>
+<text x="317" y="142" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">…</text>
+<rect x="412" y="72" width="22" height="185" rx="4" fill="#a8e38a" stroke="#5e9e3e" stroke-width="1.4" fill-opacity="1.0"/>
+<g transform="translate(423 248)" stroke="#3a86d4" stroke-width="1.5" stroke-linecap="round"><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(0)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(0)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(0)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(60)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(60)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(60)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(120)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(120)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(120)"/></g>
+<text x="423" y="272" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#2d5e1a" dominant-baseline="middle">Blocks 1–6</text>
+<text x="423" y="287" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#2d5e1a" font-style="italic" dominant-baseline="middle">ℓ = 6</text>
+<g transform="translate(269 200)" stroke="#3a86d4" stroke-width="1.5" stroke-linecap="round"><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(0)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(0)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(0)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(60)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(60)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(60)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(120)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(120)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(120)"/></g>
+<path d="M 434 142 L 446 142" fill="none" stroke="#111" stroke-width="1.3" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="459" y="110" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 474 117 L 487 117" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="459" y="140" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 474 147 L 487 147" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="459" y="175" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 474 182 L 487 182" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<circle cx="466" cy="157" r="1.3" fill="#333"/>
+<circle cx="466" cy="162" r="1.3" fill="#333"/>
+<circle cx="466" cy="167" r="1.3" fill="#333"/>
+<rect x="541" y="110" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 556 117 L 569 117" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="541" y="140" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 556 147 L 569 147" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="541" y="175" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 556 182 L 569 182" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<circle cx="548" cy="157" r="1.3" fill="#333"/>
+<circle cx="548" cy="162" r="1.3" fill="#333"/>
+<circle cx="548" cy="167" r="1.3" fill="#333"/>
+<text x="514" y="142" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">…</text>
+<rect x="609" y="72" width="22" height="185" rx="4" fill="#a8e38a" stroke="#5e9e3e" stroke-width="1.4" fill-opacity="1.0"/>
+<g transform="translate(620 248)" stroke="#3a86d4" stroke-width="1.5" stroke-linecap="round"><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(0)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(0)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(0)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(60)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(60)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(60)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(120)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(120)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(120)"/></g>
+<text x="620" y="272" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#2d5e1a" dominant-baseline="middle">Blocks 7–12</text>
+<text x="620" y="287" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#2d5e1a" font-style="italic" dominant-baseline="middle">ℓ = 12</text>
+<g transform="translate(466 200)" stroke="#3a86d4" stroke-width="1.5" stroke-linecap="round"><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(0)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(0)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(0)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(60)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(60)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(60)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(120)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(120)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(120)"/></g>
+<path d="M 631 142 L 643 142" fill="none" stroke="#111" stroke-width="1.3" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="656" y="110" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 671 117 L 684 117" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="656" y="140" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 671 147 L 684 147" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="656" y="175" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 671 182 L 684 182" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<circle cx="663" cy="157" r="1.3" fill="#333"/>
+<circle cx="663" cy="162" r="1.3" fill="#333"/>
+<circle cx="663" cy="167" r="1.3" fill="#333"/>
+<rect x="738" y="110" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 753 117 L 766 117" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="738" y="140" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 753 147 L 766 147" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="738" y="175" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 753 182 L 766 182" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<circle cx="745" cy="157" r="1.3" fill="#333"/>
+<circle cx="745" cy="162" r="1.3" fill="#333"/>
+<circle cx="745" cy="167" r="1.3" fill="#333"/>
+<text x="711" y="142" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">…</text>
+<rect x="806" y="72" width="22" height="185" rx="4" fill="#a8e38a" stroke="#5e9e3e" stroke-width="1.4" fill-opacity="1.0"/>
+<g transform="translate(817 248)" stroke="#3a86d4" stroke-width="1.5" stroke-linecap="round"><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(0)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(0)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(0)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(60)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(60)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(60)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(120)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(120)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(120)"/></g>
+<text x="817" y="272" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#2d5e1a" dominant-baseline="middle">Blocks 13–18</text>
+<text x="817" y="287" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#2d5e1a" font-style="italic" dominant-baseline="middle">ℓ = 18</text>
+<g transform="translate(663 200)" stroke="#3a86d4" stroke-width="1.5" stroke-linecap="round"><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(0)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(0)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(0)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(60)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(60)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(60)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(120)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(120)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(120)"/></g>
+<path d="M 828 142 L 840 142" fill="none" stroke="#111" stroke-width="1.3" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="853" y="110" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 868 117 L 881 117" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="853" y="140" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 868 147 L 881 147" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="853" y="175" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 868 182 L 881 182" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<circle cx="860" cy="157" r="1.3" fill="#333"/>
+<circle cx="860" cy="162" r="1.3" fill="#333"/>
+<circle cx="860" cy="167" r="1.3" fill="#333"/>
+<rect x="935" y="110" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 950 117 L 963 117" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="935" y="140" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 950 147 L 963 147" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="935" y="175" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<path d="M 950 182 L 963 182" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<circle cx="942" cy="157" r="1.3" fill="#333"/>
+<circle cx="942" cy="162" r="1.3" fill="#333"/>
+<circle cx="942" cy="167" r="1.3" fill="#333"/>
+<text x="908" y="142" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">…</text>
+<rect x="1003" y="72" width="22" height="185" rx="4" fill="#a8e38a" stroke="#5e9e3e" stroke-width="1.4" fill-opacity="1.0"/>
+<g transform="translate(1014 248)" stroke="#3a86d4" stroke-width="1.5" stroke-linecap="round"><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(0)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(0)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(0)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(60)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(60)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(60)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(120)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(120)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(120)"/></g>
+<text x="1014" y="272" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#2d5e1a" dominant-baseline="middle">Blocks 19–24</text>
+<text x="1014" y="287" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#2d5e1a" font-style="italic" dominant-baseline="middle">ℓ = 24</text>
+<g transform="translate(860 200)" stroke="#3a86d4" stroke-width="1.5" stroke-linecap="round"><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(0)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(0)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(0)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(60)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(60)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(60)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(120)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(120)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(120)"/></g>
+<rect x="935" y="210" width="14" height="14" rx="3" fill="#ffe14d" stroke="#c9a600" stroke-width="1.1"/>
+<path d="M 950 217 L 963 217" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="935" y="232" width="14" height="14" rx="3" fill="#ffe14d" stroke="#c9a600" stroke-width="1.1"/>
+<path d="M 950 239 L 963 239" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<g transform="translate(925 224) scale(0.75)"><path d="M0 0 C -7 0 -8 -8 -4 -13 C -4 -9 -2 -8 -1 -9 C -3 -14 0 -18 3 -20 C 2 -15 8 -12 7 -6 C 7 -2 4 0 0 0 Z" fill="#ff6a00" stroke="#c43c00" stroke-width="0.8"/><path d="M0 -1 C -3 -1 -4 -4 -2 -7 C -1 -5 1 -5 1 -7 C 3 -5 4 -3 2 -1 Z" fill="#ffd23f"/></g>
+<g transform="translate(925 246) scale(0.75)"><path d="M0 0 C -7 0 -8 -8 -4 -13 C -4 -9 -2 -8 -1 -9 C -3 -14 0 -18 3 -20 C 2 -15 8 -12 7 -6 C 7 -2 4 0 0 0 Z" fill="#ff6a00" stroke="#c43c00" stroke-width="0.8"/><path d="M0 -1 C -3 -1 -4 -4 -2 -7 C -1 -5 1 -5 1 -7 C 3 -5 4 -3 2 -1 Z" fill="#ffd23f"/></g>
+<text x="881" y="228" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#8a6d00" dominant-baseline="middle">V-prompts</text>
+<text x="881" y="241" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#8a6d00" dominant-baseline="middle">(len 2 / block)</text>
+<rect x="847" y="38" width="196" height="26" rx="5" fill="#ffffff" stroke="#7a7a7a" stroke-width="1.4" stroke-dasharray="4 3" fill-opacity="0.85"/>
+<text x="945" y="51" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#444" dominant-baseline="middle">prompt-free copy of blocks 19–24 (no_grad)</text>
+<g transform="translate(839 51)" stroke="#3a86d4" stroke-width="1.5" stroke-linecap="round"><line x1="-5" y1="0" x2="5" y2="0" transform="rotate(0)"/><path d="M 2.75 -3 L 4.25 0 L 2.75 3" fill="none" transform="rotate(0)"/><path d="M -2.75 -3 L -4.25 0 L -2.75 3" fill="none" transform="rotate(0)"/><line x1="-5" y1="0" x2="5" y2="0" transform="rotate(60)"/><path d="M 2.75 -3 L 4.25 0 L 2.75 3" fill="none" transform="rotate(60)"/><path d="M -2.75 -3 L -4.25 0 L -2.75 3" fill="none" transform="rotate(60)"/><line x1="-5" y1="0" x2="5" y2="0" transform="rotate(120)"/><path d="M 2.75 -3 L 4.25 0 L 2.75 3" fill="none" transform="rotate(120)"/><path d="M -2.75 -3 L -4.25 0 L -2.75 3" fill="none" transform="rotate(120)"/></g>
+<path d="M 1060 51 L 1092 51" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1094" y="36" width="74" height="30" rx="6" fill="#8ecbf0" stroke="#3d88bf" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1131.0" y="51.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">Detach</text>
+<text x="1180" y="30" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#1d4f7a" font-style="italic" dominant-baseline="middle">S_ℓ  seg tokens (ℓ = 6, 12, 18, 24)</text>
+<path d="M 1168 51 L 1378 51" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M 1060 142 L 1082 142" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1084" y="120" width="262" height="44" rx="6" fill="#d9f2cc" stroke="#5e9e3e" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1215.0" y="134.8125" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">Patch tokens F_ℓ (with V-prompts)</text>
+<text x="1215.0" y="149.1875" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">ℓ ∈ {6, 12, 18, 24},  1369 × 1024</text>
+<rect x="1070" y="182" width="290" height="640" rx="10" fill="#fde3e3" stroke="#e48a8a" stroke-width="1.5" fill-opacity="1.0"/>
+<path d="M 1060 215 L 1082 215" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<text x="1350" y="808" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12.5" text-anchor="end" font-weight="bold" fill="#a33" dominant-baseline="middle">Image-level head</text>
+<g transform="translate(1232 816) scale(0.8)"><path d="M0 0 C -7 0 -8 -8 -4 -13 C -4 -9 -2 -8 -1 -9 C -3 -14 0 -18 3 -20 C 2 -15 8 -12 7 -6 C 7 -2 4 0 0 0 Z" fill="#ff6a00" stroke="#c43c00" stroke-width="0.8"/><path d="M0 -1 C -3 -1 -4 -4 -2 -7 C -1 -5 1 -5 1 -7 C 3 -5 4 -3 2 -1 Z" fill="#ffd23f"/></g>
+<rect x="1084" y="196" width="118" height="40" rx="6" fill="#c3e6b0" stroke="#5e9e3e" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1143.0" y="209.125" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">Global image</text>
+<text x="1143.0" y="222.875" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">feature f_g (768)</text>
+<path d="M 1143 236 L 1143 252" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1084" y="254" width="118" height="50" rx="6" fill="#fff7d6" stroke="#c9a84a" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1143.0" y="265.875" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">Linear 768→768</text>
+<text x="1143.0" y="279.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">+ Dropout + L2</text>
+<text x="1143.0" y="292.125" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">(cls_token_layer)</text>
+<g transform="translate(1197 272) scale(0.6)"><path d="M0 0 C -7 0 -8 -8 -4 -13 C -4 -9 -2 -8 -1 -9 C -3 -14 0 -18 3 -20 C 2 -15 8 -12 7 -6 C 7 -2 4 0 0 0 Z" fill="#ff6a00" stroke="#c43c00" stroke-width="0.8"/><path d="M0 -1 C -3 -1 -4 -4 -2 -7 C -1 -5 1 -5 1 -7 C 3 -5 4 -3 2 -1 Z" fill="#ffd23f"/></g>
+<path d="M 1290 164 L 1290 194" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1222" y="196" width="132" height="42" rx="6" fill="#fff7d6" stroke="#c9a84a" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1288.0" y="210.75" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">Linear ×4 (1024→768)</text>
+<text x="1288.0" y="223.25" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">+ L2 (patch_token_layer)</text>
+<path d="M 1290 238 L 1290 268" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1216" y="256" width="140" height="236" rx="8" fill="#ffffff" stroke="#c46a6a" stroke-width="1.4" stroke-dasharray="5 3" fill-opacity="0.55"/>
+<text x="1270" y="482" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#a33" dominant-baseline="middle">Global_Feature</text>
+<rect x="1226" y="270" width="120" height="28" rx="6" fill="#fff7d6" stroke="#c9a84a" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1286.0" y="284.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">Concat → L × 3072</text>
+<path d="M 1286 298 L 1286 312" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1226" y="314" width="120" height="28" rx="6" fill="#fff7d6" stroke="#c9a84a" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1286.0" y="328.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">Linear 3072→512</text>
+<path d="M 1286 342 L 1286 356" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1226" y="358" width="120" height="44" rx="6" fill="#fff7d6" stroke="#c9a84a" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1286.0" y="367.5" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">Attention pooling</text>
+<text x="1286.0" y="380.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">Linear 512→1,</text>
+<text x="1286.0" y="392.5" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">softmax over L</text>
+<path d="M 1286 402 L 1286 416" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1226" y="418" width="120" height="44" rx="6" fill="#fff7d6" stroke="#c9a84a" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1286.0" y="433.4375" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">Linear 512→768</text>
+<text x="1286.0" y="446.5625" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">+ L2</text>
+<circle cx="1215" cy="540" r="9" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<path d="M 1206 540 L 1224 540 M 1215 531 L 1215 549" stroke="#111" stroke-width="1.4"/>
+<path d="M 1143 304 L 1143 540 L 1204 540" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M 1332 462 L 1332 540 L 1226 540" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M 1215 549 L 1215 566" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1130" y="568" width="170" height="42" rx="6" fill="#fff7d6" stroke="#c9a84a" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1215.0" y="582.4375" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">Linear 768→768 + L2</text>
+<text x="1215.0" y="595.5625" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">(image_mapping)</text>
+<path d="M 1215 610 L 1215 641" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<circle cx="1215" cy="652" r="9" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<path d="M 1208.637 645.637 L 1221.363 658.363 M 1208.637 658.363 L 1221.363 645.637" stroke="#111" stroke-width="1.4"/>
+<path d="M 1215 661 L 1215 684" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1130" y="686" width="170" height="32" rx="6" fill="#ffffff" stroke="#c46a6a" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1215.0" y="702.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">100 · cos  →  softmax</text>
+<path d="M 1215 718 L 1215 742" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1194" y="744" width="20" height="20" rx="3" fill="#5cc94a" stroke="#2c6e1d" stroke-width="1.1"/>
+<rect x="1215" y="744" width="20" height="20" rx="3" fill="#f0473b" stroke="#a1221a" stroke-width="1.1"/>
+<text x="1215" y="782" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">Anomaly score s = P(abnormal)</text>
+<path d="M 80 222 L 80 345 L 243 345" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="245" y="322" width="200" height="46" rx="6" fill="#ffe7a6" stroke="#c27c0e" stroke-width="1.6" stroke-dasharray="5 3" fill-opacity="1.0"/>
+<text x="345.0" y="338.125" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">Frozen CLIP Image Encoder</text>
+<text x="345.0" y="351.875" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">(no prompt)  →  CLS f_c (768)</text>
+<g transform="translate(255 330)" stroke="#3a86d4" stroke-width="1.5" stroke-linecap="round"><line x1="-6" y1="0" x2="6" y2="0" transform="rotate(0)"/><path d="M 3.3000000000000003 -3 L 5.1 0 L 3.3000000000000003 3" fill="none" transform="rotate(0)"/><path d="M -3.3000000000000003 -3 L -5.1 0 L -3.3000000000000003 3" fill="none" transform="rotate(0)"/><line x1="-6" y1="0" x2="6" y2="0" transform="rotate(60)"/><path d="M 3.3000000000000003 -3 L 5.1 0 L 3.3000000000000003 3" fill="none" transform="rotate(60)"/><path d="M -3.3000000000000003 -3 L -5.1 0 L -3.3000000000000003 3" fill="none" transform="rotate(60)"/><line x1="-6" y1="0" x2="6" y2="0" transform="rotate(120)"/><path d="M 3.3000000000000003 -3 L 5.1 0 L 3.3000000000000003 3" fill="none" transform="rotate(120)"/><path d="M -3.3000000000000003 -3 L -5.1 0 L -3.3000000000000003 3" fill="none" transform="rotate(120)"/></g>
+<rect x="245" y="392" width="200" height="46" rx="6" fill="#eeeeee" stroke="#8c8c8c" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="345.0" y="408.125" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">Image centroids c_n, c_a</text>
+<text x="345.0" y="421.875" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">(from Stage 1, MLP-a space)</text>
+<g transform="translate(255 400)" stroke="#3a86d4" stroke-width="1.5" stroke-linecap="round"><line x1="-6" y1="0" x2="6" y2="0" transform="rotate(0)"/><path d="M 3.3000000000000003 -3 L 5.1 0 L 3.3000000000000003 3" fill="none" transform="rotate(0)"/><path d="M -3.3000000000000003 -3 L -5.1 0 L -3.3000000000000003 3" fill="none" transform="rotate(0)"/><line x1="-6" y1="0" x2="6" y2="0" transform="rotate(60)"/><path d="M 3.3000000000000003 -3 L 5.1 0 L 3.3000000000000003 3" fill="none" transform="rotate(60)"/><path d="M -3.3000000000000003 -3 L -5.1 0 L -3.3000000000000003 3" fill="none" transform="rotate(60)"/><line x1="-6" y1="0" x2="6" y2="0" transform="rotate(120)"/><path d="M 3.3000000000000003 -3 L 5.1 0 L 3.3000000000000003 3" fill="none" transform="rotate(120)"/><path d="M -3.3000000000000003 -3 L -5.1 0 L -3.3000000000000003 3" fill="none" transform="rotate(120)"/></g>
+<path d="M 445 345 L 490 345" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M 445 415 L 490 415" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="492" y="318" width="236" height="124" rx="8" fill="#c9edb6" stroke="#5e9e3e" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="610" y="336" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">MLP b_i  (i = 1…6, one per text block)</text>
+<rect x="508" y="352" width="204" height="22" rx="4" fill="#ffffff" stroke="#5e9e3e" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="610.0" y="363.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">Dropout → Linear 768→512</text>
+<rect x="508" y="380" width="204" height="22" rx="4" fill="#ffffff" stroke="#5e9e3e" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="610.0" y="391.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">GELU</text>
+<rect x="508" y="408" width="204" height="22" rx="4" fill="#ffffff" stroke="#5e9e3e" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="610.0" y="419.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">Linear 512→2·768 (2 prompt tokens)</text>
+<g transform="translate(718 340) scale(0.75)"><path d="M0 0 C -7 0 -8 -8 -4 -13 C -4 -9 -2 -8 -1 -9 C -3 -14 0 -18 3 -20 C 2 -15 8 -12 7 -6 C 7 -2 4 0 0 0 Z" fill="#ff6a00" stroke="#c43c00" stroke-width="0.8"/><path d="M0 -1 C -3 -1 -4 -4 -2 -7 C -1 -5 1 -5 1 -7 C 3 -5 4 -3 2 -1 Z" fill="#ffd23f"/></g>
+<path d="M 728 380 L 768 380" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="770" y="318" width="245" height="124" rx="8" fill="#fff4cc" stroke="#c9a84a" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="892" y="334" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">State prompt (StatePromptGenerator)</text>
+<text x="892" y="356" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">p_i = b_i(f_c),   Δ_i = b_i(c_a) − b_i(c_n)</text>
+<text x="892" y="378" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#2b7a1f" dominant-baseline="middle">normal sentences:   p_i − ½ Δ_i</text>
+<text x="892" y="398" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#c0261b" dominant-baseline="middle">abnormal sentences: p_i + ½ Δ_i</text>
+<text x="892" y="422" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#555" font-style="italic" dominant-baseline="middle">L_centroid: pull p_i → b_i(c_y), push b_i(c_¬y)</text>
+<rect x="14" y="512" width="168" height="56" rx="6" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="98" y="530" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">a bad photo of a</text>
+<text x="98" y="548" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" dominant-baseline="middle"><tspan fill="#2b9a1f" font-weight="bold">flawless</tspan> {cls}.</text>
+<rect x="24" y="570" width="168" height="78" rx="6" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="108" y="586" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">a cropped photo of the</text>
+<text x="108" y="603" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" dominant-baseline="middle">{cls} <tspan fill="#d2261b" font-weight="bold">with defect</tspan>.</text>
+<text x="108" y="619" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">…</text>
+<text x="108" y="634" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="9.3" text-anchor="middle" font-weight="normal" fill="#555" dominant-baseline="middle">4 templates × (7 normal + 5 abnormal)</text>
+<path d="M 192 600 L 204 600" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="206" y="470" width="28" height="250" rx="5" fill="#9fd0f2" stroke="#4a8cc4" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="220" y="595" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1a1a1a" transform="rotate(-90 220 595)" dominant-baseline="middle">Word embedding</text>
+<rect x="245" y="470" width="760" height="250" rx="12" fill="#d4e8f7" stroke="#6aa6d6" stroke-width="1.6" fill-opacity="1.0"/>
+<text x="259" y="486" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12.5" text-anchor="start" font-weight="bold" fill="#1d4f7a" dominant-baseline="middle">Text encoder  ·  CLIP transformer, 12 blocks</text>
+<path d="M 234 612 L 262 612" fill="none" stroke="#111" stroke-width="1.3" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="268" y="580" width="14" height="14" rx="3" fill="#1f7fe0" stroke="#155ca8" stroke-width="1.1"/>
+<path d="M 283 587 L 296 587" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="268" y="610" width="14" height="14" rx="3" fill="#1f7fe0" stroke="#155ca8" stroke-width="1.1"/>
+<path d="M 283 617 L 296 617" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="268" y="645" width="14" height="14" rx="3" fill="#1f7fe0" stroke="#155ca8" stroke-width="1.1"/>
+<path d="M 283 652 L 296 652" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<circle cx="275" cy="627" r="1.3" fill="#333"/>
+<circle cx="275" cy="632" r="1.3" fill="#333"/>
+<circle cx="275" cy="637" r="1.3" fill="#333"/>
+<g transform="translate(275 672)" stroke="#3a86d4" stroke-width="1.5" stroke-linecap="round"><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(0)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(0)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(0)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(60)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(60)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(60)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(120)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(120)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(120)"/></g>
+<text x="340" y="612" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">…</text>
+<rect x="388" y="580" width="14" height="14" rx="3" fill="#1f7fe0" stroke="#155ca8" stroke-width="1.1"/>
+<path d="M 403 587 L 416 587" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="388" y="610" width="14" height="14" rx="3" fill="#1f7fe0" stroke="#155ca8" stroke-width="1.1"/>
+<path d="M 403 617 L 416 617" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="388" y="645" width="14" height="14" rx="3" fill="#1f7fe0" stroke="#155ca8" stroke-width="1.1"/>
+<path d="M 403 652 L 416 652" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<circle cx="395" cy="627" r="1.3" fill="#333"/>
+<circle cx="395" cy="632" r="1.3" fill="#333"/>
+<circle cx="395" cy="637" r="1.3" fill="#333"/>
+<g transform="translate(395 672)" stroke="#3a86d4" stroke-width="1.5" stroke-linecap="round"><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(0)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(0)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(0)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(60)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(60)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(60)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(120)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(120)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(120)"/></g>
+<text x="460" y="612" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">…</text>
+<rect x="508" y="580" width="14" height="14" rx="3" fill="#1f7fe0" stroke="#155ca8" stroke-width="1.1"/>
+<path d="M 523 587 L 536 587" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="508" y="610" width="14" height="14" rx="3" fill="#1f7fe0" stroke="#155ca8" stroke-width="1.1"/>
+<path d="M 523 617 L 536 617" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="508" y="645" width="14" height="14" rx="3" fill="#1f7fe0" stroke="#155ca8" stroke-width="1.1"/>
+<path d="M 523 652 L 536 652" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<circle cx="515" cy="627" r="1.3" fill="#333"/>
+<circle cx="515" cy="632" r="1.3" fill="#333"/>
+<circle cx="515" cy="637" r="1.3" fill="#333"/>
+<g transform="translate(515 672)" stroke="#3a86d4" stroke-width="1.5" stroke-linecap="round"><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(0)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(0)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(0)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(60)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(60)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(60)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(120)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(120)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(120)"/></g>
+<rect x="568" y="500" width="22" height="190" rx="4" fill="#9fd0f2" stroke="#4a8cc4" stroke-width="1.4" fill-opacity="1.0"/>
+<g transform="translate(579 682)" stroke="#3a86d4" stroke-width="1.5" stroke-linecap="round"><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(0)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(0)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(0)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(60)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(60)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(60)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(120)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(120)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(120)"/></g>
+<text x="437" y="700" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="1" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle"></text>
+<text x="418" y="703" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1d4f7a" dominant-baseline="middle">Blocks 1–6  (frozen, no prompt)</text>
+<path d="M 590 612 L 618 612" fill="none" stroke="#111" stroke-width="1.3" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="653" y="580" width="14" height="14" rx="3" fill="#1f7fe0" stroke="#155ca8" stroke-width="1.1"/>
+<path d="M 668 587 L 681 587" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="653" y="610" width="14" height="14" rx="3" fill="#1f7fe0" stroke="#155ca8" stroke-width="1.1"/>
+<path d="M 668 617 L 681 617" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="653" y="645" width="14" height="14" rx="3" fill="#1f7fe0" stroke="#155ca8" stroke-width="1.1"/>
+<path d="M 668 652 L 681 652" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<circle cx="660" cy="627" r="1.3" fill="#333"/>
+<circle cx="660" cy="632" r="1.3" fill="#333"/>
+<circle cx="660" cy="637" r="1.3" fill="#333"/>
+<g transform="translate(660 672)" stroke="#3a86d4" stroke-width="1.5" stroke-linecap="round"><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(0)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(0)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(0)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(60)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(60)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(60)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(120)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(120)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(120)"/></g>
+<text x="725" y="612" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">…</text>
+<rect x="773" y="580" width="14" height="14" rx="3" fill="#1f7fe0" stroke="#155ca8" stroke-width="1.1"/>
+<path d="M 788 587 L 801 587" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="773" y="610" width="14" height="14" rx="3" fill="#1f7fe0" stroke="#155ca8" stroke-width="1.1"/>
+<path d="M 788 617 L 801 617" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="773" y="645" width="14" height="14" rx="3" fill="#1f7fe0" stroke="#155ca8" stroke-width="1.1"/>
+<path d="M 788 652 L 801 652" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<circle cx="780" cy="627" r="1.3" fill="#333"/>
+<circle cx="780" cy="632" r="1.3" fill="#333"/>
+<circle cx="780" cy="637" r="1.3" fill="#333"/>
+<g transform="translate(780 672)" stroke="#3a86d4" stroke-width="1.5" stroke-linecap="round"><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(0)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(0)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(0)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(60)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(60)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(60)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(120)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(120)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(120)"/></g>
+<text x="845" y="612" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">…</text>
+<rect x="893" y="580" width="14" height="14" rx="3" fill="#1f7fe0" stroke="#155ca8" stroke-width="1.1"/>
+<path d="M 908 587 L 921 587" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="893" y="610" width="14" height="14" rx="3" fill="#1f7fe0" stroke="#155ca8" stroke-width="1.1"/>
+<path d="M 908 617 L 921 617" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="893" y="645" width="14" height="14" rx="3" fill="#1f7fe0" stroke="#155ca8" stroke-width="1.1"/>
+<path d="M 908 652 L 921 652" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<circle cx="900" cy="627" r="1.3" fill="#333"/>
+<circle cx="900" cy="632" r="1.3" fill="#333"/>
+<circle cx="900" cy="637" r="1.3" fill="#333"/>
+<g transform="translate(900 672)" stroke="#3a86d4" stroke-width="1.5" stroke-linecap="round"><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(0)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(0)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(0)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(60)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(60)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(60)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(120)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(120)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(120)"/></g>
+<rect x="953" y="500" width="22" height="190" rx="4" fill="#9fd0f2" stroke="#4a8cc4" stroke-width="1.4" fill-opacity="1.0"/>
+<g transform="translate(964 682)" stroke="#3a86d4" stroke-width="1.5" stroke-linecap="round"><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(0)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(0)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(0)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(60)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(60)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(60)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(120)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(120)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(120)"/></g>
+<text x="822" y="700" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="1" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle"></text>
+<text x="803" y="703" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1d4f7a" dominant-baseline="middle">Blocks 7–12  (+ dynamic prompts, causal mask)</text>
+<rect x="653" y="520" width="14" height="14" rx="3" fill="#ffe14d" stroke="#c9a600" stroke-width="1.1"/>
+<path d="M 668 527 L 681 527" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="653" y="545" width="14" height="14" rx="3" fill="#ffe14d" stroke="#c9a600" stroke-width="1.1"/>
+<path d="M 668 552 L 681 552" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<g transform="translate(645 536) scale(0.6)"><path d="M0 0 C -7 0 -8 -8 -4 -13 C -4 -9 -2 -8 -1 -9 C -3 -14 0 -18 3 -20 C 2 -15 8 -12 7 -6 C 7 -2 4 0 0 0 Z" fill="#ff6a00" stroke="#c43c00" stroke-width="0.8"/><path d="M0 -1 C -3 -1 -4 -4 -2 -7 C -1 -5 1 -5 1 -7 C 3 -5 4 -3 2 -1 Z" fill="#ffd23f"/></g>
+<rect x="773" y="520" width="14" height="14" rx="3" fill="#ffe14d" stroke="#c9a600" stroke-width="1.1"/>
+<path d="M 788 527 L 801 527" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="773" y="545" width="14" height="14" rx="3" fill="#ffe14d" stroke="#c9a600" stroke-width="1.1"/>
+<path d="M 788 552 L 801 552" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<g transform="translate(765 536) scale(0.6)"><path d="M0 0 C -7 0 -8 -8 -4 -13 C -4 -9 -2 -8 -1 -9 C -3 -14 0 -18 3 -20 C 2 -15 8 -12 7 -6 C 7 -2 4 0 0 0 Z" fill="#ff6a00" stroke="#c43c00" stroke-width="0.8"/><path d="M0 -1 C -3 -1 -4 -4 -2 -7 C -1 -5 1 -5 1 -7 C 3 -5 4 -3 2 -1 Z" fill="#ffd23f"/></g>
+<rect x="893" y="520" width="14" height="14" rx="3" fill="#ffe14d" stroke="#c9a600" stroke-width="1.1"/>
+<path d="M 908 527 L 921 527" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="893" y="545" width="14" height="14" rx="3" fill="#ffe14d" stroke="#c9a600" stroke-width="1.1"/>
+<path d="M 908 552 L 921 552" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<g transform="translate(885 536) scale(0.6)"><path d="M0 0 C -7 0 -8 -8 -4 -13 C -4 -9 -2 -8 -1 -9 C -3 -14 0 -18 3 -20 C 2 -15 8 -12 7 -6 C 7 -2 4 0 0 0 Z" fill="#ff6a00" stroke="#c43c00" stroke-width="0.8"/><path d="M0 -1 C -3 -1 -4 -4 -2 -7 C -1 -5 1 -5 1 -7 C 3 -5 4 -3 2 -1 Z" fill="#ffd23f"/></g>
+<path d="M 892 442 L 892 470 L 892 470" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M 892 470 L 892 486 L 660 486 L 660 516" fill="none" stroke="#111" stroke-width="1.4" marker-end="url(#ah)" stroke-linejoin="round"/>
+<text x="880" y="478" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="9.8" text-anchor="end" font-weight="normal" fill="#6b5600" font-style="italic" dominant-baseline="middle">prompt tokens replaced at each of blocks 7–12</text>
+<text x="997" y="645" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="1" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle"></text>
+<path d="M 1005 612 L 1020 612" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1022" y="603" width="18" height="18" rx="3" fill="#5cc94a" stroke="#2c6e1d" stroke-width="1.1"/>
+<rect x="1040" y="603" width="18" height="18" rx="3" fill="#f0473b" stroke="#a1221a" stroke-width="1.1"/>
+<text x="1040" y="590" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a" font-style="italic" dominant-baseline="middle">T_p</text>
+<text x="1036" y="632" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#555" dominant-baseline="middle">EOT·proj,</text>
+<text x="1036" y="643" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#555" dominant-baseline="middle">mean/state</text>
+<path d="M 1058 612 L 1100 612 L 1100 652 L 1204 652" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M 220 720 L 220 890 L 393 890" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="395" y="867" width="250" height="46" rx="6" fill="#ffe7a6" stroke="#c27c0e" stroke-width="1.6" stroke-dasharray="5 3" fill-opacity="1.0"/>
+<text x="520.0" y="883.125" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">Frozen CLIP Text Encoder</text>
+<text x="520.0" y="896.875" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">(no prompt, cached per class name)</text>
+<g transform="translate(406 875)" stroke="#3a86d4" stroke-width="1.5" stroke-linecap="round"><line x1="-6" y1="0" x2="6" y2="0" transform="rotate(0)"/><path d="M 3.3000000000000003 -3 L 5.1 0 L 3.3000000000000003 3" fill="none" transform="rotate(0)"/><path d="M -3.3000000000000003 -3 L -5.1 0 L -3.3000000000000003 3" fill="none" transform="rotate(0)"/><line x1="-6" y1="0" x2="6" y2="0" transform="rotate(60)"/><path d="M 3.3000000000000003 -3 L 5.1 0 L 3.3000000000000003 3" fill="none" transform="rotate(60)"/><path d="M -3.3000000000000003 -3 L -5.1 0 L -3.3000000000000003 3" fill="none" transform="rotate(60)"/><line x1="-6" y1="0" x2="6" y2="0" transform="rotate(120)"/><path d="M 3.3000000000000003 -3 L 5.1 0 L 3.3000000000000003 3" fill="none" transform="rotate(120)"/><path d="M -3.3000000000000003 -3 L -5.1 0 L -3.3000000000000003 3" fill="none" transform="rotate(120)"/></g>
+<path d="M 645 890 L 668 890" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="670" y="881" width="18" height="18" rx="3" fill="#5cc94a" stroke="#2c6e1d" stroke-width="1.1"/>
+<rect x="688" y="881" width="18" height="18" rx="3" fill="#f0473b" stroke="#a1221a" stroke-width="1.1"/>
+<text x="688" y="868" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a" font-style="italic" dominant-baseline="middle">T_f</text>
+<path d="M 706 890 L 1420 890 L 1420 772" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1380" y="18" width="505" height="690" rx="10" fill="#f7f0dc" stroke="#b9a06a" stroke-width="1.5" fill-opacity="1.0"/>
+<text x="1394" y="34" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12.5" text-anchor="start" font-weight="bold" fill="#6b5520" dominant-baseline="middle">SegPatchProjector  (one per layer ℓ, fp32)</text>
+<g transform="translate(1705 42) scale(0.8)"><path d="M0 0 C -7 0 -8 -8 -4 -13 C -4 -9 -2 -8 -1 -9 C -3 -14 0 -18 3 -20 C 2 -15 8 -12 7 -6 C 7 -2 4 0 0 0 Z" fill="#ff6a00" stroke="#c43c00" stroke-width="0.8"/><path d="M0 -1 C -3 -1 -4 -4 -2 -7 C -1 -5 1 -5 1 -7 C 3 -5 4 -3 2 -1 Z" fill="#ffd23f"/></g>
+<path d="M 1380 51 L 1632 51 L 1632 74" fill="none" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M 1632 74 L 1508 74 L 1508 82" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M 1632 74 L 1770 74 L 1770 76" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<text x="1640" y="61" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="9.8" text-anchor="start" font-weight="normal" fill="#555" font-style="italic" dominant-baseline="middle">x = S_ℓ[:, 1:]  (drop CLS, 1024-d)</text>
+<rect x="1414" y="84" width="188" height="30" rx="6" fill="#fff7d6" stroke="#c9a84a" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1508.0" y="99.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">Linear 1024→768 (head)</text>
+<path d="M 1508 114 L 1508 128" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1414" y="130" width="188" height="30" rx="6" fill="#ffffff" stroke="#c9a84a" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1508.0" y="145.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">L2-norm × √768</text>
+<rect x="1668" y="76" width="204" height="182" rx="8" fill="#ddd4f7" stroke="#7d6bc2" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1770" y="92" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#4b3a8f" dominant-baseline="middle">MLP (residual)</text>
+<rect x="1684" y="104" width="172" height="26" rx="4" fill="#ffffff" stroke="#7d6bc2" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1770.0" y="117.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">LayerNorm(1024)</text>
+<path d="M 1770 130 L 1770 140" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1684" y="142" width="172" height="26" rx="4" fill="#ffffff" stroke="#7d6bc2" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1770.0" y="155.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">Linear 1024→256</text>
+<path d="M 1770 168 L 1770 178" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1684" y="180" width="172" height="26" rx="4" fill="#ffffff" stroke="#7d6bc2" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1770.0" y="193.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">GELU</text>
+<path d="M 1770 206 L 1770 216" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1684" y="218" width="172" height="26" rx="4" fill="#ffffff" stroke="#7d6bc2" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1770.0" y="231.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">Linear 256→768</text>
+<circle cx="1632" cy="284" r="9" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<path d="M 1623 284 L 1641 284 M 1632 275 L 1632 293" stroke="#111" stroke-width="1.4"/>
+<path d="M 1508 160 L 1508 284 L 1621 284" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M 1770 258 L 1770 284 L 1643 284" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M 1632 293 L 1632 308" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1537" y="310" width="190" height="28" rx="6" fill="#ffffff" stroke="#c9a84a" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1632.0" y="324.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">Reshape  L×768 → 768×37×37</text>
+<path d="M 1632 338 L 1632 368" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1534" y="358" width="196" height="262" rx="8" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.4" stroke-dasharray="5 3" fill-opacity="0.5"/>
+<text x="1528" y="489" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#3f6f25" transform="rotate(-90 1528 489)" dominant-baseline="middle">Conv decoder</text>
+<rect x="1552" y="370" width="160" height="28" rx="5" fill="#7fd65a" stroke="#3f8f25" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1632.0" y="384.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">Conv 1×1  768→128</text>
+<path d="M 1632 398 L 1632 409" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1552" y="411" width="160" height="28" rx="5" fill="#c9f0b6" stroke="#3f8f25" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1632.0" y="425.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">GroupNorm(8)</text>
+<path d="M 1632 439 L 1632 450" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1552" y="452" width="160" height="28" rx="5" fill="#7fd65a" stroke="#3f8f25" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1632.0" y="466.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">GeLU</text>
+<path d="M 1632 480 L 1632 491" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1552" y="493" width="160" height="28" rx="5" fill="#7fd65a" stroke="#3f8f25" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1632.0" y="507.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">DW-Conv 3×3 (g=128)</text>
+<path d="M 1632 521 L 1632 532" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1552" y="534" width="160" height="28" rx="5" fill="#7fd65a" stroke="#3f8f25" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1632.0" y="548.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">GeLU</text>
+<path d="M 1632 562 L 1632 573" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1552" y="575" width="160" height="28" rx="5" fill="#7fd65a" stroke="#3f8f25" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1632.0" y="589.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">Conv 1×1  128→768</text>
+<circle cx="1632" cy="642" r="9" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<path d="M 1623 642 L 1641 642 M 1632 633 L 1632 651" stroke="#111" stroke-width="1.4"/>
+<path d="M 1632 603 L 1632 631" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M 1632 352 L 1800 352 L 1800 642 L 1643 642" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<text x="1806" y="500" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#555" font-style="italic" dominant-baseline="middle">skip</text>
+<path d="M 1632 651 L 1632 664" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1557" y="666" width="150" height="28" rx="6" fill="#d9f2cc" stroke="#5e9e3e" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1632.0" y="680.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">z_ℓ  →  L2-norm</text>
+<path d="M 1632 694 L 1632 722 L 1420 722 L 1420 748" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M 1632 722 L 1765 722 L 1765 734" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<circle cx="1420" cy="760" r="9" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<path d="M 1413.637 753.637 L 1426.363 766.363 M 1413.637 766.363 L 1426.363 753.637" stroke="#111" stroke-width="1.4"/>
+<text x="1442" y="786" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="1" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle"></text>
+<path d="M 1429 760 L 1448 760" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1450" y="744" width="160" height="34" rx="6" fill="#ffffff" stroke="#c9a84a" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1530.0" y="754.5625" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.3" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">100·cos → softmax</text>
+<text x="1530.0" y="767.4375" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.3" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">mean over ℓ → M_text</text>
+<rect x="1655" y="736" width="220" height="46" rx="6" fill="#eeeeee" stroke="#8c8c8c" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1765.0" y="752.625" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.2" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">Prototype logits cos(z_ℓ, Proj(c^p_ℓ)) / τ</text>
+<text x="1765.0" y="765.375" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.2" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">softmax, mean over ℓ → M_proto</text>
+<path d="M 1530 778 L 1530 806" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M 1765 782 L 1765 794 L 1700 794 L 1700 806" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1450" y="808" width="290" height="40" rx="6" fill="#fff4cc" stroke="#c9a84a" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1595.0" y="821.4375" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">Anomaly map = (1 − w)·M_text + w·M_proto</text>
+<text x="1595.0" y="834.5625" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">(w = proto_map_weight = 0.5, test only)</text>
+<path d="M 1740 828 L 1790 828" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="1792" y="792" width="84" height="84" rx="4" fill="#0d1b4c" stroke="#111" stroke-width="1.4" fill-opacity="1.0"/>
+<circle cx="1834" cy="834" r="40" fill="url(#hm)"/>
+<text x="1834" y="888" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">Anomaly map</text>
+<rect x="14" y="940" width="890" height="265" rx="12" fill="#f5f5f5" stroke="#9a9a9a" stroke-width="1.5" fill-opacity="1.0"/>
+<text x="28" y="958" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12.5" text-anchor="start" font-weight="bold" fill="#333" dominant-baseline="middle">Stage 1  ·  Prior learning on cached frozen-CLIP features  (train.py --stage 1)</text>
+<rect x="30" y="990" width="220" height="110" rx="6" fill="#ffe7a6" stroke="#c27c0e" stroke-width="1.5" stroke-dasharray="5 3" fill-opacity="1.0"/>
+<text x="140.0" y="1018.75" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">Frozen CLIP features</text>
+<text x="140.0" y="1031.875" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">• CLS f_c  (768-d, image label)</text>
+<text x="140.0" y="1045.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">• patch tokens of layer ℓ</text>
+<text x="140.0" y="1058.125" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">  (1024-d, label from mask:</text>
+<text x="140.0" y="1071.25" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">  0 if clean, 1 if > 25% defect)</text>
+<g transform="translate(42 1000)" stroke="#3a86d4" stroke-width="1.5" stroke-linecap="round"><line x1="-6" y1="0" x2="6" y2="0" transform="rotate(0)"/><path d="M 3.3000000000000003 -3 L 5.1 0 L 3.3000000000000003 3" fill="none" transform="rotate(0)"/><path d="M -3.3000000000000003 -3 L -5.1 0 L -3.3000000000000003 3" fill="none" transform="rotate(0)"/><line x1="-6" y1="0" x2="6" y2="0" transform="rotate(60)"/><path d="M 3.3000000000000003 -3 L 5.1 0 L 3.3000000000000003 3" fill="none" transform="rotate(60)"/><path d="M -3.3000000000000003 -3 L -5.1 0 L -3.3000000000000003 3" fill="none" transform="rotate(60)"/><line x1="-6" y1="0" x2="6" y2="0" transform="rotate(120)"/><path d="M 3.3000000000000003 -3 L 5.1 0 L 3.3000000000000003 3" fill="none" transform="rotate(120)"/><path d="M -3.3000000000000003 -3 L -5.1 0 L -3.3000000000000003 3" fill="none" transform="rotate(120)"/></g>
+<path d="M 250 1045 L 290 1045" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="292" y="978" width="270" height="140" rx="8" fill="#c9edb6" stroke="#5e9e3e" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="427" y="994" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">MLP a  (1 for CLS + 1 per layer ℓ)</text>
+<g transform="translate(548 1000) scale(0.75)"><path d="M0 0 C -7 0 -8 -8 -4 -13 C -4 -9 -2 -8 -1 -9 C -3 -14 0 -18 3 -20 C 2 -15 8 -12 7 -6 C 7 -2 4 0 0 0 Z" fill="#ff6a00" stroke="#c43c00" stroke-width="0.8"/><path d="M0 -1 C -3 -1 -4 -4 -2 -7 C -1 -5 1 -5 1 -7 C 3 -5 4 -3 2 -1 Z" fill="#ffd23f"/></g>
+<rect x="310" y="1006" width="234" height="22" rx="4" fill="#ffffff" stroke="#5e9e3e" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="427.0" y="1017.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">LayerNorm → Linear d→512</text>
+<path d="M 427 1028 L 427 1036" fill="none" stroke="#111" stroke-width="1.1" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="310" y="1036" width="234" height="22" rx="4" fill="#ffffff" stroke="#5e9e3e" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="427.0" y="1047.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">GELU → Dropout(0.1)</text>
+<path d="M 427 1058 L 427 1066" fill="none" stroke="#111" stroke-width="1.1" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="310" y="1066" width="234" height="22" rx="4" fill="#ffffff" stroke="#5e9e3e" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="427.0" y="1077.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">Linear 512→d</text>
+<text x="427" y="1104" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" font-style="italic" dominant-baseline="middle">z = x + MLP(x)   (residual)</text>
+<path d="M 562 1010 L 606 1010" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="608" y="990" width="280" height="38" rx="6" fill="#ffffff" stroke="#888" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="748.0" y="1009.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">Linear d→1  →  BCE (pos-weighted)</text>
+<path d="M 562 1050 L 606 1050" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="608" y="1036" width="280" height="30" rx="6" fill="#ffffff" stroke="#888" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="748.0" y="1051.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">SupCon loss (τ = 0.1) on z</text>
+<path d="M 562 1095 L 606 1095" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#ah)" stroke-linejoin="round"/>
+<rect x="608" y="1076" width="280" height="50" rx="6" fill="#eeeeee" stroke="#8c8c8c" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="748.0" y="1094.4375" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">class mean of z on train set →</text>
+<text x="748.0" y="1107.5625" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">c_n, c_a (image, 768)   c^p_{ℓ,n}, c^p_{ℓ,a} (1024)</text>
+<text x="459" y="1150" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#444" font-style="italic" dominant-baseline="middle">Centroids are frozen buffers in Stage 2: they feed MLP b_i (state prompt + L_centroid) and the</text>
+<text x="459" y="1166" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#444" font-style="italic" dominant-baseline="middle">SegPatchProjector (prototype logits → L_patch and M_proto).  Losses: BCE + SupCon, AdamW + cosine LR.</text>
+<rect x="920" y="940" width="966" height="265" rx="12" fill="#fbfbfb" stroke="#9a9a9a" stroke-width="1.5" fill-opacity="1.0"/>
+<text x="934" y="958" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12.5" text-anchor="start" font-weight="bold" fill="#333" dominant-baseline="middle">Stage 2  ·  Training objective  (TwoStageTrainer, AdamW lr 1e-4)</text>
+<text x="938" y="986" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#222" dominant-baseline="middle">L = L_cls + L_seg + λ_c·L_centroid + λ_p·L_patch + λ_t·L_text + λ_v·L_img</text>
+<text x="938" y="1007" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11.3" text-anchor="start" font-weight="normal" fill="#222" dominant-baseline="middle">• L_cls = Focal(s, y)                                     — image-level score</text>
+<text x="938" y="1028" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11.3" text-anchor="start" font-weight="normal" fill="#222" dominant-baseline="middle">• L_seg = Σ_ℓ [ Focal(M_ℓ, G) + Dice(M_ℓ^abn, G) + Dice(M_ℓ^nor, 1 − G) ]   — per-layer text-seg maps</text>
+<text x="938" y="1049" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11.3" text-anchor="start" font-weight="normal" fill="#222" dominant-baseline="middle">• L_centroid = CE( [cos(p_i, b_i(c_n)), cos(p_i, b_i(c_a))] / 0.07, y )   — averaged over the 6 MLP b_i</text>
+<text x="938" y="1070" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11.3" text-anchor="start" font-weight="normal" fill="#222" dominant-baseline="middle">• L_patch = class-balanced CE of patch-vs-centroid logits, patch labels from the GT mask</text>
+<text x="938" y="1091" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11.3" text-anchor="start" font-weight="normal" fill="#222" dominant-baseline="middle">• L_text, L_img = 1 − cos(prompted feature, frozen-CLIP feature)   — consistency regularisers</text>
+<rect x="932" y="1120" width="942" height="68" rx="8" fill="#ffffff" stroke="#c8c8c8" stroke-width="1.4" fill-opacity="1.0"/>
+<g transform="translate(954 1146) scale(0.9)"><path d="M0 0 C -7 0 -8 -8 -4 -13 C -4 -9 -2 -8 -1 -9 C -3 -14 0 -18 3 -20 C 2 -15 8 -12 7 -6 C 7 -2 4 0 0 0 Z" fill="#ff6a00" stroke="#c43c00" stroke-width="0.8"/><path d="M0 -1 C -3 -1 -4 -4 -2 -7 C -1 -5 1 -5 1 -7 C 3 -5 4 -3 2 -1 Z" fill="#ffd23f"/></g>
+<text x="966" y="1138" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">trainable</text>
+<g transform="translate(1052 1138)" stroke="#3a86d4" stroke-width="1.5" stroke-linecap="round"><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(0)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(0)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(0)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(60)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(60)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(60)"/><line x1="-7" y1="0" x2="7" y2="0" transform="rotate(120)"/><path d="M 3.8500000000000005 -3 L 5.95 0 L 3.8500000000000005 3" fill="none" transform="rotate(120)"/><path d="M -3.8500000000000005 -3 L -5.95 0 L -3.8500000000000005 3" fill="none" transform="rotate(120)"/></g>
+<text x="1066" y="1138" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">frozen (CLIP weights)</text>
+<rect x="1206" y="1131" width="14" height="14" rx="3" fill="#ffe14d" stroke="#c9a600" stroke-width="1.1"/>
+<text x="1226" y="1138" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">prompt tokens</text>
+<rect x="1330" y="1131" width="14" height="14" rx="3" fill="#3f9a2a" stroke="#2c6e1d" stroke-width="1.1"/>
+<text x="1350" y="1138" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">visual tokens</text>
+<rect x="1448" y="1131" width="14" height="14" rx="3" fill="#1f7fe0" stroke="#155ca8" stroke-width="1.1"/>
+<text x="1468" y="1138" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">text tokens</text>
+<rect x="1560" y="1131" width="14" height="14" rx="3" fill="#5cc94a" stroke="#2c6e1d" stroke-width="1.1"/>
+<rect x="1575" y="1131" width="14" height="14" rx="3" fill="#f0473b" stroke="#a1221a" stroke-width="1.1"/>
+<text x="1596" y="1138" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">[normal | abnormal] embedding</text>
+<circle cx="952" cy="1166" r="7" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<path d="M 945 1166 L 959 1166 M 952 1159 L 952 1173" stroke="#111" stroke-width="1.4"/>
+<text x="966" y="1166" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">element-wise add</text>
+<circle cx="1092" cy="1166" r="7" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<path d="M 1087.051 1161.051 L 1096.949 1170.949 M 1087.051 1170.949 L 1096.949 1161.051" stroke="#111" stroke-width="1.4"/>
+<text x="1106" y="1166" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">cosine similarity with [T_normal, T_abnormal]</text>
+<rect x="1390" y="1158" width="30" height="16" rx="3" fill="#ffffff" stroke="#777" stroke-width="1.4" stroke-dasharray="4 3" fill-opacity="1.0"/>
+<text x="1428" y="1166" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">frozen / no-grad module</text>
+<rect x="1600" y="1156" width="60" height="20" rx="4" fill="#8ecbf0" stroke="#3d88bf" stroke-width="1.4" fill-opacity="1.0"/>
+<text x="1630.0" y="1166.0" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a" dominant-baseline="middle">Detach</text>
+<text x="1668" y="1166" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1a1a1a" dominant-baseline="middle">stop-gradient</text>
+</svg>

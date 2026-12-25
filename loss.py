@@ -110,6 +110,27 @@ class BinaryDiceLoss(nn.Module):
 # ----------------------------------------------------------------------------------------------
 # Loss cho huấn luyện 2 stage
 # ----------------------------------------------------------------------------------------------
+class BinaryFocalLossWithLogits(nn.Module):
+    """Focal loss nhị phân trên logit (Lin et al., 2017), dùng thay BCE ở stage 1.
+
+    FL = -w_t * (1 - p_t)^gamma * log(p_t), w_t = pos_weight cho nhãn 1, 1 cho nhãn 0
+    (cùng cách cân bằng lớp với BCEWithLogitsLoss(pos_weight)). (1 - p_t)^gamma giảm trọng số
+    các mẫu đã phân loại dễ. gamma = 0 cho đúng BCEWithLogitsLoss(pos_weight).
+    """
+
+    def __init__(self, pos_weight=1.0, gamma=2.0):
+        super().__init__()
+        self.pos_weight = pos_weight
+        self.gamma = gamma
+
+    def forward(self, logit, target):
+        target = target.float()
+        ce = F.binary_cross_entropy_with_logits(logit, target, reduction='none')
+        p_t = torch.exp(-ce)
+        w_t = self.pos_weight * target + (1 - target)
+        return (w_t * (1 - p_t) ** self.gamma * ce).mean()
+
+
 class SupConLoss(nn.Module):
     """Supervised Contrastive Loss (Khosla et al., NeurIPS 2020), bản single-view.
 
@@ -190,3 +211,16 @@ def patch_centroid_loss(logits, patch_labels):
         losses.append(torch.stack(per_class_loss).mean())
         accs.append(torch.stack(per_class_acc).mean())
     return torch.stack(losses).mean(), torch.stack(accs).mean().detach()
+
+
+def feature_consistency_loss(prompted, frozen, dim=-1):
+    """B1 (kiểu KgCoOp / PromptSRC): giữ đặc trưng có prompt gần với đặc trưng của CLIP gốc.
+
+    Trả về 1 - cos(prompted, frozen), lấy trung bình trên mọi phần tử còn lại.
+    `frozen` không nhận gradient. Ví dụ:
+        text:  (B, D, 2) prompted vs frozen, dim=1  (cos riêng cho câu normal và câu abnormal)
+        image: (B, D)    prompted vs frozen, dim=-1
+    """
+    prompted = F.normalize(prompted.float(), dim=dim, eps=1e-6)
+    frozen = F.normalize(frozen.detach().float(), dim=dim, eps=1e-6)
+    return (1.0 - (prompted * frozen).sum(dim=dim)).mean()

@@ -1,0 +1,39 @@
+26-12-10 10:40:59.485 - INFO: batch_size = 1
+26-12-10 10:40:59.485 - INFO: centroid_loss_weight = 1.0
+26-12-10 10:40:59.485 - INFO: centroid_temperature = 0.07
+26-12-10 10:40:59.485 - INFO: ckt_path = workspaces/models/14s-pretrained-['visa']-ViT-L-14-336-prompted-True-using-prompted-image_best.pth
+26-12-10 10:40:59.485 - INFO: class_name = candle
+26-12-10 10:40:59.485 - INFO: description = B0
+26-12-10 10:40:59.485 - INFO: detach_centroid = False
+26-12-10 10:40:59.485 - INFO: early_pool = True
+26-12-10 10:40:59.485 - INFO: image_path = asset/img.png
+26-12-10 10:40:59.485 - INFO: image_size = 518
+26-12-10 10:40:59.485 - INFO: k_clusters = 20
+26-12-10 10:40:59.486 - INFO: model = ViT-L-14-336
+26-12-10 10:40:59.486 - INFO: patch_abnormal_ratio = 0.25
+26-12-10 10:40:59.486 - INFO: patch_loss_weight = 1.0
+26-12-10 10:40:59.486 - INFO: patch_temperature = 0.07
+26-12-10 10:40:59.486 - INFO: prior_ckpt = workspaces/models/prior-visa-ViT-L-14-336.pth
+26-12-10 10:40:59.486 - INFO: prompt_temperature = 0.07
+26-12-10 10:40:59.486 - INFO: prompting_branch = VL
+26-12-10 10:40:59.486 - INFO: prompting_depth = 4
+26-12-10 10:40:59.486 - INFO: prompting_length = 2
+26-12-10 10:40:59.486 - INFO: prompting_type = SD
+26-12-10 10:40:59.486 - INFO: proto_map_weight = 0.0
+26-12-10 10:40:59.486 - INFO: save_fig = False
+26-12-10 10:40:59.486 - INFO: save_name = test.png
+26-12-10 10:40:59.486 - INFO: save_path = ./workspaces
+26-12-10 10:40:59.486 - INFO: seg_text_mode = prompted
+26-12-10 10:40:59.486 - INFO: selected_layers = None
+26-12-10 10:40:59.486 - INFO: state_prompt = True
+26-12-10 10:40:59.486 - INFO: state_prompt_scale = 1.0
+26-12-10 10:40:59.486 - INFO: testing_data = mpdd
+26-12-10 10:40:59.486 - INFO: testing_model = dataset
+26-12-10 10:40:59.486 - INFO: use_hsf = True
+26-12-10 10:42:43.157 - INFO:   bracket_black 		I-Auroc:72.27 	I-F1:79.31 	I-AP:78.93 	P-Auroc:97.77 	P-F1:20.91 	P-AP:10.11 	P-AUPRO:55.05
+26-12-10 10:42:43.157 - INFO:   bracket_brown 		I-Auroc:54.45 	I-F1:79.69 	I-AP:70.89 	P-Auroc:95.54 	P-F1:11.83 	P-AP:6.42 	P-AUPRO:19.89
+26-12-10 10:42:43.157 - INFO:   bracket_white 		I-Auroc:75.11 	I-F1:82.35 	I-AP:68.86 	P-Auroc:98.80 	P-F1:4.21 	P-AP:1.67 	P-AUPRO:19.94
+26-12-10 10:42:43.157 - INFO:       connector 		I-Auroc:77.14 	I-F1:69.57 	I-AP:68.34 	P-Auroc:98.34 	P-F1:36.51 	P-AP:33.06 	P-AUPRO:31.65
+26-12-10 10:42:43.157 - INFO:     metal_plate 		I-Auroc:87.00 	I-F1:87.32 	I-AP:95.88 	P-Auroc:92.04 	P-F1:65.06 	P-AP:57.34 	P-AUPRO:60.50
+26-12-10 10:42:43.157 - INFO:           tubes 		I-Auroc:95.52 	I-F1:92.31 	I-AP:97.99 	P-Auroc:99.52 	P-F1:67.58 	P-AP:75.10 	P-AUPRO:77.46
+26-12-10 10:42:43.157 - INFO:         Average 		I-Auroc:76.92 	I-F1:81.76 	I-AP:80.15 	P-Auroc:97.00 	P-F1:34.35 	P-AP:30.62 	P-AUPRO:44.08

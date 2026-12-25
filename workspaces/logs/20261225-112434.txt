@@ -1,0 +1,396 @@
+26-12-25 11:24:34.021 - INFO: ============================= Stage 1 ====================================
+26-12-25 11:24:34.021 - INFO: aug_blur = 0.2
+26-12-25 11:24:34.021 - INFO: aug_gray = 0.1
+26-12-25 11:24:34.021 - INFO: aug_hflip = 0.5
+26-12-25 11:24:34.021 - INFO: aug_hue = 0.0
+26-12-25 11:24:34.021 - INFO: aug_image_losses = True
+26-12-25 11:24:34.021 - INFO: aug_jitter = 0.8
+26-12-25 11:24:34.021 - INFO: aug_p = 1.0
+26-12-25 11:24:34.021 - INFO: aug_rot90 = 0.5
+26-12-25 11:24:34.021 - INFO: aug_saturation = 0.0
+26-12-25 11:24:34.021 - INFO: aug_vflip = 0.5
+26-12-25 11:24:34.021 - INFO: batch_size = 1
+26-12-25 11:24:34.021 - INFO: centroid_loss_weight = 1.0
+26-12-25 11:24:34.021 - INFO: centroid_temperature = 0.07
+26-12-25 11:24:34.021 - INFO: ckt_path = 
+26-12-25 11:24:34.021 - INFO: clean_class_names = True
+26-12-25 11:24:34.021 - INFO: description = Full model, stop at epoch 10
+26-12-25 11:24:34.021 - INFO: detach_centroid = False
+26-12-25 11:24:34.021 - INFO: dump_features = False
+26-12-25 11:24:34.021 - INFO: dump_path = 
+26-12-25 11:24:34.021 - INFO: dump_scores = False
+26-12-25 11:24:34.021 - INFO: early_pool = True
+26-12-25 11:24:34.021 - INFO: epoch = 10
+26-12-25 11:24:34.021 - INFO: eval_only = False
+26-12-25 11:24:34.021 - INFO: evidence_anchor_weight = 5.0
+26-12-25 11:24:34.021 - INFO: evidence_ckpt = workspaces/models/evidence-prompt-visa-ViT-L-14-336.pth
+26-12-25 11:24:34.022 - INFO: evidence_lr = 0.001
+26-12-25 11:24:34.022 - INFO: evidence_pairs = 24
+26-12-25 11:24:34.022 - INFO: evidence_steps = 160
+26-12-25 11:24:34.022 - INFO: evidence_topk = 0.005
+26-12-25 11:24:34.022 - INFO: evidence_weight = 0.5
+26-12-25 11:24:34.022 - INFO: exclude_classes = None
+26-12-25 11:24:34.022 - INFO: exp_indx = 20
+26-12-25 11:24:34.022 - INFO: feat_batch_size = 16
+26-12-25 11:24:34.022 - INFO: focal_gamma = 2.0
+26-12-25 11:24:34.022 - INFO: fusion_alpha = 0.5
+26-12-25 11:24:34.022 - INFO: fusion_model = 
+26-12-25 11:24:34.022 - INFO: fusion_stat = topk
+26-12-25 11:24:34.022 - INFO: image_reg_weight = 0.0
+26-12-25 11:24:34.022 - INFO: image_size = 518
+26-12-25 11:24:34.022 - INFO: k_clusters = 20
+26-12-25 11:24:34.022 - INFO: learning_rate = 0.0001
+26-12-25 11:24:34.022 - INFO: log_path = ./workspaces/logs/20261225-112434.txt
+26-12-25 11:24:34.022 - INFO: map_sigma = 4.0
+26-12-25 11:24:34.022 - INFO: model = ViT-L-14-336
+26-12-25 11:24:34.022 - INFO: no_cache = False
+26-12-25 11:24:34.022 - INFO: num_workers = 4
+26-12-25 11:24:34.022 - INFO: patch_abnormal_ratio = 0.25
+26-12-25 11:24:34.022 - INFO: patch_batch_size = 1024
+26-12-25 11:24:34.022 - INFO: patch_epoch = 5
+26-12-25 11:24:34.022 - INFO: patch_fuse = True
+26-12-25 11:24:34.022 - INFO: patch_level = True
+26-12-25 11:24:34.022 - INFO: patch_loss_weight = 1.0
+26-12-25 11:24:34.022 - INFO: patch_temperature = 0.07
+26-12-25 11:24:34.023 - INFO: patches_per_image = 32
+26-12-25 11:24:34.023 - INFO: print_freq = 1
+26-12-25 11:24:34.023 - INFO: prior_batch_size = 256
+26-12-25 11:24:34.023 - INFO: prior_ckpt = workspaces/models/prior-visa-ViT-L-14-336.pth
+26-12-25 11:24:34.023 - INFO: prior_dropout = 0.1
+26-12-25 11:24:34.023 - INFO: prior_epoch = 5
+26-12-25 11:24:34.023 - INFO: prior_hidden_dim = 512
+26-12-25 11:24:34.023 - INFO: prior_learning_rate = 0.001
+26-12-25 11:24:34.023 - INFO: prior_print_freq = 5
+26-12-25 11:24:34.023 - INFO: prior_residual = True
+26-12-25 11:24:34.023 - INFO: prior_weight_decay = 0.01
+26-12-25 11:24:34.023 - INFO: prompt_temperature = 0.07
+26-12-25 11:24:34.023 - INFO: prompting_branch = VL
+26-12-25 11:24:34.023 - INFO: prompting_depth = 4
+26-12-25 11:24:34.023 - INFO: prompting_length = 2
+26-12-25 11:24:34.023 - INFO: prompting_type = SD
+26-12-25 11:24:34.023 - INFO: proto_map_weight = 0.5
+26-12-25 11:24:34.023 - INFO: rep_loss_weight = 0.43
+26-12-25 11:24:34.023 - INFO: save_fig = False
+26-12-25 11:24:34.023 - INFO: save_path = ./workspaces
+26-12-25 11:24:34.023 - INFO: score_fusion = mean
+26-12-25 11:24:34.023 - INFO: seg_text_mode = prompted
+26-12-25 11:24:34.023 - INFO: selected_layers = None
+26-12-25 11:24:34.023 - INFO: stage = all
+26-12-25 11:24:34.023 - INFO: state_prompt = True
+26-12-25 11:24:34.023 - INFO: state_prompt_scale = 1.0
+26-12-25 11:24:34.023 - INFO: supcon_temperature = 0.1
+26-12-25 11:24:34.023 - INFO: supcon_weight = 1.0
+26-12-25 11:24:34.023 - INFO: test_batch_size = 1
+26-12-25 11:24:34.023 - INFO: test_include_classes = None
+26-12-25 11:24:34.024 - INFO: testing_data = mvtec
+26-12-25 11:24:34.024 - INFO: text_reg_weight = 1.0
+26-12-25 11:24:34.024 - INFO: topk_ratio = 0.02
+26-12-25 11:24:34.024 - INFO: train_aug = True
+26-12-25 11:24:34.024 - INFO: training_data = ['visa']
+26-12-25 11:24:34.024 - INFO: use_hsf = True
+26-12-25 11:24:34.024 - INFO: valid_freq = 1
+26-12-25 11:24:39.390 - INFO: [image] Train: 962 normal, 1200 abnormal | Test (mvtec): 467 normal, 1258 abnormal
+26-12-25 11:24:39.628 - INFO: [image] epoch [5/5] focal:0.1126 supcon:5.4457 | train acc:0.7599 auroc:0.8843 centroid-auroc:0.7984 | test acc:0.6417 auroc:0.6466 centroid-auroc:0.6742
+26-12-25 11:24:39.671 - INFO: [image] cos(normal centroid, abnormal centroid) = 0.9974
+26-12-25 11:24:39.692 - INFO: [patch-layer6] Train: 34592 normal, 7213 abnormal | Test (mvtec): 27600 normal, 16387 abnormal
+26-12-25 11:24:40.309 - INFO: [patch-layer6] epoch [5/5] focal:0.0164 supcon:6.5925 | train acc:0.9913 auroc:0.9996 centroid-auroc:0.9993 | test acc:0.7692 auroc:0.8286 centroid-auroc:0.8281
+26-12-25 11:24:40.345 - INFO: [patch-layer6] cos(normal centroid, abnormal centroid) = 0.5520
+26-12-25 11:24:40.365 - INFO: [patch-layer12] Train: 34592 normal, 7213 abnormal | Test (mvtec): 27600 normal, 16387 abnormal
+26-12-25 11:24:40.954 - INFO: [patch-layer12] epoch [5/5] focal:0.0081 supcon:6.5422 | train acc:0.9961 auroc:0.9999 centroid-auroc:0.9998 | test acc:0.8415 auroc:0.8973 centroid-auroc:0.8974
+26-12-25 11:24:41.059 - INFO: [patch-layer12] cos(normal centroid, abnormal centroid) = 0.4743
+26-12-25 11:24:41.106 - INFO: [patch-layer18] Train: 34592 normal, 7213 abnormal | Test (mvtec): 27600 normal, 16387 abnormal
+26-12-25 11:24:41.750 - INFO: [patch-layer18] epoch [5/5] focal:0.0316 supcon:6.6105 | train acc:0.9805 auroc:0.9977 centroid-auroc:0.9961 | test acc:0.8383 auroc:0.9056 centroid-auroc:0.9164
+26-12-25 11:24:41.800 - INFO: [patch-layer18] cos(normal centroid, abnormal centroid) = 0.6122
+26-12-25 11:24:41.821 - INFO: [patch-layer24] Train: 34592 normal, 7213 abnormal | Test (mvtec): 27600 normal, 16387 abnormal
+26-12-25 11:24:42.435 - INFO: [patch-layer24] epoch [5/5] focal:0.0632 supcon:6.7009 | train acc:0.9600 auroc:0.9892 centroid-auroc:0.9845 | test acc:0.8452 auroc:0.9097 centroid-auroc:0.9243
+26-12-25 11:24:42.529 - INFO: [patch-layer24] cos(normal centroid, abnormal centroid) = 0.7389
+26-12-25 11:24:42.543 - INFO: Saved MLP a + centroids to workspaces/models/prior-visa-ViT-L-14-336.pth
+26-12-25 11:24:42.552 - INFO: ============================= Evidence prompt ====================================
+26-12-25 11:24:42.552 - INFO: evidence_anchor_weight = 5.0
+26-12-25 11:24:42.552 - INFO: evidence_ckpt = workspaces/models/evidence-prompt-visa-ViT-L-14-336.pth
+26-12-25 11:24:42.552 - INFO: evidence_lr = 0.001
+26-12-25 11:24:42.552 - INFO: evidence_pairs = 24
+26-12-25 11:24:42.552 - INFO: evidence_steps = 160
+26-12-25 11:24:42.552 - INFO: evidence_topk = 0.005
+26-12-25 11:24:42.552 - INFO: evidence_weight = 0.5
+26-12-25 11:24:42.552 - INFO: training_data = ['visa']
+26-12-25 11:25:41.131 - INFO: [evidence-prompt] step [40/160] rank:0.0688 anchor:0.0094 calibration:0.9749 alpha:0.609 beta:-3.797
+26-12-25 11:25:42.620 - INFO: [evidence-prompt] step [80/160] rank:0.3291 anchor:0.0097 calibration:0.4879 alpha:0.542 beta:-2.767
+26-12-25 11:25:44.107 - INFO: [evidence-prompt] step [120/160] rank:0.1924 anchor:0.0069 calibration:0.5702 alpha:0.507 beta:-2.427
+26-12-25 11:25:45.603 - INFO: [evidence-prompt] step [160/160] rank:0.0777 anchor:0.0066 calibration:0.1810 alpha:0.501 beta:-2.337
+26-12-25 11:25:45.604 - INFO: Saved evidence prompt to workspaces/models/evidence-prompt-visa-ViT-L-14-336.pth
+26-12-25 11:25:45.695 - INFO: ============================= Stage 2 ====================================
+26-12-25 11:25:45.695 - INFO: Description: Full model, stop at epoch 10
+26-12-25 11:25:45.695 - INFO: aug_blur = 0.2
+26-12-25 11:25:45.696 - INFO: aug_gray = 0.1
+26-12-25 11:25:45.696 - INFO: aug_hflip = 0.5
+26-12-25 11:25:45.696 - INFO: aug_hue = 0.0
+26-12-25 11:25:45.696 - INFO: aug_image_losses = True
+26-12-25 11:25:45.696 - INFO: aug_jitter = 0.8
+26-12-25 11:25:45.696 - INFO: aug_p = 1.0
+26-12-25 11:25:45.696 - INFO: aug_rot90 = 0.5
+26-12-25 11:25:45.696 - INFO: aug_saturation = 0.0
+26-12-25 11:25:45.696 - INFO: aug_vflip = 0.5
+26-12-25 11:25:45.696 - INFO: batch_size = 1
+26-12-25 11:25:45.696 - INFO: centroid_loss_weight = 1.0
+26-12-25 11:25:45.696 - INFO: centroid_temperature = 0.07
+26-12-25 11:25:45.696 - INFO: ckt_path = 
+26-12-25 11:25:45.696 - INFO: clean_class_names = True
+26-12-25 11:25:45.696 - INFO: description = Full model, stop at epoch 10
+26-12-25 11:25:45.696 - INFO: detach_centroid = False
+26-12-25 11:25:45.696 - INFO: dump_features = False
+26-12-25 11:25:45.696 - INFO: dump_path = 
+26-12-25 11:25:45.696 - INFO: dump_scores = False
+26-12-25 11:25:45.696 - INFO: early_pool = True
+26-12-25 11:25:45.696 - INFO: epoch = 10
+26-12-25 11:25:45.696 - INFO: eval_only = False
+26-12-25 11:25:45.696 - INFO: evidence_anchor_weight = 5.0
+26-12-25 11:25:45.696 - INFO: evidence_ckpt = workspaces/models/evidence-prompt-visa-ViT-L-14-336.pth
+26-12-25 11:25:45.696 - INFO: evidence_lr = 0.001
+26-12-25 11:25:45.696 - INFO: evidence_pairs = 24
+26-12-25 11:25:45.696 - INFO: evidence_steps = 160
+26-12-25 11:25:45.696 - INFO: evidence_topk = 0.005
+26-12-25 11:25:45.696 - INFO: evidence_weight = 0.5
+26-12-25 11:25:45.696 - INFO: exclude_classes = None
+26-12-25 11:25:45.696 - INFO: exp_indx = 20
+26-12-25 11:25:45.696 - INFO: feat_batch_size = 16
+26-12-25 11:25:45.696 - INFO: focal_gamma = 2.0
+26-12-25 11:25:45.696 - INFO: fusion_alpha = 0.5
+26-12-25 11:25:45.697 - INFO: fusion_model = 
+26-12-25 11:25:45.697 - INFO: fusion_stat = topk
+26-12-25 11:25:45.697 - INFO: image_reg_weight = 0.0
+26-12-25 11:25:45.697 - INFO: image_size = 518
+26-12-25 11:25:45.697 - INFO: k_clusters = 20
+26-12-25 11:25:45.697 - INFO: learning_rate = 0.0001
+26-12-25 11:25:45.697 - INFO: log_path = ./workspaces/logs/20261225-112434.txt
+26-12-25 11:25:45.697 - INFO: map_sigma = 4.0
+26-12-25 11:25:45.697 - INFO: model = ViT-L-14-336
+26-12-25 11:25:45.697 - INFO: no_cache = False
+26-12-25 11:25:45.697 - INFO: num_workers = 4
+26-12-25 11:25:45.697 - INFO: patch_abnormal_ratio = 0.25
+26-12-25 11:25:45.697 - INFO: patch_batch_size = 1024
+26-12-25 11:25:45.697 - INFO: patch_epoch = 5
+26-12-25 11:25:45.697 - INFO: patch_fuse = True
+26-12-25 11:25:45.697 - INFO: patch_level = True
+26-12-25 11:25:45.697 - INFO: patch_loss_weight = 1.0
+26-12-25 11:25:45.697 - INFO: patch_temperature = 0.07
+26-12-25 11:25:45.697 - INFO: patches_per_image = 32
+26-12-25 11:25:45.697 - INFO: print_freq = 1
+26-12-25 11:25:45.697 - INFO: prior_batch_size = 256
+26-12-25 11:25:45.697 - INFO: prior_ckpt = workspaces/models/prior-visa-ViT-L-14-336.pth
+26-12-25 11:25:45.697 - INFO: prior_dropout = 0.1
+26-12-25 11:25:45.697 - INFO: prior_epoch = 5
+26-12-25 11:25:45.697 - INFO: prior_hidden_dim = 512
+26-12-25 11:25:45.697 - INFO: prior_learning_rate = 0.001
+26-12-25 11:25:45.697 - INFO: prior_print_freq = 5
+26-12-25 11:25:45.697 - INFO: prior_residual = True
+26-12-25 11:25:45.697 - INFO: prior_weight_decay = 0.01
+26-12-25 11:25:45.697 - INFO: prompt_temperature = 0.07
+26-12-25 11:25:45.697 - INFO: prompting_branch = VL
+26-12-25 11:25:45.697 - INFO: prompting_depth = 4
+26-12-25 11:25:45.697 - INFO: prompting_length = 2
+26-12-25 11:25:45.697 - INFO: prompting_type = SD
+26-12-25 11:25:45.697 - INFO: proto_map_weight = 0.5
+26-12-25 11:25:45.698 - INFO: rep_loss_weight = 0.43
+26-12-25 11:25:45.698 - INFO: save_fig = False
+26-12-25 11:25:45.698 - INFO: save_path = ./workspaces
+26-12-25 11:25:45.698 - INFO: score_fusion = mean
+26-12-25 11:25:45.698 - INFO: seg_text_mode = prompted
+26-12-25 11:25:45.698 - INFO: selected_layers = None
+26-12-25 11:25:45.698 - INFO: stage = all
+26-12-25 11:25:45.698 - INFO: state_prompt = True
+26-12-25 11:25:45.698 - INFO: state_prompt_scale = 1.0
+26-12-25 11:25:45.698 - INFO: supcon_temperature = 0.1
+26-12-25 11:25:45.698 - INFO: supcon_weight = 1.0
+26-12-25 11:25:45.698 - INFO: test_batch_size = 1
+26-12-25 11:25:45.698 - INFO: test_include_classes = None
+26-12-25 11:25:45.698 - INFO: testing_data = mvtec
+26-12-25 11:25:45.698 - INFO: text_reg_weight = 1.0
+26-12-25 11:25:45.698 - INFO: topk_ratio = 0.02
+26-12-25 11:25:45.698 - INFO: train_aug = True
+26-12-25 11:25:45.698 - INFO: training_data = ['visa']
+26-12-25 11:25:45.698 - INFO: use_hsf = True
+26-12-25 11:25:45.698 - INFO: valid_freq = 1
+26-12-25 11:25:45.698 - INFO: Model name: 20s-pretrained-['visa']-ViT-L-14-336-prompted-True-using-prompted-image
+26-12-25 11:25:50.076 - INFO: Train augmentation: PairAugment(p=1.0, hflip=0.5, vflip=0.5, rot90=0.5, jitter=0.8, saturation=0.0, hue=0.0, gray=0.1, blur=0.2)
+26-12-25 11:25:50.084 - INFO: Data Root: training, /home/tuannh/Documents/datasets/anomaly_datasets/VisA; testing, /home/tuannh/Documents/datasets/anomaly_datasets/MVTec
+26-12-25 11:34:18.985 - INFO: epoch [1/10], loss:3.6105, cls_loss:0.2297, seg_loss:2.4324, centroid_loss:0.6896, centroid_acc:0.5518, patch_loss:0.1778, patch_acc:0.9295, text_reg:0.0065, rep_loss:0.1734, rep_acc:0.5883
+26-12-25 11:34:18.986 - INFO: =============================Testing ====================================
+26-12-25 11:39:25.559 - INFO:          bottle 		I-Auroc:95.95 	I-F1:95.38 	I-AP:98.72 	P-Auroc:91.06 	P-F1:57.85 	P-AP:59.23 	P-AUPRO:85.11
+26-12-25 11:39:25.559 - INFO:           cable 		I-Auroc:87.97 	I-F1:85.56 	I-AP:92.31 	P-Auroc:75.29 	P-F1:25.44 	P-AP:16.25 	P-AUPRO:66.23
+26-12-25 11:39:25.559 - INFO:         capsule 		I-Auroc:95.61 	I-F1:94.88 	I-AP:99.12 	P-Auroc:96.08 	P-F1:38.80 	P-AP:34.18 	P-AUPRO:92.92
+26-12-25 11:39:25.560 - INFO:          carpet 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.52 	P-F1:71.25 	P-AP:74.72 	P-AUPRO:95.83
+26-12-25 11:39:25.560 - INFO:            grid 		I-Auroc:99.83 	I-F1:99.13 	I-AP:99.94 	P-Auroc:98.39 	P-F1:42.50 	P-AP:41.27 	P-AUPRO:84.65
+26-12-25 11:39:25.560 - INFO:        hazelnut 		I-Auroc:97.82 	I-F1:95.65 	I-AP:99.02 	P-Auroc:97.47 	P-F1:55.35 	P-AP:57.03 	P-AUPRO:93.82
+26-12-25 11:39:25.560 - INFO:         leather 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.51 	P-F1:54.59 	P-AP:56.90 	P-AUPRO:97.54
+26-12-25 11:39:25.560 - INFO:       metal_nut 		I-Auroc:82.16 	I-F1:89.86 	I-AP:96.01 	P-Auroc:73.52 	P-F1:32.43 	P-AP:27.61 	P-AUPRO:79.79
+26-12-25 11:39:25.560 - INFO:            pill 		I-Auroc:91.57 	I-F1:93.71 	I-AP:98.41 	P-Auroc:86.66 	P-F1:36.85 	P-AP:31.95 	P-AUPRO:96.12
+26-12-25 11:39:25.561 - INFO:           screw 		I-Auroc:87.70 	I-F1:91.29 	I-AP:94.67 	P-Auroc:99.15 	P-F1:46.92 	P-AP:45.10 	P-AUPRO:94.79
+26-12-25 11:39:25.561 - INFO:            tile 		I-Auroc:99.03 	I-F1:98.20 	I-AP:99.63 	P-Auroc:94.68 	P-F1:66.79 	P-AP:69.22 	P-AUPRO:85.89
+26-12-25 11:39:25.561 - INFO:      toothbrush 		I-Auroc:94.44 	I-F1:93.10 	I-AP:98.09 	P-Auroc:96.06 	P-F1:41.19 	P-AP:36.00 	P-AUPRO:92.89
+26-12-25 11:39:25.561 - INFO:      transistor 		I-Auroc:82.79 	I-F1:80.56 	I-AP:83.40 	P-Auroc:70.31 	P-F1:16.87 	P-AP:11.07 	P-AUPRO:56.02
+26-12-25 11:39:25.561 - INFO:            wood 		I-Auroc:99.12 	I-F1:97.56 	I-AP:99.73 	P-Auroc:97.00 	P-F1:61.15 	P-AP:64.54 	P-AUPRO:94.46
+26-12-25 11:39:25.561 - INFO:          zipper 		I-Auroc:97.48 	I-F1:95.69 	I-AP:99.34 	P-Auroc:97.61 	P-F1:65.57 	P-AP:65.56 	P-AUPRO:86.72
+26-12-25 11:39:25.562 - INFO:         Average 		I-Auroc:94.10 	I-F1:94.04 	I-AP:97.23 	P-Auroc:91.49 	P-F1:47.57 	P-AP:46.04 	P-AUPRO:86.85
+26-12-25 11:47:53.504 - INFO: epoch [2/10], loss:3.0142, cls_loss:0.1800, seg_loss:1.9881, centroid_loss:0.6330, centroid_acc:0.6276, patch_loss:0.1477, patch_acc:0.9424, text_reg:0.0032, rep_loss:0.1448, rep_acc:0.6901
+26-12-25 11:47:53.504 - INFO: =============================Testing ====================================
+26-12-25 11:52:59.266 - INFO:          bottle 		I-Auroc:95.48 	I-F1:95.38 	I-AP:98.53 	P-Auroc:90.22 	P-F1:56.83 	P-AP:57.95 	P-AUPRO:83.31
+26-12-25 11:52:59.266 - INFO:           cable 		I-Auroc:87.43 	I-F1:83.60 	I-AP:92.63 	P-Auroc:75.00 	P-F1:27.26 	P-AP:18.70 	P-AUPRO:68.93
+26-12-25 11:52:59.266 - INFO:         capsule 		I-Auroc:95.09 	I-F1:95.37 	I-AP:99.00 	P-Auroc:96.02 	P-F1:38.95 	P-AP:34.17 	P-AUPRO:92.68
+26-12-25 11:52:59.267 - INFO:          carpet 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.49 	P-F1:71.21 	P-AP:75.87 	P-AUPRO:98.04
+26-12-25 11:52:59.267 - INFO:            grid 		I-Auroc:99.75 	I-F1:99.13 	I-AP:99.91 	P-Auroc:98.20 	P-F1:41.70 	P-AP:40.34 	P-AUPRO:89.83
+26-12-25 11:52:59.267 - INFO:        hazelnut 		I-Auroc:97.86 	I-F1:96.35 	I-AP:99.04 	P-Auroc:97.80 	P-F1:58.47 	P-AP:60.30 	P-AUPRO:93.56
+26-12-25 11:52:59.267 - INFO:         leather 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.54 	P-F1:56.80 	P-AP:58.39 	P-AUPRO:98.67
+26-12-25 11:52:59.267 - INFO:       metal_nut 		I-Auroc:85.78 	I-F1:90.73 	I-AP:96.78 	P-Auroc:73.89 	P-F1:32.84 	P-AP:27.84 	P-AUPRO:79.50
+26-12-25 11:52:59.267 - INFO:            pill 		I-Auroc:91.65 	I-F1:93.43 	I-AP:98.43 	P-Auroc:85.83 	P-F1:35.34 	P-AP:30.17 	P-AUPRO:95.98
+26-12-25 11:52:59.268 - INFO:           screw 		I-Auroc:88.48 	I-F1:90.83 	I-AP:95.20 	P-Auroc:99.08 	P-F1:45.84 	P-AP:45.04 	P-AUPRO:94.92
+26-12-25 11:52:59.268 - INFO:            tile 		I-Auroc:99.35 	I-F1:98.20 	I-AP:99.75 	P-Auroc:93.95 	P-F1:65.64 	P-AP:66.75 	P-AUPRO:84.33
+26-12-25 11:52:59.268 - INFO:      toothbrush 		I-Auroc:91.67 	I-F1:93.33 	I-AP:96.81 	P-Auroc:94.97 	P-F1:39.73 	P-AP:32.85 	P-AUPRO:90.82
+26-12-25 11:52:59.268 - INFO:      transistor 		I-Auroc:82.42 	I-F1:78.38 	I-AP:80.66 	P-Auroc:70.01 	P-F1:16.88 	P-AP:10.54 	P-AUPRO:56.57
+26-12-25 11:52:59.268 - INFO:            wood 		I-Auroc:99.65 	I-F1:98.33 	I-AP:99.89 	P-Auroc:96.74 	P-F1:60.20 	P-AP:63.64 	P-AUPRO:91.65
+26-12-25 11:52:59.268 - INFO:          zipper 		I-Auroc:98.06 	I-F1:96.61 	I-AP:99.50 	P-Auroc:97.28 	P-F1:64.99 	P-AP:63.83 	P-AUPRO:86.04
+26-12-25 11:52:59.268 - INFO:         Average 		I-Auroc:94.18 	I-F1:93.98 	I-AP:97.07 	P-Auroc:91.20 	P-F1:47.51 	P-AP:45.76 	P-AUPRO:86.99
+26-12-25 12:01:27.960 - INFO: epoch [3/10], loss:2.8034, cls_loss:0.1606, seg_loss:1.8982, centroid_loss:0.5490, centroid_acc:0.7147, patch_loss:0.1371, patch_acc:0.9466, text_reg:0.0027, rep_loss:0.1296, rep_acc:0.7396
+26-12-25 12:01:27.960 - INFO: =============================Testing ====================================
+26-12-25 12:06:32.336 - INFO:          bottle 		I-Auroc:95.63 	I-F1:96.12 	I-AP:98.60 	P-Auroc:88.88 	P-F1:54.45 	P-AP:55.56 	P-AUPRO:81.59
+26-12-25 12:06:32.336 - INFO:           cable 		I-Auroc:88.29 	I-F1:84.38 	I-AP:93.34 	P-Auroc:73.42 	P-F1:31.59 	P-AP:22.37 	P-AUPRO:70.15
+26-12-25 12:06:32.336 - INFO:         capsule 		I-Auroc:93.78 	I-F1:94.55 	I-AP:98.65 	P-Auroc:95.57 	P-F1:40.98 	P-AP:35.35 	P-AUPRO:92.75
+26-12-25 12:06:32.337 - INFO:          carpet 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.41 	P-F1:67.73 	P-AP:71.06 	P-AUPRO:98.14
+26-12-25 12:06:32.337 - INFO:            grid 		I-Auroc:99.75 	I-F1:99.13 	I-AP:99.91 	P-Auroc:97.99 	P-F1:40.10 	P-AP:38.62 	P-AUPRO:89.29
+26-12-25 12:06:32.337 - INFO:        hazelnut 		I-Auroc:97.96 	I-F1:97.10 	I-AP:99.11 	P-Auroc:97.52 	P-F1:57.76 	P-AP:60.76 	P-AUPRO:93.53
+26-12-25 12:06:32.338 - INFO:         leather 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.54 	P-F1:58.02 	P-AP:59.43 	P-AUPRO:98.94
+26-12-25 12:06:32.338 - INFO:       metal_nut 		I-Auroc:82.55 	I-F1:89.86 	I-AP:96.10 	P-Auroc:72.43 	P-F1:32.78 	P-AP:26.14 	P-AUPRO:78.15
+26-12-25 12:06:32.338 - INFO:            pill 		I-Auroc:92.36 	I-F1:94.24 	I-AP:98.51 	P-Auroc:85.95 	P-F1:35.88 	P-AP:31.11 	P-AUPRO:96.12
+26-12-25 12:06:32.338 - INFO:           screw 		I-Auroc:90.16 	I-F1:90.91 	I-AP:96.14 	P-Auroc:99.12 	P-F1:48.41 	P-AP:48.04 	P-AUPRO:94.57
+26-12-25 12:06:32.338 - INFO:            tile 		I-Auroc:99.68 	I-F1:98.25 	I-AP:99.87 	P-Auroc:94.03 	P-F1:64.97 	P-AP:65.34 	P-AUPRO:81.74
+26-12-25 12:06:32.339 - INFO:      toothbrush 		I-Auroc:92.78 	I-F1:93.33 	I-AP:97.37 	P-Auroc:95.75 	P-F1:43.57 	P-AP:36.93 	P-AUPRO:86.64
+26-12-25 12:06:32.339 - INFO:      transistor 		I-Auroc:81.17 	I-F1:79.49 	I-AP:77.34 	P-Auroc:69.33 	P-F1:17.02 	P-AP:10.09 	P-AUPRO:55.17
+26-12-25 12:06:32.339 - INFO:            wood 		I-Auroc:99.74 	I-F1:99.16 	I-AP:99.92 	P-Auroc:97.09 	P-F1:60.71 	P-AP:63.82 	P-AUPRO:89.95
+26-12-25 12:06:32.339 - INFO:          zipper 		I-Auroc:94.93 	I-F1:94.12 	I-AP:98.68 	P-Auroc:97.15 	P-F1:61.81 	P-AP:59.61 	P-AUPRO:89.17
+26-12-25 12:06:32.339 - INFO:         Average 		I-Auroc:93.92 	I-F1:94.04 	I-AP:96.90 	P-Auroc:90.88 	P-F1:47.72 	P-AP:45.62 	P-AUPRO:86.39
+26-12-25 12:14:59.898 - INFO: epoch [4/10], loss:2.7078, cls_loss:0.1519, seg_loss:1.8415, centroid_loss:0.5286, centroid_acc:0.7262, patch_loss:0.1281, patch_acc:0.9512, text_reg:0.0026, rep_loss:0.1279, rep_acc:0.7391
+26-12-25 12:14:59.899 - INFO: =============================Testing ====================================
+26-12-25 12:20:03.106 - INFO:          bottle 		I-Auroc:95.71 	I-F1:96.12 	I-AP:98.63 	P-Auroc:88.77 	P-F1:52.44 	P-AP:54.16 	P-AUPRO:80.51
+26-12-25 12:20:03.106 - INFO:           cable 		I-Auroc:86.64 	I-F1:82.52 	I-AP:92.51 	P-Auroc:74.57 	P-F1:28.91 	P-AP:20.94 	P-AUPRO:69.15
+26-12-25 12:20:03.106 - INFO:         capsule 		I-Auroc:97.41 	I-F1:96.80 	I-AP:99.45 	P-Auroc:95.81 	P-F1:41.95 	P-AP:37.93 	P-AUPRO:93.70
+26-12-25 12:20:03.107 - INFO:          carpet 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.41 	P-F1:68.20 	P-AP:73.45 	P-AUPRO:96.32
+26-12-25 12:20:03.107 - INFO:            grid 		I-Auroc:99.75 	I-F1:99.13 	I-AP:99.91 	P-Auroc:97.98 	P-F1:41.72 	P-AP:39.97 	P-AUPRO:80.16
+26-12-25 12:20:03.108 - INFO:        hazelnut 		I-Auroc:97.68 	I-F1:96.40 	I-AP:98.97 	P-Auroc:98.12 	P-F1:61.38 	P-AP:64.86 	P-AUPRO:95.24
+26-12-25 12:20:03.108 - INFO:         leather 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.54 	P-F1:57.54 	P-AP:59.69 	P-AUPRO:97.32
+26-12-25 12:20:03.108 - INFO:       metal_nut 		I-Auroc:80.45 	I-F1:89.86 	I-AP:95.66 	P-Auroc:70.91 	P-F1:31.87 	P-AP:25.30 	P-AUPRO:77.36
+26-12-25 12:20:03.108 - INFO:            pill 		I-Auroc:93.21 	I-F1:94.85 	I-AP:98.69 	P-Auroc:86.24 	P-F1:35.51 	P-AP:32.03 	P-AUPRO:96.18
+26-12-25 12:20:03.108 - INFO:           screw 		I-Auroc:91.04 	I-F1:92.18 	I-AP:96.52 	P-Auroc:99.24 	P-F1:50.18 	P-AP:50.61 	P-AUPRO:95.45
+26-12-25 12:20:03.109 - INFO:            tile 		I-Auroc:99.68 	I-F1:98.25 	I-AP:99.87 	P-Auroc:94.72 	P-F1:64.83 	P-AP:65.33 	P-AUPRO:84.37
+26-12-25 12:20:03.109 - INFO:      toothbrush 		I-Auroc:93.89 	I-F1:93.33 	I-AP:97.89 	P-Auroc:96.69 	P-F1:44.79 	P-AP:41.75 	P-AUPRO:91.54
+26-12-25 12:20:03.109 - INFO:      transistor 		I-Auroc:84.29 	I-F1:80.00 	I-AP:83.90 	P-Auroc:67.84 	P-F1:17.24 	P-AP:10.81 	P-AUPRO:55.23
+26-12-25 12:20:03.109 - INFO:            wood 		I-Auroc:99.91 	I-F1:99.17 	I-AP:99.97 	P-Auroc:96.81 	P-F1:60.99 	P-AP:63.71 	P-AUPRO:91.74
+26-12-25 12:20:03.109 - INFO:          zipper 		I-Auroc:95.96 	I-F1:95.28 	I-AP:98.98 	P-Auroc:97.49 	P-F1:64.59 	P-AP:62.56 	P-AUPRO:87.56
+26-12-25 12:20:03.109 - INFO:         Average 		I-Auroc:94.37 	I-F1:94.26 	I-AP:97.40 	P-Auroc:90.94 	P-F1:48.14 	P-AP:46.87 	P-AUPRO:86.12
+26-12-25 12:28:31.005 - INFO: epoch [5/10], loss:2.6043, cls_loss:0.1378, seg_loss:1.7890, centroid_loss:0.5050, centroid_acc:0.7428, patch_loss:0.1205, patch_acc:0.9553, text_reg:0.0027, rep_loss:0.1146, rep_acc:0.7808
+26-12-25 12:28:31.005 - INFO: =============================Testing ====================================
+26-12-25 12:33:34.352 - INFO:          bottle 		I-Auroc:96.11 	I-F1:96.12 	I-AP:98.76 	P-Auroc:91.06 	P-F1:56.39 	P-AP:58.49 	P-AUPRO:84.08
+26-12-25 12:33:34.352 - INFO:           cable 		I-Auroc:87.61 	I-F1:84.21 	I-AP:92.69 	P-Auroc:76.60 	P-F1:28.54 	P-AP:19.27 	P-AUPRO:70.66
+26-12-25 12:33:34.353 - INFO:         capsule 		I-Auroc:95.97 	I-F1:95.85 	I-AP:99.14 	P-Auroc:96.30 	P-F1:42.59 	P-AP:38.01 	P-AUPRO:94.69
+26-12-25 12:33:34.353 - INFO:          carpet 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.52 	P-F1:72.14 	P-AP:78.89 	P-AUPRO:96.80
+26-12-25 12:33:34.353 - INFO:            grid 		I-Auroc:99.75 	I-F1:99.13 	I-AP:99.91 	P-Auroc:97.86 	P-F1:42.50 	P-AP:40.64 	P-AUPRO:85.46
+26-12-25 12:33:34.354 - INFO:        hazelnut 		I-Auroc:97.71 	I-F1:95.71 	I-AP:98.91 	P-Auroc:98.26 	P-F1:59.52 	P-AP:65.87 	P-AUPRO:93.88
+26-12-25 12:33:34.354 - INFO:         leather 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.62 	P-F1:60.85 	P-AP:63.27 	P-AUPRO:98.58
+26-12-25 12:33:34.354 - INFO:       metal_nut 		I-Auroc:85.68 	I-F1:89.86 	I-AP:96.80 	P-Auroc:73.75 	P-F1:33.26 	P-AP:27.13 	P-AUPRO:78.06
+26-12-25 12:33:34.354 - INFO:            pill 		I-Auroc:91.08 	I-F1:94.20 	I-AP:98.26 	P-Auroc:87.75 	P-F1:35.27 	P-AP:31.33 	P-AUPRO:96.18
+26-12-25 12:33:34.355 - INFO:           screw 		I-Auroc:90.10 	I-F1:91.43 	I-AP:96.13 	P-Auroc:99.15 	P-F1:51.04 	P-AP:50.73 	P-AUPRO:95.12
+26-12-25 12:33:34.355 - INFO:            tile 		I-Auroc:99.71 	I-F1:98.25 	I-AP:99.89 	P-Auroc:93.81 	P-F1:66.39 	P-AP:68.44 	P-AUPRO:88.82
+26-12-25 12:33:34.355 - INFO:      toothbrush 		I-Auroc:92.50 	I-F1:91.53 	I-AP:97.36 	P-Auroc:96.34 	P-F1:43.04 	P-AP:40.34 	P-AUPRO:91.81
+26-12-25 12:33:34.355 - INFO:      transistor 		I-Auroc:82.75 	I-F1:80.00 	I-AP:80.69 	P-Auroc:69.16 	P-F1:17.36 	P-AP:10.44 	P-AUPRO:54.93
+26-12-25 12:33:34.356 - INFO:            wood 		I-Auroc:99.30 	I-F1:97.56 	I-AP:99.78 	P-Auroc:96.87 	P-F1:61.72 	P-AP:66.22 	P-AUPRO:95.54
+26-12-25 12:33:34.356 - INFO:          zipper 		I-Auroc:97.69 	I-F1:95.87 	I-AP:99.41 	P-Auroc:97.45 	P-F1:66.90 	P-AP:65.74 	P-AUPRO:89.95
+26-12-25 12:33:34.356 - INFO:         Average 		I-Auroc:94.40 	I-F1:93.98 	I-AP:97.18 	P-Auroc:91.57 	P-F1:49.17 	P-AP:48.32 	P-AUPRO:87.64
+26-12-25 12:42:03.215 - INFO: epoch [6/10], loss:2.5221, cls_loss:0.1316, seg_loss:1.7284, centroid_loss:0.5004, centroid_acc:0.7448, patch_loss:0.1119, patch_acc:0.9579, text_reg:0.0029, rep_loss:0.1092, rep_acc:0.7928
+26-12-25 12:42:03.215 - INFO: =============================Testing ====================================
+26-12-25 12:47:07.874 - INFO:          bottle 		I-Auroc:94.44 	I-F1:94.49 	I-AP:98.25 	P-Auroc:89.03 	P-F1:52.97 	P-AP:54.31 	P-AUPRO:81.77
+26-12-25 12:47:07.874 - INFO:           cable 		I-Auroc:87.52 	I-F1:84.49 	I-AP:92.37 	P-Auroc:76.12 	P-F1:27.60 	P-AP:19.15 	P-AUPRO:68.40
+26-12-25 12:47:07.874 - INFO:         capsule 		I-Auroc:96.73 	I-F1:95.77 	I-AP:99.36 	P-Auroc:95.92 	P-F1:38.81 	P-AP:34.39 	P-AUPRO:91.51
+26-12-25 12:47:07.874 - INFO:          carpet 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.49 	P-F1:70.55 	P-AP:77.25 	P-AUPRO:96.69
+26-12-25 12:47:07.874 - INFO:            grid 		I-Auroc:99.75 	I-F1:99.13 	I-AP:99.91 	P-Auroc:98.18 	P-F1:42.90 	P-AP:41.33 	P-AUPRO:86.70
+26-12-25 12:47:07.875 - INFO:        hazelnut 		I-Auroc:98.07 	I-F1:96.40 	I-AP:99.09 	P-Auroc:98.24 	P-F1:58.75 	P-AP:64.45 	P-AUPRO:93.82
+26-12-25 12:47:07.875 - INFO:         leather 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.53 	P-F1:57.40 	P-AP:59.46 	P-AUPRO:98.07
+26-12-25 12:47:07.875 - INFO:       metal_nut 		I-Auroc:80.35 	I-F1:89.86 	I-AP:95.68 	P-Auroc:72.97 	P-F1:32.93 	P-AP:26.38 	P-AUPRO:77.32
+26-12-25 12:47:07.875 - INFO:            pill 		I-Auroc:90.26 	I-F1:93.07 	I-AP:98.15 	P-Auroc:86.61 	P-F1:34.55 	P-AP:30.70 	P-AUPRO:95.83
+26-12-25 12:47:07.875 - INFO:           screw 		I-Auroc:88.44 	I-F1:92.12 	I-AP:95.22 	P-Auroc:99.04 	P-F1:47.43 	P-AP:45.87 	P-AUPRO:94.95
+26-12-25 12:47:07.875 - INFO:            tile 		I-Auroc:99.53 	I-F1:97.67 	I-AP:99.82 	P-Auroc:94.55 	P-F1:65.16 	P-AP:66.32 	P-AUPRO:88.03
+26-12-25 12:47:07.875 - INFO:      toothbrush 		I-Auroc:91.67 	I-F1:91.80 	I-AP:96.90 	P-Auroc:96.04 	P-F1:44.05 	P-AP:40.81 	P-AUPRO:90.35
+26-12-25 12:47:07.876 - INFO:      transistor 		I-Auroc:83.67 	I-F1:79.45 	I-AP:83.04 	P-Auroc:69.63 	P-F1:17.54 	P-AP:10.68 	P-AUPRO:54.13
+26-12-25 12:47:07.876 - INFO:            wood 		I-Auroc:99.65 	I-F1:98.33 	I-AP:99.89 	P-Auroc:97.11 	P-F1:62.37 	P-AP:66.21 	P-AUPRO:94.67
+26-12-25 12:47:07.876 - INFO:          zipper 		I-Auroc:94.43 	I-F1:94.12 	I-AP:98.52 	P-Auroc:97.29 	P-F1:63.52 	P-AP:61.15 	P-AUPRO:88.94
+26-12-25 12:47:07.876 - INFO:         Average 		I-Auroc:93.63 	I-F1:93.78 	I-AP:97.08 	P-Auroc:91.32 	P-F1:47.77 	P-AP:46.56 	P-AUPRO:86.75
+26-12-25 12:55:34.684 - INFO: epoch [7/10], loss:2.4307, cls_loss:0.0939, seg_loss:1.6965, centroid_loss:0.4864, centroid_acc:0.7634, patch_loss:0.1073, patch_acc:0.9601, text_reg:0.0022, rep_loss:0.1031, rep_acc:0.8057
+26-12-25 12:55:34.684 - INFO: =============================Testing ====================================
+26-12-25 13:00:39.219 - INFO:          bottle 		I-Auroc:95.16 	I-F1:95.24 	I-AP:98.46 	P-Auroc:91.16 	P-F1:57.92 	P-AP:60.51 	P-AUPRO:85.06
+26-12-25 13:00:39.220 - INFO:           cable 		I-Auroc:87.72 	I-F1:85.13 	I-AP:92.82 	P-Auroc:76.35 	P-F1:30.62 	P-AP:20.67 	P-AUPRO:70.88
+26-12-25 13:00:39.220 - INFO:         capsule 		I-Auroc:97.21 	I-F1:95.89 	I-AP:99.44 	P-Auroc:96.51 	P-F1:44.11 	P-AP:39.79 	P-AUPRO:93.05
+26-12-25 13:00:39.220 - INFO:          carpet 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.51 	P-F1:71.51 	P-AP:78.47 	P-AUPRO:97.12
+26-12-25 13:00:39.221 - INFO:            grid 		I-Auroc:99.75 	I-F1:99.13 	I-AP:99.91 	P-Auroc:98.10 	P-F1:44.30 	P-AP:43.39 	P-AUPRO:88.47
+26-12-25 13:00:39.221 - INFO:        hazelnut 		I-Auroc:97.89 	I-F1:96.40 	I-AP:98.94 	P-Auroc:98.38 	P-F1:59.42 	P-AP:65.60 	P-AUPRO:93.89
+26-12-25 13:00:39.221 - INFO:         leather 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.59 	P-F1:59.18 	P-AP:62.71 	P-AUPRO:98.92
+26-12-25 13:00:39.222 - INFO:       metal_nut 		I-Auroc:85.48 	I-F1:89.86 	I-AP:96.77 	P-Auroc:71.87 	P-F1:32.21 	P-AP:26.41 	P-AUPRO:76.76
+26-12-25 13:00:39.222 - INFO:            pill 		I-Auroc:90.04 	I-F1:92.68 	I-AP:98.12 	P-Auroc:85.95 	P-F1:34.52 	P-AP:30.21 	P-AUPRO:95.77
+26-12-25 13:00:39.222 - INFO:           screw 		I-Auroc:90.69 	I-F1:91.21 	I-AP:96.50 	P-Auroc:99.11 	P-F1:50.66 	P-AP:49.89 	P-AUPRO:95.50
+26-12-25 13:00:39.222 - INFO:            tile 		I-Auroc:99.60 	I-F1:98.25 	I-AP:99.85 	P-Auroc:95.11 	P-F1:66.45 	P-AP:68.67 	P-AUPRO:88.60
+26-12-25 13:00:39.222 - INFO:      toothbrush 		I-Auroc:95.00 	I-F1:93.55 	I-AP:98.23 	P-Auroc:96.35 	P-F1:43.54 	P-AP:40.44 	P-AUPRO:91.38
+26-12-25 13:00:39.223 - INFO:      transistor 		I-Auroc:80.83 	I-F1:76.19 	I-AP:78.93 	P-Auroc:70.87 	P-F1:17.64 	P-AP:10.78 	P-AUPRO:55.76
+26-12-25 13:00:39.223 - INFO:            wood 		I-Auroc:99.47 	I-F1:98.31 	I-AP:99.84 	P-Auroc:97.33 	P-F1:63.72 	P-AP:68.02 	P-AUPRO:95.67
+26-12-25 13:00:39.223 - INFO:          zipper 		I-Auroc:95.59 	I-F1:95.24 	I-AP:98.84 	P-Auroc:97.06 	P-F1:63.38 	P-AP:61.43 	P-AUPRO:83.73
+26-12-25 13:00:39.223 - INFO:         Average 		I-Auroc:94.30 	I-F1:93.80 	I-AP:97.11 	P-Auroc:91.55 	P-F1:49.28 	P-AP:48.47 	P-AUPRO:87.37
+26-12-25 13:09:07.459 - INFO: epoch [8/10], loss:2.3777, cls_loss:0.0775, seg_loss:1.6667, centroid_loss:0.4865, centroid_acc:0.7603, patch_loss:0.1028, patch_acc:0.9615, text_reg:0.0019, rep_loss:0.0984, rep_acc:0.8233
+26-12-25 13:09:07.459 - INFO: =============================Testing ====================================
+26-12-25 13:14:11.285 - INFO:          bottle 		I-Auroc:94.60 	I-F1:95.31 	I-AP:98.26 	P-Auroc:91.41 	P-F1:57.21 	P-AP:59.99 	P-AUPRO:82.64
+26-12-25 13:14:11.285 - INFO:           cable 		I-Auroc:87.20 	I-F1:85.17 	I-AP:92.39 	P-Auroc:76.14 	P-F1:29.13 	P-AP:18.30 	P-AUPRO:70.40
+26-12-25 13:14:11.285 - INFO:         capsule 		I-Auroc:96.93 	I-F1:96.00 	I-AP:99.36 	P-Auroc:96.75 	P-F1:45.37 	P-AP:41.52 	P-AUPRO:94.58
+26-12-25 13:14:11.285 - INFO:          carpet 		I-Auroc:99.96 	I-F1:99.44 	I-AP:99.99 	P-Auroc:99.52 	P-F1:71.35 	P-AP:78.55 	P-AUPRO:93.15
+26-12-25 13:14:11.285 - INFO:            grid 		I-Auroc:99.58 	I-F1:99.13 	I-AP:99.84 	P-Auroc:98.21 	P-F1:43.30 	P-AP:42.57 	P-AUPRO:79.96
+26-12-25 13:14:11.286 - INFO:        hazelnut 		I-Auroc:98.00 	I-F1:96.40 	I-AP:98.98 	P-Auroc:98.38 	P-F1:59.57 	P-AP:64.95 	P-AUPRO:94.29
+26-12-25 13:14:11.286 - INFO:         leather 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.62 	P-F1:60.61 	P-AP:63.75 	P-AUPRO:97.90
+26-12-25 13:14:11.286 - INFO:       metal_nut 		I-Auroc:85.00 	I-F1:89.42 	I-AP:96.68 	P-Auroc:70.36 	P-F1:32.42 	P-AP:24.98 	P-AUPRO:75.14
+26-12-25 13:14:11.286 - INFO:            pill 		I-Auroc:90.97 	I-F1:93.69 	I-AP:98.26 	P-Auroc:88.72 	P-F1:35.79 	P-AP:32.97 	P-AUPRO:96.17
+26-12-25 13:14:11.286 - INFO:           screw 		I-Auroc:92.72 	I-F1:93.22 	I-AP:97.26 	P-Auroc:99.11 	P-F1:53.88 	P-AP:53.87 	P-AUPRO:94.61
+26-12-25 13:14:11.286 - INFO:            tile 		I-Auroc:99.49 	I-F1:98.25 	I-AP:99.80 	P-Auroc:95.10 	P-F1:66.99 	P-AP:70.18 	P-AUPRO:84.98
+26-12-25 13:14:11.287 - INFO:      toothbrush 		I-Auroc:93.33 	I-F1:92.06 	I-AP:97.53 	P-Auroc:96.82 	P-F1:43.12 	P-AP:38.44 	P-AUPRO:91.78
+26-12-25 13:14:11.287 - INFO:      transistor 		I-Auroc:80.62 	I-F1:74.42 	I-AP:78.97 	P-Auroc:71.51 	P-F1:19.18 	P-AP:11.58 	P-AUPRO:55.70
+26-12-25 13:14:11.287 - INFO:            wood 		I-Auroc:99.30 	I-F1:97.56 	I-AP:99.78 	P-Auroc:97.36 	P-F1:63.47 	P-AP:67.72 	P-AUPRO:92.48
+26-12-25 13:14:11.287 - INFO:          zipper 		I-Auroc:95.40 	I-F1:95.24 	I-AP:98.69 	P-Auroc:97.05 	P-F1:61.21 	P-AP:60.38 	P-AUPRO:86.74
+26-12-25 13:14:11.287 - INFO:         Average 		I-Auroc:94.21 	I-F1:93.69 	I-AP:97.05 	P-Auroc:91.74 	P-F1:49.51 	P-AP:48.65 	P-AUPRO:86.03
+26-12-25 13:22:37.824 - INFO: epoch [9/10], loss:2.3458, cls_loss:0.0749, seg_loss:1.6458, centroid_loss:0.4800, centroid_acc:0.7604, patch_loss:0.1014, patch_acc:0.9619, text_reg:0.0018, rep_loss:0.0977, rep_acc:0.8302
+26-12-25 13:22:37.824 - INFO: =============================Testing ====================================
+26-12-25 13:27:42.434 - INFO:          bottle 		I-Auroc:94.60 	I-F1:94.57 	I-AP:98.29 	P-Auroc:91.62 	P-F1:55.62 	P-AP:58.50 	P-AUPRO:85.04
+26-12-25 13:27:42.434 - INFO:           cable 		I-Auroc:83.47 	I-F1:81.55 	I-AP:89.89 	P-Auroc:76.77 	P-F1:25.17 	P-AP:16.21 	P-AUPRO:67.60
+26-12-25 13:27:42.434 - INFO:         capsule 		I-Auroc:95.81 	I-F1:95.81 	I-AP:99.19 	P-Auroc:96.53 	P-F1:42.40 	P-AP:38.26 	P-AUPRO:93.85
+26-12-25 13:27:42.435 - INFO:          carpet 		I-Auroc:99.92 	I-F1:99.44 	I-AP:99.97 	P-Auroc:99.54 	P-F1:72.16 	P-AP:79.19 	P-AUPRO:96.37
+26-12-25 13:27:42.435 - INFO:            grid 		I-Auroc:99.75 	I-F1:99.13 	I-AP:99.91 	P-Auroc:98.49 	P-F1:43.50 	P-AP:43.21 	P-AUPRO:90.94
+26-12-25 13:27:42.436 - INFO:        hazelnut 		I-Auroc:95.79 	I-F1:94.37 	I-AP:97.60 	P-Auroc:98.09 	P-F1:57.33 	P-AP:62.77 	P-AUPRO:92.81
+26-12-25 13:27:42.436 - INFO:         leather 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.63 	P-F1:61.60 	P-AP:64.54 	P-AUPRO:99.23
+26-12-25 13:27:42.437 - INFO:       metal_nut 		I-Auroc:82.80 	I-F1:89.42 	I-AP:96.24 	P-Auroc:71.36 	P-F1:32.68 	P-AP:25.31 	P-AUPRO:74.87
+26-12-25 13:27:42.437 - INFO:            pill 		I-Auroc:90.13 	I-F1:93.38 	I-AP:98.09 	P-Auroc:89.47 	P-F1:36.86 	P-AP:34.19 	P-AUPRO:96.50
+26-12-25 13:27:42.437 - INFO:           screw 		I-Auroc:94.71 	I-F1:93.65 	I-AP:98.08 	P-Auroc:98.93 	P-F1:50.19 	P-AP:49.74 	P-AUPRO:94.36
+26-12-25 13:27:42.437 - INFO:            tile 		I-Auroc:99.57 	I-F1:98.25 	I-AP:99.83 	P-Auroc:95.24 	P-F1:68.53 	P-AP:72.88 	P-AUPRO:91.99
+26-12-25 13:27:42.438 - INFO:      toothbrush 		I-Auroc:93.89 	I-F1:91.53 	I-AP:97.75 	P-Auroc:97.07 	P-F1:41.86 	P-AP:39.29 	P-AUPRO:91.49
+26-12-25 13:27:42.438 - INFO:      transistor 		I-Auroc:80.62 	I-F1:73.56 	I-AP:79.91 	P-Auroc:71.36 	P-F1:18.57 	P-AP:10.97 	P-AUPRO:55.88
+26-12-25 13:27:42.438 - INFO:            wood 		I-Auroc:99.21 	I-F1:97.56 	I-AP:99.76 	P-Auroc:97.40 	P-F1:64.96 	P-AP:69.55 	P-AUPRO:96.07
+26-12-25 13:27:42.438 - INFO:          zipper 		I-Auroc:96.69 	I-F1:96.61 	I-AP:99.03 	P-Auroc:97.54 	P-F1:64.87 	P-AP:65.44 	P-AUPRO:88.30
+26-12-25 13:27:42.438 - INFO:         Average 		I-Auroc:93.80 	I-F1:93.26 	I-AP:96.90 	P-Auroc:91.94 	P-F1:49.09 	P-AP:48.67 	P-AUPRO:87.69
+26-12-25 13:36:13.853 - INFO: epoch [10/10], loss:2.2928, cls_loss:0.0711, seg_loss:1.6084, centroid_loss:0.4731, centroid_acc:0.7599, patch_loss:0.0988, patch_acc:0.9637, text_reg:0.0017, rep_loss:0.0922, rep_acc:0.8312
+26-12-25 13:36:13.853 - INFO: =============================Testing ====================================
+26-12-25 13:41:19.055 - INFO:          bottle 		I-Auroc:93.33 	I-F1:92.91 	I-AP:97.91 	P-Auroc:89.41 	P-F1:52.56 	P-AP:54.30 	P-AUPRO:81.59
+26-12-25 13:41:19.055 - INFO:           cable 		I-Auroc:84.95 	I-F1:84.42 	I-AP:90.61 	P-Auroc:74.92 	P-F1:24.36 	P-AP:14.93 	P-AUPRO:67.11
+26-12-25 13:41:19.055 - INFO:         capsule 		I-Auroc:96.73 	I-F1:96.36 	I-AP:99.31 	P-Auroc:96.41 	P-F1:42.83 	P-AP:38.49 	P-AUPRO:93.35
+26-12-25 13:41:19.056 - INFO:          carpet 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.44 	P-F1:69.30 	P-AP:74.64 	P-AUPRO:96.84
+26-12-25 13:41:19.056 - INFO:            grid 		I-Auroc:99.75 	I-F1:99.13 	I-AP:99.91 	P-Auroc:98.27 	P-F1:42.85 	P-AP:42.19 	P-AUPRO:87.71
+26-12-25 13:41:19.056 - INFO:        hazelnut 		I-Auroc:97.43 	I-F1:95.71 	I-AP:98.66 	P-Auroc:98.28 	P-F1:57.39 	P-AP:62.70 	P-AUPRO:93.99
+26-12-25 13:41:19.056 - INFO:         leather 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.60 	P-F1:60.48 	P-AP:63.82 	P-AUPRO:98.94
+26-12-25 13:41:19.056 - INFO:       metal_nut 		I-Auroc:79.57 	I-F1:89.42 	I-AP:95.54 	P-Auroc:71.54 	P-F1:32.43 	P-AP:25.06 	P-AUPRO:75.46
+26-12-25 13:41:19.056 - INFO:            pill 		I-Auroc:90.86 	I-F1:93.69 	I-AP:98.24 	P-Auroc:88.43 	P-F1:36.25 	P-AP:33.07 	P-AUPRO:96.27
+26-12-25 13:41:19.057 - INFO:           screw 		I-Auroc:93.44 	I-F1:94.51 	I-AP:97.50 	P-Auroc:99.11 	P-F1:53.24 	P-AP:53.49 	P-AUPRO:95.46
+26-12-25 13:41:19.057 - INFO:            tile 		I-Auroc:99.57 	I-F1:98.25 	I-AP:99.83 	P-Auroc:94.90 	P-F1:66.31 	P-AP:68.08 	P-AUPRO:88.78
+26-12-25 13:41:19.057 - INFO:      toothbrush 		I-Auroc:93.06 	I-F1:93.55 	I-AP:97.40 	P-Auroc:96.81 	P-F1:44.59 	P-AP:39.81 	P-AUPRO:90.84
+26-12-25 13:41:19.057 - INFO:      transistor 		I-Auroc:81.29 	I-F1:77.65 	I-AP:79.20 	P-Auroc:69.99 	P-F1:18.34 	P-AP:11.05 	P-AUPRO:55.17
+26-12-25 13:41:19.057 - INFO:            wood 		I-Auroc:99.47 	I-F1:98.31 	I-AP:99.84 	P-Auroc:97.00 	P-F1:62.28 	P-AP:66.36 	P-AUPRO:94.46
+26-12-25 13:41:19.057 - INFO:          zipper 		I-Auroc:94.33 	I-F1:94.51 	I-AP:98.46 	P-Auroc:97.44 	P-F1:64.57 	P-AP:63.04 	P-AUPRO:89.43
+26-12-25 13:41:19.057 - INFO:         Average 		I-Auroc:93.59 	I-F1:93.90 	I-AP:96.83 	P-Auroc:91.44 	P-F1:48.52 	P-AP:47.40 	P-AUPRO:87.03

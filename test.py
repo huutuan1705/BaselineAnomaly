@@ -15,8 +15,8 @@ import cv2
 # Importing from local modules
 from tools import write2csv, setup_seed, Logger
 from dataset import get_data, dataset_dict
-from method import AdaCLIP_Trainer
-from config import ANOMALY_CONFIG, add_anomaly_arguments
+from method.trainer_two_stage import TwoStageTrainer
+from config import ANOMALY_CONFIG, add_anomaly_arguments, add_fusion_arguments, apply_fusion_arguments
 from PIL import Image
 import numpy as np
 
@@ -35,7 +35,9 @@ def train(args):
     # Logger: mỗi lần test một file riêng trong <save_path>/logs/testing/
     log_dir = os.path.join(args.save_path, 'logs', 'testing')
     os.makedirs(log_dir, exist_ok=True)
-    log_name = args.testing_data if args.testing_model == 'dataset' else f'image-{args.class_name}'
+    # chỉ test một phần các lớp (A1): thêm hậu tố để không ghi đè csv / log của cả dataset
+    subset = '-' + '_'.join(args.test_include_classes) if args.test_include_classes else ''
+    log_name = args.testing_data + subset if args.testing_model == 'dataset' else f'image-{args.class_name}'
     logger = Logger(os.path.join(log_dir, f'{log_name}_{datetime.now().strftime("%Y%m%d-%H%M%S")}.txt'))
 
     # Print basic information
@@ -54,7 +56,7 @@ def train(args):
     substage = n_layers // 4
     features_list = args.selected_layers or [substage, substage * 2, substage * 3, substage * 4]
 
-    model = AdaCLIP_Trainer(
+    model = TwoStageTrainer(
         backbone=args.model,
         feat_list=features_list,
         input_dim=model_configs['vision_cfg']['width'],
@@ -68,10 +70,25 @@ def train(args):
         prompting_type=args.prompting_type,
         use_hsf=args.use_hsf,
         k_clusters=args.k_clusters,
-        anomaly_config={name: getattr(args, name) for name in ANOMALY_CONFIG}
+        anomaly_config={name: getattr(args, name) for name in ANOMALY_CONFIG},
+        prior_ckpt=args.prior_ckpt,
+        centroid_loss_weight=args.centroid_loss_weight,
+        centroid_temperature=args.centroid_temperature,
+        detach_centroid=args.detach_centroid,
+        state_prompt=args.state_prompt,
+        state_prompt_scale=args.state_prompt_scale,
+        patch_loss_weight=args.patch_loss_weight,
+        patch_temperature=args.patch_temperature,
+        proto_map_weight=args.proto_map_weight,
+        patch_abnormal_ratio=args.patch_abnormal_ratio,
+        patch_fuse=args.patch_fuse,
     ).to(device)
 
     model.load(args.ckt_path)
+    if args.testing_model != 'dataset':
+        args.dump_scores = False  # chế độ một ảnh không qua evaluation()
+        args.dump_features = False
+    apply_fusion_arguments(model, args)
 
     if args.testing_model == 'dataset':
         assert args.testing_data in dataset_dict.keys(), f"You entered {args.testing_data}, but we only support " \
@@ -79,16 +96,18 @@ def train(args):
 
         save_root = args.save_path
         csv_root = os.path.join(save_root, 'csvs')
+        os.makedirs(csv_root, exist_ok=True)
         image_root = os.path.join(save_root, 'images')
-        csv_path = os.path.join(csv_root, f'{args.testing_data}.csv')
-        image_dir = os.path.join(image_root, f'{args.testing_data}')
+        csv_path = os.path.join(csv_root, f'{args.testing_data}{subset}.csv')
+        image_dir = os.path.join(image_root, f'{args.testing_data}{subset}')
         os.makedirs(image_dir, exist_ok=True)
 
         test_data_cls_names, test_data, test_data_root = get_data(
             dataset_type_list=args.testing_data,
             transform=model.preprocess,
             target_transform=model.transform,
-            training=False)
+            training=False,
+            include_classes=args.test_include_classes)
 
         test_dataloader = torch.utils.data.DataLoader(test_data, batch_size=batch_size, shuffle=False)
         save_fig_flag = save_fig
@@ -150,7 +169,8 @@ def str2bool(v):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser("AdaCLIP", add_help=True)
-
+    parser.add_argument("--description", type=str, default="",
+                            help="Free-text description of this run, written to the log (default: '')")
     # Paths and configurations
     parser.add_argument("--ckt_path", type=str, default='weights/pretrained_mvtec_colondb.pth',
                         help="Path to the pre-trained model (default: weights/pretrained_mvtec_colondb.pth)")
@@ -196,8 +216,27 @@ if __name__ == '__main__':
                         help="Use HSF for aggregation. If False, original class embedding is used (default: True)")
     parser.add_argument("--k_clusters", type=int, default=20, help="Number of clusters (default: 20)")
 
+    parser.add_argument("--prior_ckpt", type=str, required=True)
+    parser.add_argument("--centroid_loss_weight", type=float, default=1.0)
+    parser.add_argument("--centroid_temperature", type=float, default=0.07)
+    parser.add_argument("--detach_centroid", type=str2bool, default=False)
+    parser.add_argument("--state_prompt", type=str2bool, default=True)
+    parser.add_argument("--state_prompt_scale", type=float, default=1.0)
+    parser.add_argument("--patch_loss_weight", type=float, default=1.0)
+    parser.add_argument("--patch_temperature", type=float, default=0.07)
+    parser.add_argument("--proto_map_weight", type=float, default=0.5)
+    parser.add_argument("--patch_abnormal_ratio", type=float, default=0.25)
+    parser.add_argument("--patch_fuse", type=str2bool, default=True,
+                        help="Phải giống lúc train (load() báo lỗi nếu lệch)")
+    parser.add_argument("--test_include_classes", type=str, nargs='+', default=None,
+                        help="Chỉ đánh giá trên các lớp này (vd. chấm lại các lớp VisA giữ lại của một fold)")
+
+    add_fusion_arguments(parser, str2bool)
     add_anomaly_arguments(parser, str2bool)
     args = parser.parse_args()
+
+    import method.fushion as fushion
+    fushion.CLEAN_CLASS_NAMES = args.clean_class_names
 
     # if args.batch_size != 1:
     #     raise NotImplementedError(

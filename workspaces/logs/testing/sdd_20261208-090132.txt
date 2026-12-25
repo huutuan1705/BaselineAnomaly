@@ -1,0 +1,33 @@
+26-12-08 09:01:32.500 - INFO: batch_size = 1
+26-12-08 09:01:32.500 - INFO: centroid_loss_weight = 1.0
+26-12-08 09:01:32.500 - INFO: centroid_temperature = 0.07
+26-12-08 09:01:32.500 - INFO: ckt_path = workspaces/models/1s-pretrained-['visa']-ViT-L-14-336-prompted-True-using-prompted-image_best.pth
+26-12-08 09:01:32.501 - INFO: class_name = candle
+26-12-08 09:01:32.501 - INFO: detach_centroid = False
+26-12-08 09:01:32.501 - INFO: early_pool = True
+26-12-08 09:01:32.501 - INFO: image_path = asset/img.png
+26-12-08 09:01:32.501 - INFO: image_size = 518
+26-12-08 09:01:32.501 - INFO: k_clusters = 20
+26-12-08 09:01:32.501 - INFO: model = ViT-L-14-336
+26-12-08 09:01:32.501 - INFO: patch_abnormal_ratio = 0.25
+26-12-08 09:01:32.501 - INFO: patch_loss_weight = 1.0
+26-12-08 09:01:32.501 - INFO: patch_temperature = 0.07
+26-12-08 09:01:32.501 - INFO: prior_ckpt = workspaces/models/prior-visa-ViT-L-14-336.pth
+26-12-08 09:01:32.501 - INFO: prompt_temperature = 0.07
+26-12-08 09:01:32.501 - INFO: prompting_branch = VL
+26-12-08 09:01:32.501 - INFO: prompting_depth = 4
+26-12-08 09:01:32.501 - INFO: prompting_length = 2
+26-12-08 09:01:32.501 - INFO: prompting_type = SD
+26-12-08 09:01:32.501 - INFO: proto_map_weight = 0.5
+26-12-08 09:01:32.501 - INFO: save_fig = False
+26-12-08 09:01:32.501 - INFO: save_name = test.png
+26-12-08 09:01:32.501 - INFO: save_path = ./workspaces
+26-12-08 09:01:32.501 - INFO: seg_text_mode = prompted
+26-12-08 09:01:32.501 - INFO: selected_layers = None
+26-12-08 09:01:32.501 - INFO: state_prompt = True
+26-12-08 09:01:32.501 - INFO: state_prompt_scale = 1.0
+26-12-08 09:01:32.501 - INFO: testing_data = sdd
+26-12-08 09:01:32.501 - INFO: testing_model = dataset
+26-12-08 09:01:32.501 - INFO: use_hsf = True
+26-12-08 09:02:42.474 - INFO:             SDD 		I-Auroc:95.01 	I-F1:84.62 	I-AP:81.81 	P-Auroc:97.53 	P-F1:36.67 	P-AP:22.68 	P-AUPRO:82.16
+26-12-08 09:02:42.474 - INFO:         Average 		I-Auroc:95.01 	I-F1:84.62 	I-AP:81.81 	P-Auroc:97.53 	P-F1:36.67 	P-AP:22.68 	P-AUPRO:82.16

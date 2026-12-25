@@ -1,0 +1,112 @@
+26-12-19 15:32:28.697 - INFO: ============================= Stage 2 ====================================
+26-12-19 15:32:28.697 - INFO: Description: dynamic text prompt b_i(CLS) + distance centroid loss (margin 0.2)
+26-12-19 15:32:28.697 - INFO: aug_blur = 0.2
+26-12-19 15:32:28.698 - INFO: aug_gray = 0.1
+26-12-19 15:32:28.698 - INFO: aug_hflip = 0.5
+26-12-19 15:32:28.698 - INFO: aug_hue = 0.0
+26-12-19 15:32:28.698 - INFO: aug_image_losses = True
+26-12-19 15:32:28.698 - INFO: aug_jitter = 0.8
+26-12-19 15:32:28.698 - INFO: aug_p = 1.0
+26-12-19 15:32:28.698 - INFO: aug_rot90 = 0.5
+26-12-19 15:32:28.698 - INFO: aug_saturation = 0.0
+26-12-19 15:32:28.698 - INFO: aug_vflip = 0.5
+26-12-19 15:32:28.698 - INFO: batch_size = 1
+26-12-19 15:32:28.698 - INFO: centroid_loss_type = distance
+26-12-19 15:32:28.698 - INFO: centroid_loss_weight = 1.0
+26-12-19 15:32:28.698 - INFO: centroid_margin = 0.2
+26-12-19 15:32:28.698 - INFO: centroid_per_token = True
+26-12-19 15:32:28.698 - INFO: centroid_pull_weight = 0.0
+26-12-19 15:32:28.698 - INFO: centroid_temperature = 0.07
+26-12-19 15:32:28.698 - INFO: ckt_path = 
+26-12-19 15:32:28.698 - INFO: clean_class_names = True
+26-12-19 15:32:28.698 - INFO: description = dynamic text prompt b_i(CLS) + distance centroid loss (margin 0.2)
+26-12-19 15:32:28.698 - INFO: detach_centroid = False
+26-12-19 15:32:28.698 - INFO: dump_features = False
+26-12-19 15:32:28.698 - INFO: dump_path = 
+26-12-19 15:32:28.698 - INFO: dump_scores = False
+26-12-19 15:32:28.698 - INFO: early_pool = True
+26-12-19 15:32:28.698 - INFO: epoch = 10
+26-12-19 15:32:28.698 - INFO: eval_only = False
+26-12-19 15:32:28.699 - INFO: exclude_classes = None
+26-12-19 15:32:28.699 - INFO: exp_indx = 25
+26-12-19 15:32:28.699 - INFO: feat_batch_size = 16
+26-12-19 15:32:28.699 - INFO: focal_gamma = 2.0
+26-12-19 15:32:28.699 - INFO: fusion_alpha = 0.5
+26-12-19 15:32:28.699 - INFO: fusion_model = 
+26-12-19 15:32:28.699 - INFO: fusion_stat = topk
+26-12-19 15:32:28.699 - INFO: image_reg_weight = 0.0
+26-12-19 15:32:28.699 - INFO: image_size = 518
+26-12-19 15:32:28.699 - INFO: k_clusters = 20
+26-12-19 15:32:28.699 - INFO: learning_rate = 0.0001
+26-12-19 15:32:28.699 - INFO: log_path = ./workspaces/logs/20261219-153228.txt
+26-12-19 15:32:28.699 - INFO: map_sigma = 4.0
+26-12-19 15:32:28.699 - INFO: model = ViT-L-14-336
+26-12-19 15:32:28.699 - INFO: no_cache = False
+26-12-19 15:32:28.699 - INFO: num_workers = 4
+26-12-19 15:32:28.699 - INFO: patch_abnormal_ratio = 0.25
+26-12-19 15:32:28.699 - INFO: patch_batch_size = 1024
+26-12-19 15:32:28.699 - INFO: patch_epoch = 100
+26-12-19 15:32:28.699 - INFO: patch_fuse = True
+26-12-19 15:32:28.699 - INFO: patch_level = True
+26-12-19 15:32:28.699 - INFO: patch_loss_weight = 1.0
+26-12-19 15:32:28.699 - INFO: patch_temperature = 0.07
+26-12-19 15:32:28.699 - INFO: patches_per_image = 32
+26-12-19 15:32:28.699 - INFO: print_freq = 1
+26-12-19 15:32:28.699 - INFO: prior_batch_size = 256
+26-12-19 15:32:28.700 - INFO: prior_ckpt = workspaces/models/prior-visa-ViT-L-14-336.pth
+26-12-19 15:32:28.700 - INFO: prior_dropout = 0.1
+26-12-19 15:32:28.700 - INFO: prior_epoch = 50
+26-12-19 15:32:28.700 - INFO: prior_hidden_dim = 512
+26-12-19 15:32:28.700 - INFO: prior_learning_rate = 0.001
+26-12-19 15:32:28.700 - INFO: prior_print_freq = 5
+26-12-19 15:32:28.700 - INFO: prior_residual = True
+26-12-19 15:32:28.700 - INFO: prior_weight_decay = 0.01
+26-12-19 15:32:28.700 - INFO: prompt_temperature = 0.07
+26-12-19 15:32:28.700 - INFO: prompting_branch = VL
+26-12-19 15:32:28.700 - INFO: prompting_depth = 4
+26-12-19 15:32:28.700 - INFO: prompting_length = 2
+26-12-19 15:32:28.700 - INFO: prompting_type = SD
+26-12-19 15:32:28.700 - INFO: proto_map_weight = 0.5
+26-12-19 15:32:28.700 - INFO: rep_loss_weight = 0.43
+26-12-19 15:32:28.700 - INFO: save_fig = False
+26-12-19 15:32:28.700 - INFO: save_path = ./workspaces
+26-12-19 15:32:28.700 - INFO: score_fusion = mean
+26-12-19 15:32:28.700 - INFO: seg_text_mode = prompted
+26-12-19 15:32:28.700 - INFO: selected_layers = None
+26-12-19 15:32:28.700 - INFO: split_text_prompt = False
+26-12-19 15:32:28.700 - INFO: stage = 2
+26-12-19 15:32:28.700 - INFO: state_prompt = True
+26-12-19 15:32:28.700 - INFO: state_prompt_scale = 1.0
+26-12-19 15:32:28.700 - INFO: supcon_temperature = 0.1
+26-12-19 15:32:28.700 - INFO: supcon_weight = 1.0
+26-12-19 15:32:28.701 - INFO: test_batch_size = 1
+26-12-19 15:32:28.701 - INFO: test_include_classes = None
+26-12-19 15:32:28.701 - INFO: testing_data = mvtec
+26-12-19 15:32:28.701 - INFO: text_prompt_mode = dynamic
+26-12-19 15:32:28.701 - INFO: text_reg_weight = 1.0
+26-12-19 15:32:28.701 - INFO: topk_ratio = 0.02
+26-12-19 15:32:28.701 - INFO: train_aug = True
+26-12-19 15:32:28.701 - INFO: training_data = ['visa']
+26-12-19 15:32:28.701 - INFO: use_hsf = True
+26-12-19 15:32:28.701 - INFO: valid_freq = 1
+26-12-19 15:32:28.701 - INFO: Model name: 25s-pretrained-['visa']-ViT-L-14-336-prompted-True-using-prompted-image
+26-12-19 15:32:33.353 - INFO: Train augmentation: PairAugment(p=1.0, hflip=0.5, vflip=0.5, rot90=0.5, jitter=0.8, saturation=0.0, hue=0.0, gray=0.1, blur=0.2)
+26-12-19 15:32:33.361 - INFO: Data Root: training, /home/tuannh/Documents/datasets/anomaly_datasets/VisA; testing, /home/tuannh/Documents/datasets/anomaly_datasets/MVTec
+26-12-19 15:41:12.742 - INFO: epoch [1/10], loss:3.0993, cls_loss:0.2264, seg_loss:2.4556, centroid_gap:0.4771, centroid_loss:0.1662, centroid_acc:0.6096, patch_loss:0.1800, patch_acc:0.9295, text_reg:0.0022, rep_loss:0.1604, rep_acc:0.6471
+26-12-19 15:41:12.743 - INFO: =============================Testing ====================================
+26-12-19 15:46:15.599 - INFO:          bottle 		I-Auroc:96.43 	I-F1:94.12 	I-AP:98.95 	P-Auroc:91.23 	P-F1:57.89 	P-AP:59.46 	P-AUPRO:84.44
+26-12-19 15:46:15.599 - INFO:           cable 		I-Auroc:83.00 	I-F1:81.28 	I-AP:90.17 	P-Auroc:76.61 	P-F1:27.03 	P-AP:17.83 	P-AUPRO:68.55
+26-12-19 15:46:15.599 - INFO:         capsule 		I-Auroc:89.55 	I-F1:92.98 	I-AP:97.72 	P-Auroc:96.26 	P-F1:39.76 	P-AP:34.67 	P-AUPRO:94.03
+26-12-19 15:46:15.600 - INFO:          carpet 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.54 	P-F1:71.51 	P-AP:75.47 	P-AUPRO:97.98
+26-12-19 15:46:15.600 - INFO:            grid 		I-Auroc:99.92 	I-F1:99.13 	I-AP:99.97 	P-Auroc:98.51 	P-F1:42.75 	P-AP:40.96 	P-AUPRO:88.10
+26-12-19 15:46:15.600 - INFO:        hazelnut 		I-Auroc:98.75 	I-F1:97.84 	I-AP:99.45 	P-Auroc:97.33 	P-F1:54.93 	P-AP:56.31 	P-AUPRO:93.01
+26-12-19 15:46:15.600 - INFO:         leather 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.48 	P-F1:52.73 	P-AP:55.14 	P-AUPRO:98.57
+26-12-19 15:46:15.600 - INFO:       metal_nut 		I-Auroc:76.59 	I-F1:89.86 	I-AP:94.80 	P-Auroc:71.69 	P-F1:31.96 	P-AP:26.31 	P-AUPRO:79.50
+26-12-19 15:46:15.601 - INFO:            pill 		I-Auroc:91.52 	I-F1:94.24 	I-AP:98.32 	P-Auroc:86.90 	P-F1:36.10 	P-AP:31.85 	P-AUPRO:96.18
+26-12-19 15:46:15.601 - INFO:           screw 		I-Auroc:88.01 	I-F1:91.13 	I-AP:95.34 	P-Auroc:99.17 	P-F1:45.99 	P-AP:44.95 	P-AUPRO:95.24
+26-12-19 15:46:15.601 - INFO:            tile 		I-Auroc:99.53 	I-F1:98.81 	I-AP:99.82 	P-Auroc:95.35 	P-F1:67.12 	P-AP:70.03 	P-AUPRO:89.01
+26-12-19 15:46:15.601 - INFO:      toothbrush 		I-Auroc:92.78 	I-F1:90.00 	I-AP:97.39 	P-Auroc:96.73 	P-F1:42.17 	P-AP:38.02 	P-AUPRO:93.37
+26-12-19 15:46:15.601 - INFO:      transistor 		I-Auroc:83.58 	I-F1:78.95 	I-AP:81.84 	P-Auroc:69.98 	P-F1:17.07 	P-AP:11.31 	P-AUPRO:55.47
+26-12-19 15:46:15.601 - INFO:            wood 		I-Auroc:98.95 	I-F1:96.77 	I-AP:99.68 	P-Auroc:97.15 	P-F1:61.97 	P-AP:65.03 	P-AUPRO:95.86
+26-12-19 15:46:15.602 - INFO:          zipper 		I-Auroc:99.71 	I-F1:98.74 	I-AP:99.92 	P-Auroc:97.84 	P-F1:65.70 	P-AP:65.44 	P-AUPRO:88.78
+26-12-19 15:46:15.602 - INFO:         Average 		I-Auroc:93.22 	I-F1:93.59 	I-AP:96.89 	P-Auroc:91.58 	P-F1:47.65 	P-AP:46.19 	P-AUPRO:87.87

@@ -1,0 +1,34 @@
+26-12-10 01:44:07.557 - INFO: batch_size = 1
+26-12-10 01:44:07.557 - INFO: centroid_loss_weight = 1.0
+26-12-10 01:44:07.557 - INFO: centroid_temperature = 0.07
+26-12-10 01:44:07.557 - INFO: ckt_path = workspaces/models/10s-pretrained-['visa']-ViT-L-14-336-prompted-True-using-prompted-image_best.pth
+26-12-10 01:44:07.557 - INFO: class_name = candle
+26-12-10 01:44:07.557 - INFO: description = A0
+26-12-10 01:44:07.557 - INFO: detach_centroid = False
+26-12-10 01:44:07.557 - INFO: early_pool = True
+26-12-10 01:44:07.557 - INFO: image_path = asset/img.png
+26-12-10 01:44:07.557 - INFO: image_size = 518
+26-12-10 01:44:07.557 - INFO: k_clusters = 20
+26-12-10 01:44:07.557 - INFO: model = ViT-L-14-336
+26-12-10 01:44:07.557 - INFO: patch_abnormal_ratio = 0.25
+26-12-10 01:44:07.557 - INFO: patch_loss_weight = 1.0
+26-12-10 01:44:07.557 - INFO: patch_temperature = 0.07
+26-12-10 01:44:07.557 - INFO: prior_ckpt = workspaces/models/prior-visa-ViT-L-14-336.pth
+26-12-10 01:44:07.557 - INFO: prompt_temperature = 0.07
+26-12-10 01:44:07.557 - INFO: prompting_branch = VL
+26-12-10 01:44:07.557 - INFO: prompting_depth = 4
+26-12-10 01:44:07.557 - INFO: prompting_length = 2
+26-12-10 01:44:07.557 - INFO: prompting_type = SD
+26-12-10 01:44:07.557 - INFO: proto_map_weight = 0.5
+26-12-10 01:44:07.557 - INFO: save_fig = False
+26-12-10 01:44:07.557 - INFO: save_name = test.png
+26-12-10 01:44:07.557 - INFO: save_path = ./workspaces
+26-12-10 01:44:07.557 - INFO: seg_text_mode = prompted
+26-12-10 01:44:07.557 - INFO: selected_layers = None
+26-12-10 01:44:07.557 - INFO: state_prompt = False
+26-12-10 01:44:07.557 - INFO: state_prompt_scale = 1.0
+26-12-10 01:44:07.557 - INFO: testing_data = rsdd2
+26-12-10 01:44:07.557 - INFO: testing_model = dataset
+26-12-10 01:44:07.558 - INFO: use_hsf = True
+26-12-10 01:46:32.152 - INFO:         Metal15 		I-Auroc:92.77 	I-F1:87.44 	I-AP:90.42 	P-Auroc:99.72 	P-F1:43.56 	P-AP:39.15 	P-AUPRO:98.51
+26-12-10 01:46:32.152 - INFO:         Average 		I-Auroc:92.77 	I-F1:87.44 	I-AP:90.42 	P-Auroc:99.72 	P-F1:43.56 	P-AP:39.15 	P-AUPRO:98.51

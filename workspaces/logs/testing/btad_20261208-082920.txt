@@ -1,0 +1,35 @@
+26-12-08 08:29:20.004 - INFO: batch_size = 1
+26-12-08 08:29:20.004 - INFO: centroid_loss_weight = 1.0
+26-12-08 08:29:20.004 - INFO: centroid_temperature = 0.07
+26-12-08 08:29:20.004 - INFO: ckt_path = workspaces/models/1s-pretrained-['visa']-ViT-L-14-336-prompted-True-using-prompted-image_best.pth
+26-12-08 08:29:20.004 - INFO: class_name = candle
+26-12-08 08:29:20.004 - INFO: detach_centroid = False
+26-12-08 08:29:20.004 - INFO: early_pool = True
+26-12-08 08:29:20.004 - INFO: image_path = asset/img.png
+26-12-08 08:29:20.004 - INFO: image_size = 518
+26-12-08 08:29:20.004 - INFO: k_clusters = 20
+26-12-08 08:29:20.004 - INFO: model = ViT-L-14-336
+26-12-08 08:29:20.004 - INFO: patch_abnormal_ratio = 0.25
+26-12-08 08:29:20.004 - INFO: patch_loss_weight = 1.0
+26-12-08 08:29:20.004 - INFO: patch_temperature = 0.07
+26-12-08 08:29:20.004 - INFO: prior_ckpt = workspaces/models/prior-visa-ViT-L-14-336.pth
+26-12-08 08:29:20.004 - INFO: prompt_temperature = 0.07
+26-12-08 08:29:20.004 - INFO: prompting_branch = VL
+26-12-08 08:29:20.004 - INFO: prompting_depth = 4
+26-12-08 08:29:20.004 - INFO: prompting_length = 2
+26-12-08 08:29:20.004 - INFO: prompting_type = SD
+26-12-08 08:29:20.004 - INFO: proto_map_weight = 0.5
+26-12-08 08:29:20.004 - INFO: save_fig = False
+26-12-08 08:29:20.004 - INFO: save_name = test.png
+26-12-08 08:29:20.004 - INFO: save_path = ./workspaces
+26-12-08 08:29:20.004 - INFO: seg_text_mode = prompted
+26-12-08 08:29:20.005 - INFO: selected_layers = None
+26-12-08 08:29:20.005 - INFO: state_prompt = True
+26-12-08 08:29:20.005 - INFO: state_prompt_scale = 1.0
+26-12-08 08:29:20.005 - INFO: testing_data = btad
+26-12-08 08:29:20.005 - INFO: testing_model = dataset
+26-12-08 08:29:20.005 - INFO: use_hsf = True
+26-12-08 08:31:43.151 - INFO:              01 		I-Auroc:90.28 	I-F1:90.72 	I-AP:95.99 	P-Auroc:97.00 	P-F1:60.45 	P-AP:62.26 	P-AUPRO:77.56
+26-12-08 08:31:43.151 - INFO:              02 		I-Auroc:87.20 	I-F1:93.81 	I-AP:97.94 	P-Auroc:95.89 	P-F1:62.81 	P-AP:63.28 	P-AUPRO:56.45
+26-12-08 08:31:43.151 - INFO:              03 		I-Auroc:89.77 	I-F1:67.44 	I-AP:69.84 	P-Auroc:98.62 	P-F1:39.57 	P-AP:32.45 	P-AUPRO:95.60
+26-12-08 08:31:43.151 - INFO:         Average 		I-Auroc:89.08 	I-F1:83.99 	I-AP:87.92 	P-Auroc:97.17 	P-F1:54.28 	P-AP:52.66 	P-AUPRO:76.54

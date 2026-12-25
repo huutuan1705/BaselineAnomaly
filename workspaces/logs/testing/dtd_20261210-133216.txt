@@ -1,0 +1,45 @@
+26-12-10 13:32:16.649 - INFO: batch_size = 1
+26-12-10 13:32:16.649 - INFO: centroid_loss_weight = 1.0
+26-12-10 13:32:16.649 - INFO: centroid_temperature = 0.07
+26-12-10 13:32:16.649 - INFO: ckt_path = workspaces/models/15s-pretrained-['visa']-ViT-L-14-336-prompted-True-using-prompted-image_best.pth
+26-12-10 13:32:16.649 - INFO: class_name = candle
+26-12-10 13:32:16.650 - INFO: description = B1
+26-12-10 13:32:16.650 - INFO: detach_centroid = False
+26-12-10 13:32:16.650 - INFO: early_pool = True
+26-12-10 13:32:16.650 - INFO: image_path = asset/img.png
+26-12-10 13:32:16.650 - INFO: image_size = 518
+26-12-10 13:32:16.650 - INFO: k_clusters = 20
+26-12-10 13:32:16.650 - INFO: model = ViT-L-14-336
+26-12-10 13:32:16.650 - INFO: patch_abnormal_ratio = 0.25
+26-12-10 13:32:16.650 - INFO: patch_loss_weight = 1.0
+26-12-10 13:32:16.650 - INFO: patch_temperature = 0.07
+26-12-10 13:32:16.650 - INFO: prior_ckpt = workspaces/models/prior-visa-ViT-L-14-336.pth
+26-12-10 13:32:16.650 - INFO: prompt_temperature = 0.07
+26-12-10 13:32:16.650 - INFO: prompting_branch = VL
+26-12-10 13:32:16.650 - INFO: prompting_depth = 4
+26-12-10 13:32:16.650 - INFO: prompting_length = 2
+26-12-10 13:32:16.650 - INFO: prompting_type = SD
+26-12-10 13:32:16.650 - INFO: proto_map_weight = 0.0
+26-12-10 13:32:16.650 - INFO: save_fig = False
+26-12-10 13:32:16.650 - INFO: save_name = test.png
+26-12-10 13:32:16.650 - INFO: save_path = ./workspaces
+26-12-10 13:32:16.650 - INFO: seg_text_mode = prompted
+26-12-10 13:32:16.650 - INFO: selected_layers = None
+26-12-10 13:32:16.650 - INFO: state_prompt = True
+26-12-10 13:32:16.650 - INFO: state_prompt_scale = 1.0
+26-12-10 13:32:16.650 - INFO: testing_data = dtd
+26-12-10 13:32:16.650 - INFO: testing_model = dataset
+26-12-10 13:32:16.650 - INFO: use_hsf = True
+26-12-10 13:36:00.550 - INFO:     Blotchy_099 		I-Auroc:94.75 	I-F1:93.59 	I-AP:98.72 	P-Auroc:99.26 	P-F1:66.51 	P-AP:72.89 	P-AUPRO:35.84
+26-12-10 13:36:00.550 - INFO:     Fibrous_183 		I-Auroc:98.25 	I-F1:98.11 	I-AP:99.63 	P-Auroc:97.05 	P-F1:54.06 	P-AP:55.13 	P-AUPRO:25.34
+26-12-10 13:36:00.550 - INFO:     Marbled_078 		I-Auroc:94.13 	I-F1:93.17 	I-AP:98.64 	P-Auroc:99.59 	P-F1:71.49 	P-AP:78.43 	P-AUPRO:45.30
+26-12-10 13:36:00.550 - INFO:      Matted_069 		I-Auroc:77.72 	I-F1:91.33 	I-AP:93.24 	P-Auroc:97.40 	P-F1:63.25 	P-AP:64.70 	P-AUPRO:33.75
+26-12-10 13:36:00.550 - INFO:        Mesh_114 		I-Auroc:81.22 	I-F1:82.05 	I-AP:92.72 	P-Auroc:95.20 	P-F1:60.83 	P-AP:60.14 	P-AUPRO:59.91
+26-12-10 13:36:00.550 - INFO:  Perforated_037 		I-Auroc:93.78 	I-F1:93.42 	I-AP:98.61 	P-Auroc:96.53 	P-F1:65.05 	P-AP:68.18 	P-AUPRO:57.29
+26-12-10 13:36:00.550 - INFO:  Stratified_154 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:95.26 	P-F1:62.25 	P-AP:64.33 	P-AUPRO:19.38
+26-12-10 13:36:00.550 - INFO:       Woven_001 		I-Auroc:100.00 	I-F1:100.00 	I-AP:100.00 	P-Auroc:99.82 	P-F1:70.96 	P-AP:79.32 	P-AUPRO:59.24
+26-12-10 13:36:00.550 - INFO:       Woven_068 		I-Auroc:96.97 	I-F1:93.59 	I-AP:98.32 	P-Auroc:98.47 	P-F1:67.42 	P-AP:68.90 	P-AUPRO:25.03
+26-12-10 13:36:00.550 - INFO:       Woven_104 		I-Auroc:94.94 	I-F1:93.49 	I-AP:98.84 	P-Auroc:94.75 	P-F1:57.30 	P-AP:54.76 	P-AUPRO:14.99
+26-12-10 13:36:00.550 - INFO:       Woven_125 		I-Auroc:96.58 	I-F1:95.48 	I-AP:99.21 	P-Auroc:99.61 	P-F1:70.65 	P-AP:77.55 	P-AUPRO:68.88
+26-12-10 13:36:00.550 - INFO:       Woven_127 		I-Auroc:92.34 	I-F1:84.81 	I-AP:94.02 	P-Auroc:95.93 	P-F1:62.57 	P-AP:60.39 	P-AUPRO:62.53
+26-12-10 13:36:00.550 - INFO:         Average 		I-Auroc:93.39 	I-F1:93.25 	I-AP:97.66 	P-Auroc:97.41 	P-F1:64.36 	P-AP:67.06 	P-AUPRO:42.29

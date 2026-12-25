@@ -11,6 +11,8 @@ import torch
 from torch import nn
 from torch.nn import functional as F
 
+from .fushion import prompt_class_name
+
 
 class PriorMLP(nn.Module):
     """MLP a: ánh xạ feature ảnh (frozen CLIP) sang không gian normal / abnormal.
@@ -108,7 +110,7 @@ def make_state_text_encoder(text_encoder, prompt_generator):
             # Giống TextEncoder.encode_text, chỉ thêm dòng đặt prompt_generator.state.
             text_features = []
             for i in range(len(self.prompt_state)):
-                text = text.replace('-', ' ')
+                text = prompt_class_name(text)
                 prompted_state = [state.format(text) for state in self.prompt_state[i]]
                 prompted_sentence = []
                 for s in prompted_state:

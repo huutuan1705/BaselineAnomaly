@@ -79,6 +79,8 @@ class Baseline(nn.Module):
             dim_out=text_channel,
             k=len(output_layers),
         )
+        # False: điểm ảnh chỉ dùng CLS, bỏ patch_token_layer + fuse (TwoStageTrainer gỡ hai module này)
+        self.patch_fuse = True
         self.image_size = image_size
         self.device = device
 
@@ -153,13 +155,21 @@ class Baseline(nn.Module):
         if self.visual.proj is not None:
             pooled = pooled @ self.visual.proj
 
+        # L_ce^r (MMRL): f_r = proj(Mean(ln_post(R^v_L))), dùng lại ln_post + proj frozen của CLIP (0 tham số).
+        # Chỉ tính khi train; lúc test f_r không được dùng (ZSAD = dataset mới, MMRL chỉ dùng f_c).
+        rep = self.visual_prompter.__dict__.pop('rep_out', None)
+        self.rep_feat = None
+        if self.training and rep is not None:
+            rep = self.visual.ln_post(rep.permute(1, 0, 2)).mean(dim=1)  # (B, width)
+            self.rep_feat = rep @ self.visual.proj if self.visual.proj is not None else rep
+
         return pooled, patch_tokens, seg_tokens, patch_embedding
 
     def proj_visual_tokens(self, image_features, patch_tokens):
 
         # for patch tokens
-        proj_patch_tokens = self.patch_token_layer(patch_tokens)
-        
+        proj_patch_tokens = self.patch_token_layer(patch_tokens) if self.patch_fuse else []
+
         for layer in range(len(proj_patch_tokens)):
             #proj_patch_tokens[layer] /= proj_patch_tokens[layer].norm(dim=-1, keepdim=True)
             proj_patch_tokens[layer] = proj_patch_tokens[layer] / proj_patch_tokens[layer].norm(dim=-1, keepdim=True)
@@ -214,6 +224,13 @@ class Baseline(nn.Module):
             return [torch.softmax(m, dim=1) for m in maps]
     
     def visual_text_similarity(self, image_feature, patch_token, text_feature, aggregation):
+        if not self.patch_fuse:
+            # Điểm ảnh chỉ từ CLS; aux map (không dùng trong loss lẫn lúc test) cũng bỏ
+            cur_image_feature = self.image_mapping(image_feature)
+            cur_image_feature = cur_image_feature / cur_image_feature.norm(dim=-1, keepdim=True)
+            anomaly_score = torch.softmax((100.0 * cur_image_feature.unsqueeze(1) @ text_feature).squeeze(1), dim=1)
+            return None, (anomaly_score[:, 1] if aggregation else anomaly_score)
+
         anomaly_maps = []
 
         for layer in range(len(patch_token)):
@@ -256,6 +273,13 @@ class Baseline(nn.Module):
             image_features=frozen_cls if self.enable_text_prompt else None)
 
         proj_cls, proj_patch = self.proj_visual_tokens(image_features, patch_tokens)
+
+        # B1: giữ lại đặc trưng có prompt và đặc trưng CLIP gốc tương ứng để trainer tính loss nhất quán
+        # (không tốn thêm forward: seg_text và frozen_cls vốn đã được tính ở trên).
+        if self.training:
+            self.reg_cache = dict(text=text_features, frozen_text=seg_text,
+                                  image=image_features, frozen_image=frozen_cls,
+                                  rep=self.rep_feat)
 
         # Chặn gradient seg đi ngược vào visual_prompter (qua token layer 24)
         with torch.amp.autocast("cuda", enabled=False):

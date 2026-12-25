@@ -36,6 +36,7 @@ class BaseDataset(data.Dataset):
         self.target_transform = target_transform
         self.aug_rate = aug_rate
         self.training = training
+        self.augment = None  # PairAugment (B2), gán qua get_data(..., augment=...); chỉ dùng khi training
         self.data_all = []
         self.cls_names = clsnames
 
@@ -121,6 +122,11 @@ class BaseDataset(data.Dataset):
                     img_mask = Image.fromarray(img_mask.astype(np.uint8) * 255, mode='L')
                 else:
                     img_mask = Image.fromarray(np.zeros((img.size[0], img.size[1])), mode='L')
+        # Augmentation (chỉ lúc train): hình học trên cả ảnh và mask, quang học chỉ trên ảnh
+        augmented = False
+        if self.training and self.augment is not None and random.random() < getattr(self.augment, 'p', 1.0):
+            img, img_mask = self.augment(img, img_mask)
+            augmented = True
         # Transforms
         if self.transform is not None:
             img = self.transform(img)
@@ -134,5 +140,6 @@ class BaseDataset(data.Dataset):
             'img_mask': img_mask,
             'cls_name': cls_name,
             'anomaly': anomaly,
-            'img_path': img_path
+            'img_path': img_path,
+            'augmented': augmented,
         }

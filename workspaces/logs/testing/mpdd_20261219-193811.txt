@@ -1,0 +1,51 @@
+26-12-19 19:38:11.960 - INFO: batch_size = 1
+26-12-19 19:38:11.960 - INFO: centroid_loss_weight = 1.0
+26-12-19 19:38:11.960 - INFO: centroid_temperature = 0.07
+26-12-19 19:38:11.960 - INFO: ckt_path = workspaces/models/26s-pretrained-['visa']-ViT-L-14-336-prompted-True-using-prompted-image_best.pth
+26-12-19 19:38:11.961 - INFO: class_name = candle
+26-12-19 19:38:11.961 - INFO: clean_class_names = True
+26-12-19 19:38:11.961 - INFO: description = Exp 26 dynamic prompt + ce loss
+26-12-19 19:38:11.961 - INFO: detach_centroid = False
+26-12-19 19:38:11.961 - INFO: dump_features = False
+26-12-19 19:38:11.961 - INFO: dump_path = 
+26-12-19 19:38:11.961 - INFO: dump_scores = False
+26-12-19 19:38:11.961 - INFO: early_pool = True
+26-12-19 19:38:11.961 - INFO: fusion_alpha = 0.5
+26-12-19 19:38:11.961 - INFO: fusion_model = 
+26-12-19 19:38:11.961 - INFO: fusion_stat = topk
+26-12-19 19:38:11.961 - INFO: image_path = asset/img.png
+26-12-19 19:38:11.961 - INFO: image_size = 518
+26-12-19 19:38:11.961 - INFO: k_clusters = 20
+26-12-19 19:38:11.961 - INFO: map_sigma = 4.0
+26-12-19 19:38:11.961 - INFO: model = ViT-L-14-336
+26-12-19 19:38:11.961 - INFO: patch_abnormal_ratio = 0.25
+26-12-19 19:38:11.961 - INFO: patch_fuse = False
+26-12-19 19:38:11.961 - INFO: patch_loss_weight = 1.0
+26-12-19 19:38:11.961 - INFO: patch_temperature = 0.07
+26-12-19 19:38:11.961 - INFO: prior_ckpt = workspaces/models/prior-visa-ViT-L-14-336.pth
+26-12-19 19:38:11.961 - INFO: prompt_temperature = 0.07
+26-12-19 19:38:11.961 - INFO: prompting_branch = VL
+26-12-19 19:38:11.961 - INFO: prompting_depth = 4
+26-12-19 19:38:11.961 - INFO: prompting_length = 2
+26-12-19 19:38:11.961 - INFO: prompting_type = SD
+26-12-19 19:38:11.961 - INFO: proto_map_weight = 0.5
+26-12-19 19:38:11.961 - INFO: save_fig = False
+26-12-19 19:38:11.961 - INFO: save_name = test.png
+26-12-19 19:38:11.961 - INFO: save_path = ./workspaces
+26-12-19 19:38:11.961 - INFO: score_fusion = mean
+26-12-19 19:38:11.961 - INFO: seg_text_mode = prompted
+26-12-19 19:38:11.962 - INFO: selected_layers = None
+26-12-19 19:38:11.962 - INFO: state_prompt = True
+26-12-19 19:38:11.962 - INFO: state_prompt_scale = 1.0
+26-12-19 19:38:11.962 - INFO: test_include_classes = None
+26-12-19 19:38:11.962 - INFO: testing_data = mpdd
+26-12-19 19:38:11.962 - INFO: testing_model = dataset
+26-12-19 19:38:11.962 - INFO: topk_ratio = 0.02
+26-12-19 19:38:11.962 - INFO: use_hsf = True
+26-12-19 19:39:49.228 - INFO:   bracket_black 		I-Auroc:77.19 	I-F1:80.41 	I-AP:81.22 	P-Auroc:97.88 	P-F1:13.77 	P-AP:5.45 	P-AUPRO:92.54
+26-12-19 19:39:49.228 - INFO:   bracket_brown 		I-Auroc:43.44 	I-F1:80.95 	I-AP:61.87 	P-Auroc:96.42 	P-F1:13.54 	P-AP:7.26 	P-AUPRO:86.74
+26-12-19 19:39:49.228 - INFO:   bracket_white 		I-Auroc:71.78 	I-F1:79.45 	I-AP:60.48 	P-Auroc:98.67 	P-F1:4.42 	P-AP:1.51 	P-AUPRO:90.26
+26-12-19 19:39:49.228 - INFO:       connector 		I-Auroc:70.24 	I-F1:59.26 	I-AP:66.37 	P-Auroc:97.93 	P-F1:33.87 	P-AP:31.63 	P-AUPRO:92.62
+26-12-19 19:39:49.228 - INFO:     metal_plate 		I-Auroc:85.10 	I-F1:87.12 	I-AP:94.59 	P-Auroc:91.83 	P-F1:57.15 	P-AP:53.45 	P-AUPRO:77.76
+26-12-19 19:39:49.228 - INFO:           tubes 		I-Auroc:98.73 	I-F1:95.83 	I-AP:99.43 	P-Auroc:99.42 	P-F1:70.59 	P-AP:75.08 	P-AUPRO:97.82
+26-12-19 19:39:49.228 - INFO:         Average 		I-Auroc:74.41 	I-F1:80.50 	I-AP:77.33 	P-Auroc:97.03 	P-F1:32.22 	P-AP:29.06 	P-AUPRO:89.62

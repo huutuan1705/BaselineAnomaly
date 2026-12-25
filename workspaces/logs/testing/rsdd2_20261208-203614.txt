@@ -1,0 +1,33 @@
+26-12-08 20:36:14.822 - INFO: batch_size = 1
+26-12-08 20:36:14.822 - INFO: centroid_loss_weight = 1.0
+26-12-08 20:36:14.822 - INFO: centroid_temperature = 0.07
+26-12-08 20:36:14.823 - INFO: ckt_path = workspaces/models/1s-pretrained-['visa']-ViT-L-14-336-prompted_best.pth
+26-12-08 20:36:14.823 - INFO: class_name = candle
+26-12-08 20:36:14.823 - INFO: detach_centroid = False
+26-12-08 20:36:14.823 - INFO: early_pool = True
+26-12-08 20:36:14.823 - INFO: image_path = asset/img.png
+26-12-08 20:36:14.823 - INFO: image_size = 518
+26-12-08 20:36:14.823 - INFO: k_clusters = 20
+26-12-08 20:36:14.823 - INFO: model = ViT-L-14-336
+26-12-08 20:36:14.823 - INFO: patch_abnormal_ratio = 0.25
+26-12-08 20:36:14.823 - INFO: patch_loss_weight = 1.0
+26-12-08 20:36:14.823 - INFO: patch_temperature = 0.07
+26-12-08 20:36:14.823 - INFO: prior_ckpt = workspaces/models/prior-visa-ViT-L-14-336-best.pth
+26-12-08 20:36:14.823 - INFO: prompt_temperature = 0.07
+26-12-08 20:36:14.823 - INFO: prompting_branch = VL
+26-12-08 20:36:14.823 - INFO: prompting_depth = 4
+26-12-08 20:36:14.823 - INFO: prompting_length = 2
+26-12-08 20:36:14.823 - INFO: prompting_type = SD
+26-12-08 20:36:14.823 - INFO: proto_map_weight = 0.5
+26-12-08 20:36:14.823 - INFO: save_fig = False
+26-12-08 20:36:14.823 - INFO: save_name = test.png
+26-12-08 20:36:14.823 - INFO: save_path = ./workspaces
+26-12-08 20:36:14.823 - INFO: seg_text_mode = prompted
+26-12-08 20:36:14.823 - INFO: selected_layers = None
+26-12-08 20:36:14.823 - INFO: state_prompt = True
+26-12-08 20:36:14.823 - INFO: state_prompt_scale = 1.0
+26-12-08 20:36:14.823 - INFO: testing_data = rsdd2
+26-12-08 20:36:14.823 - INFO: testing_model = dataset
+26-12-08 20:36:14.823 - INFO: use_hsf = True
+26-12-08 20:38:17.608 - INFO:         Metal15 		I-Auroc:87.69 	I-F1:83.22 	I-AP:85.15 	P-Auroc:99.76 	P-F1:47.56 	P-AP:41.90 	P-AUPRO:96.28
+26-12-08 20:38:17.609 - INFO:         Average 		I-Auroc:87.69 	I-F1:83.22 	I-AP:85.15 	P-Auroc:99.76 	P-F1:47.56 	P-AP:41.90 	P-AUPRO:96.28

@@ -94,7 +94,7 @@ class AdaCLIP_Trainer(nn.Module):
         self.optimizer = torch.optim.AdamW(
             self.params_to_update,
             lr=learning_rate,
-            betas=(0.5, 0.999),
+            betas=(0.9, 0.999),
             weight_decay=0.01,
         )
 
@@ -159,8 +159,44 @@ class AdaCLIP_Trainer(nn.Module):
 
         return np.mean(loss_list)
 
+    # Trộn điểm mức ảnh với thống kê của anomaly map (chỉ đổi điểm ảnh, map giữ nguyên).
+    #   score_fusion = 'none': điểm ảnh = điểm CLS (hành vi cũ)
+    #   score_fusion = 'mean': điểm ảnh = alpha * CLS + (1 - alpha) * stat(map)
+    #   fusion_stat  = 'max' hoặc 'topk' (trung bình topk_ratio pixel cao nhất của map đã làm mượt)
+    score_fusion = 'none'
+    fusion_alpha = 0.5
+    fusion_stat = 'topk'
+    topk_ratio = 0.01
+    dump_scores = ''  # đường dẫn .npz để lưu điểm CLS + thống kê map, dùng cho tools/score_fusion_sweep.py
+    SWEEP_TOPK = (0.0005, 0.001, 0.005, 0.01, 0.02, 0.05)  # các topk_ratio lưu vào .npz để quét
+
+    # A1 (method/image_scoring.py). Mặc định tắt -> evaluation() đi đường cũ.
+    fusion_model = None      # LearnedFusion (score_fusion = 'learned')
+    dump_features = ''       # đường dẫn .npz lưu đặc trưng mức ảnh
+    map_sigma = 4.0
+
+    def uses_image_evidence(self):
+        return self.score_fusion == 'learned' or bool(self.dump_features)
+
+    @staticmethod
+    def map_stats(anomaly_map, topk_ratio):
+        flat = anomaly_map.ravel()
+        k = max(1, int(round(flat.size * topk_ratio)))
+        return float(flat.max()), float(np.partition(flat, -k)[-k:].mean())
+
+    def fuse_score(self, cls_score, map_max, map_topk):
+        if self.score_fusion == 'none':
+            return cls_score
+        stat = map_max if self.fusion_stat == 'max' else map_topk
+        a = self.fusion_alpha
+        return a * cls_score + (1 - a) * stat
+
     @torch.no_grad()
     def evaluation(self, dataloader, obj_list, save_fig, save_fig_dir=None):
+        if self.uses_image_evidence():
+            from .image_scoring import evaluate_with_evidence
+            return evaluate_with_evidence(self, dataloader, obj_list, save_fig, save_fig_dir)
+
         self.clip_model.eval()
         # self.clip_model.dropout.train()  # enable dropout for evaluation
 
@@ -172,6 +208,10 @@ class AdaCLIP_Trainer(nn.Module):
         results['anomaly_maps'] = []
         results['imgs'] = []
         results['names'] = []
+        results['cls_scores'] = []
+        results['map_max'] = []
+        results['map_topk'] = []
+        results['map_topk_multi'] = []
         score_rows = []
         run_id = datetime.now().strftime('%Y%m%d_%H%M%S_%f')
 
@@ -206,11 +246,29 @@ class AdaCLIP_Trainer(nn.Module):
                 for _anomaly_map, _anomaly_score in zip(anomaly_map, anomaly_score):
                     _anomaly_map = gaussian_filter(_anomaly_map, sigma=4)
                     results['anomaly_maps'].append(_anomaly_map)
-                    results['anomaly_scores'].append(_anomaly_score)
+                    _max, _topk = self.map_stats(_anomaly_map, self.topk_ratio)
+                    results['cls_scores'].append(float(_anomaly_score))
+                    results['map_max'].append(_max)
+                    results['map_topk'].append(_topk)
+                    results['anomaly_scores'].append(self.fuse_score(float(_anomaly_score), _max, _topk))
+                    if self.dump_scores:
+                        desc = np.sort(_anomaly_map.ravel())[::-1]
+                        results['map_topk_multi'].append(
+                            [desc[:max(1, int(round(desc.size * r)))].mean() for r in self.SWEEP_TOPK])
 
                 is_anomaly = np.array(items['anomaly'])
                 for _is_anomaly in is_anomaly:
                     results['imgs_gts'].append(_is_anomaly)
+
+        if self.dump_scores:
+            Path(self.dump_scores).parent.mkdir(parents=True, exist_ok=True)
+            np.savez(self.dump_scores,
+                     cls_names=np.array(results['cls_names']),
+                     gts=np.array(results['imgs_gts'], dtype=np.int64),
+                     cls_scores=np.array(results['cls_scores']),
+                     map_max=np.array(results['map_max']),
+                     map_topk_multi=np.array(results['map_topk_multi']),
+                     sweep_topk=np.array(self.SWEEP_TOPK))
 
         # visualization
         if save_fig:

@@ -8,6 +8,16 @@ from torch.nn import functional as F
 from .clip_model import CLIP
 from .simple_tokenizer import SimpleTokenizer as _Tokenizer
 
+CLEAN_CLASS_NAMES = False  # train.py / test.py gán theo cờ --clean_class_names
+
+
+def prompt_class_name(name):
+    """Tên class đưa vào câu prompt. Mặc định giữ hành vi cũ (chỉ thay '-')."""
+    name = name.replace('-', ' ')
+    if CLEAN_CLASS_NAMES:
+        name = name.replace('_', ' ')
+    return name
+
 
 class Global_Feature(nn.Module):
     def __init__(self, dim_i=1024, dim_hid=512, dim_out=768, k=4):
@@ -119,7 +129,7 @@ class TextEncoder(nn.Module):
     def encode_text(self, model, text, device, image_features=None):
         text_features = []
         for i in range(len(self.prompt_state)):
-            text = text.replace('-', ' ')
+            text = prompt_class_name(text)
             prompted_state = [state.format(text) for state in self.prompt_state[i]]
             prompted_sentence = []
             for s in prompted_state:
@@ -149,8 +159,8 @@ class PromptLayer(nn.Module):
         self.depth = depth
         self.is_text = is_text
 
-        self.rep_tokens_text_layers = [6, 7, 8, 9, 10, 11]
-        self.rep_tokens_visual_layers = [18, 19, 20, 21, 22, 23]
+        self.rep_tokens_text_layers = [7, 8, 9, 10, 11, 12]
+        self.rep_tokens_visual_layers = [19, 20, 21, 22, 23, 24]
 
         self.prompt_generator = PromptGenerator(
             cond_dim=channel, hidden_dim=512, channel=channel,
@@ -219,6 +229,9 @@ class PromptLayer(nn.Module):
         x, attn_tmp = resblock(q_x=x, k_x=k_x, v_x= v_x, attn_mask=attn_mask)
 
         if self.enabled and indx in self.rep_tokens_visual_layers:
+            # L_ce^r (MMRL): giữ output của prompt (K, B, C) trước khi bỏ đi. Ghi đè ở mỗi layer có prompt,
+            # nên sau vòng lặp đây là output ở block cuối có prompt (R^v_L); Baseline.encode_image pop ra.
+            self.rep_out = x[1:1 + self.length]
             # Prompts follow CLS; preserve CLS and every spatial patch token.
             tokens = torch.cat([x[:1, :, :], x[1 + self.length:, :, :]], dim=0)
             # Keep prompts local to selected layers, including nonconsecutive ones.
